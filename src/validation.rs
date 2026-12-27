@@ -97,6 +97,21 @@ pub struct Run {
     n: usize,
     samples: Vec<f64>,
 }
+
+fn campaign_path() -> PathBuf {
+    #[cfg(windows)]
+    let base = std::env::var_os("LOCALAPPDATA")
+        .map(PathBuf::from)
+        .filter(|path| path.is_absolute())
+        .or_else(|| std::env::home_dir().map(|home| home.join("AppData/Local")))
+        .unwrap_or_else(|| crate::fail("Cannot locate the Windows profile. Use --save PATH."));
+    #[cfg(not(windows))]
+    let base = PathBuf::from(std::env::var_os("HOME").unwrap_or_default())
+        .join("Library/Application Support");
+
+    base.join("Anemoia").join("campaign.ron")
+}
+
 impl Run {
     pub fn from_args() -> Self {
         let mut run = Self::default();
@@ -213,13 +228,11 @@ impl Run {
     /// Previews, captures and custom worlds never touch the campaign. Only play, or an
     /// exercise with an explicit `--save`, writes progress.
     pub fn save_path(&self) -> Option<PathBuf> {
-        let campaign = || {
-            let home = PathBuf::from(std::env::var_os("HOME").unwrap_or_default());
-            home.join("Library/Application Support/Anemoia/campaign.ron")
-        };
         match self.mode {
             Mode::Play if self.initial.is_some() => None,
-            Mode::Play if self.source.is_none() => Some(self.save.clone().unwrap_or_else(campaign)),
+            Mode::Play if self.source.is_none() => {
+                Some(self.save.clone().unwrap_or_else(campaign_path))
+            }
             Mode::Play | Mode::Exercise => self.save.clone(),
             _ => None,
         }
@@ -407,4 +420,34 @@ fn capture(
         exit.write(AppExit::Success);
     }
     run.n += 1;
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn campaign_uses_user_storage_and_previews_leave_it_alone() {
+        let mut run = Run::default();
+        let path = run.save_path().unwrap();
+        assert!(path.ends_with("Anemoia/campaign.ron"));
+        #[cfg(windows)]
+        {
+            assert!(path.is_absolute());
+            if let Some(local) = std::env::var_os("LOCALAPPDATA").map(PathBuf::from)
+                && local.is_absolute()
+            {
+                assert_eq!(path, local.join("Anemoia/campaign.ron"));
+            }
+        }
+        #[cfg(target_os = "macos")]
+        assert!(path.ends_with("Library/Application Support/Anemoia/campaign.ron"));
+        run.save = Some(PathBuf::from("second.ron"));
+        assert_eq!(run.save_path(), run.save);
+        run.initial = Some("grove".into());
+        assert_eq!(run.save_path(), None);
+        run.initial = None;
+        run.mode = Mode::Editor;
+        assert_eq!(run.save_path(), None);
+    }
 }

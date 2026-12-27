@@ -8,6 +8,36 @@ Handmade first-person vignettes on a sparse city map and a 255-level tower. The 
 - [The playable world](assets/world.ron) and [Blender scene generator](tools/interiors.py)
 - [Eight field guides](atlas/README.md) and the [320-entry design register](atlas/features.csv)
 
+## Start on Windows
+
+Clone this repository to a writable folder. Keep `assets` and `web/public` in place. The game, Studio and field-guide reader work from the checked-in files without the production recordings, Blender or any provider keys.
+
+```powershell
+git clone https://github.com/matthewharwood/anemoia.git
+cd anemoia
+```
+
+For **First Catch**, install Node.js 26 and use PowerShell from the repository root. The last command opens the self-contained game in your default browser. Use Chrome or Edge with hardware acceleration enabled.
+
+```powershell
+cd web
+npm.cmd ci
+npm.cmd test
+npm.cmd run portable
+cd ..
+Start-Process .\output\first-catch\Anemoia.html
+```
+
+For the **full native campaign and Studio**, use 64-bit stable Rust with the MSVC toolchain, Visual Studio C++ build tools and a Windows SDK. Run each launch command separately. The world check reads the local game assets without opening a window.
+
+```powershell
+cargo run --locked --release -- --validate-world
+cargo run --locked --release -- --window
+cargo run --locked --release --features editor -- --editor
+```
+
+To start directly in the Grove, use `cargo run --locked --release -- --first-catch --window`. Open `atlas\reader\index.html` for the eight field guides. The shell packaging scripts build macOS apps only.
+
 ## First Catch in the Grove
 
 For a quick start, build the self-contained browser game with Node.js and npm. The reviewed build used Node 26.
@@ -86,7 +116,7 @@ The map reveals visited rooms and discovered passages. A known exit gets a desti
 
 ## Checkpoints
 
-The campaign autosaves to `~/Library/Application Support/Anemoia/campaign.ron` at arrivals and story or discovery changes. Relaunching restores the last named arrival and keeps the visit count. For a second run, supply a separate path.
+The campaign autosaves at arrivals and story or discovery changes. On Windows the save is `%LOCALAPPDATA%\Anemoia\campaign.ron`. On macOS it is `~/Library/Application Support/Anemoia/campaign.ron`. To move a save, close the game and copy the file into the destination folder before launching. Relaunching restores the last named arrival and keeps the visit count. For a second run, supply a separate path.
 
 ```sh
 cargo run --locked --release -- --save "$HOME/Library/Application Support/Anemoia/second.ron"

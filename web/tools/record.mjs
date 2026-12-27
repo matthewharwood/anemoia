@@ -7,6 +7,7 @@ import { once } from 'node:events'
 import {
   readFileSync,
   createReadStream,
+  existsSync,
   mkdirSync,
   writeFileSync,
   mkdtempSync,
@@ -201,13 +202,21 @@ await once(server, 'listening')
 
 // Launch a private, isolated capture process. Keeping a debugger attached
 // would serialize every 9 MB request a second time via the inspection API.
-const executable =
-  process.env.CHROME_BIN ||
-  (process.platform === 'darwin'
-    ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
-    : 'google-chrome')
+function chromeExecutable() {
+  if (process.env.CHROME_BIN) return process.env.CHROME_BIN
+  if (process.platform === 'darwin')
+    return '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+  if (process.platform !== 'win32') return 'google-chrome'
+  for (const key of ['ProgramFiles', 'ProgramFiles(x86)', 'LOCALAPPDATA']) {
+    const base = process.env[key]
+    if (!base) continue
+    const exe = resolve(base, 'Google/Chrome/Application/chrome.exe')
+    if (existsSync(exe)) return exe
+  }
+  return 'chrome.exe'
+}
 const chrome = spawn(
-  executable,
+  chromeExecutable(),
   [
     '--user-data-dir=' + resolve(work, 'profile'),
     '--headless=new',

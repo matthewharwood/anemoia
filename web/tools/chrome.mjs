@@ -9,7 +9,7 @@ export async function browser() {
     '--enable-gpu',
     '--ignore-gpu-blocklist',
     '--no-first-run',
-    '--use-angle=metal',
+    ...(process.platform === 'darwin' ? ['--use-angle=metal'] : []),
     '--disable-background-timer-throttling',
     '--disable-renderer-backgrounding',
     '--disable-backgrounding-occluded-windows',
