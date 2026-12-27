@@ -1,0 +1,101 @@
+# Local configuration, credentials and assistant attachments
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+.envrc
+*.env
+*.local.json
+/.local/
+.npmrc
+.netrc
+.cargo/credentials
+.cargo/credentials.toml
+*.key
+*.pem
+*.p8
+*.p12
+*.pfx
+*.mobileprovision
+.codex/
+.codex-attachments/
+.claude/
+.mcp.json
+.direnv/
+
+# Rust and native bundles. Cargo.lock and the authored RON files are source.
+/target/
+*.app/
+*.dSYM/
+*.dmg
+*.rs.bk
+*.profraw
+*.profdata
+/campaign.ron
+/saves/
+
+# The browser ships the baked models, fields, audio and WASM in web/public.
+# Keep those and package-lock.json so a clone can run without authoring tools.
+node_modules/
+/web/dist/
+/web/playtest/
+.vite/
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+
+# Python tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+
+# Recordings, export bundles, reference frames and scratch work
+/output/
+/reference/
+/captures/
+/tmp/
+.cache/
+*.log
+*.tmp
+
+# Generated Blender scenes and interchange meshes. Keep the modelling scripts.
+*.blend[0-9]*
+*.blend@
+/art/interiors.blend
+/art/trees.blend
+/art/encounter/motion/
+/art/jar/rig/*.glb
+/art/jar/rig/*.blend
+/art/jar/rig/workshop.jpg
+
+# Raw provider sessions, private sculpts and unpublished reference takes
+Anemoia-*-source.glb
+/art/jar/source/
+/art/jar/tests/
+/atlas/model/
+/atlas/plugin/code.js
+/tools/reels/112/porchlight/figma/code.js
+/atlas/muse/shots.js
+/atlas/muse/shots.csv
+/atlas/proof/*
+!/atlas/proof/library.png
+
+# Workstation and editor files
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.xcuserstate
+xcuserdata/
+*.swp
+*.swo
+*~

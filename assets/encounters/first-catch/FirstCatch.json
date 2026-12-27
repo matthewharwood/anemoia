@@ -1,0 +1,1379 @@
+{
+ "fps": 30,
+ "frames": 2821,
+ "tracks": [
+  {
+   "id": "Eye",
+   "key": "@",
+   "first": 0,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Cabin",
+   "key": "@",
+   "first": 31031,
+   "start": 2820,
+   "last": 2820
+  },
+  {
+   "id": "Cabin",
+   "key": "Set 0 · The Last Stop",
+   "first": 31042,
+   "start": 987,
+   "last": 988
+  },
+  {
+   "id": "Cabin",
+   "key": "Set 1 · Growth rings",
+   "first": 31064,
+   "start": 1025,
+   "last": 1045
+  },
+  {
+   "id": "Cabin",
+   "key": "Set 22 · Borrowed second",
+   "first": 31295,
+   "start": 0,
+   "last": 2795
+  },
+  {
+   "id": "Cabin",
+   "key": "Set 25 · Extending threshold",
+   "first": 62051,
+   "start": 1027,
+   "last": 1045
+  },
+  {
+   "id": "Cabin",
+   "key": "Set 31 · Tread 1",
+   "first": 62260,
+   "start": 1025,
+   "last": 1043
+  },
+  {
+   "id": "Cabin",
+   "key": "Set 35 · Tread 2",
+   "first": 62469,
+   "start": 1027,
+   "last": 1046
+  },
+  {
+   "id": "Cabin",
+   "key": "Set 39 · Tread 3",
+   "first": 62689,
+   "start": 1030,
+   "last": 1050
+  },
+  {
+   "id": "Venn",
+   "key": "@",
+   "first": 62920,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Hips",
+   "first": 83083,
+   "start": 988,
+   "last": 1304
+  },
+  {
+   "id": "Venn",
+   "key": "Spine",
+   "first": 86570,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Chest",
+   "first": 106733,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Neck",
+   "first": 126896,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Head",
+   "first": 147059,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Hair",
+   "first": 167222,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Satchel",
+   "first": 187385,
+   "start": 1085,
+   "last": 1287
+  },
+  {
+   "id": "Venn",
+   "key": "ThighR",
+   "first": 189618,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "ShinR",
+   "first": 209781,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "FootR",
+   "first": 229944,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "ToeR",
+   "first": 250107,
+   "start": 1069,
+   "last": 1280
+  },
+  {
+   "id": "Venn",
+   "key": "ClavicleR",
+   "first": 252439,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "ArmR",
+   "first": 272602,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "ForearmR",
+   "first": 292765,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "TwistR",
+   "first": 312928,
+   "start": 2820,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "HandR",
+   "first": 312939,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Finger0R",
+   "first": 333102,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Tip0R",
+   "first": 353265,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Finger1R",
+   "first": 373428,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Tip1R",
+   "first": 393591,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Finger2R",
+   "first": 413754,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Tip2R",
+   "first": 433917,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Finger3R",
+   "first": 454080,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Tip3R",
+   "first": 474243,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Finger4R",
+   "first": 494406,
+   "start": 2820,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Tip4R",
+   "first": 494417,
+   "start": 2820,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "ThighL",
+   "first": 494428,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "ShinL",
+   "first": 514591,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "FootL",
+   "first": 534754,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "ToeL",
+   "first": 554917,
+   "start": 1057,
+   "last": 1266
+  },
+  {
+   "id": "Venn",
+   "key": "ClavicleL",
+   "first": 557227,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "ArmL",
+   "first": 577390,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "ForearmL",
+   "first": 597553,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "TwistL",
+   "first": 617716,
+   "start": 2121,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "HandL",
+   "first": 625416,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Finger0L",
+   "first": 645579,
+   "start": 988,
+   "last": 2490
+  },
+  {
+   "id": "Venn",
+   "key": "Tip0L",
+   "first": 662112,
+   "start": 988,
+   "last": 2490
+  },
+  {
+   "id": "Venn",
+   "key": "Finger1L",
+   "first": 678645,
+   "start": 988,
+   "last": 2490
+  },
+  {
+   "id": "Venn",
+   "key": "Tip1L",
+   "first": 695178,
+   "start": 988,
+   "last": 2490
+  },
+  {
+   "id": "Venn",
+   "key": "Finger2L",
+   "first": 711711,
+   "start": 988,
+   "last": 2490
+  },
+  {
+   "id": "Venn",
+   "key": "Tip2L",
+   "first": 728244,
+   "start": 988,
+   "last": 2490
+  },
+  {
+   "id": "Venn",
+   "key": "Finger3L",
+   "first": 744777,
+   "start": 988,
+   "last": 2490
+  },
+  {
+   "id": "Venn",
+   "key": "Tip3L",
+   "first": 761310,
+   "start": 988,
+   "last": 2490
+  },
+  {
+   "id": "Venn",
+   "key": "Finger4L",
+   "first": 777843,
+   "start": 2121,
+   "last": 2490
+  },
+  {
+   "id": "Venn",
+   "key": "Tip4L",
+   "first": 781913,
+   "start": 2121,
+   "last": 2490
+  },
+  {
+   "id": "Venn",
+   "key": "The door that was carried",
+   "first": 785983,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Spare key",
+   "first": 806146,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Venn",
+   "key": "Spare key · MeshStandardMaterial",
+   "first": 826309,
+   "start": 2820,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "@",
+   "first": 826320,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Hips",
+   "first": 846483,
+   "start": 988,
+   "last": 1308
+  },
+  {
+   "id": "Nella",
+   "key": "Spine",
+   "first": 850014,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Chest",
+   "first": 870177,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Neck",
+   "first": 890340,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Head",
+   "first": 910503,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Hair",
+   "first": 930666,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "ThighR",
+   "first": 950829,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "ShinR",
+   "first": 970992,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "FootR",
+   "first": 991155,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "ToeR",
+   "first": 1011318,
+   "start": 1064,
+   "last": 1271
+  },
+  {
+   "id": "Nella",
+   "key": "ClavicleR",
+   "first": 1013606,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "ArmR",
+   "first": 1033769,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "ForearmR",
+   "first": 1053932,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "TwistR",
+   "first": 1074095,
+   "start": 1286,
+   "last": 1633
+  },
+  {
+   "id": "Nella",
+   "key": "HandR",
+   "first": 1077923,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Finger0R",
+   "first": 1098086,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Tip0R",
+   "first": 1118249,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Finger1R",
+   "first": 1138412,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Tip1R",
+   "first": 1158575,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Finger2R",
+   "first": 1178738,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Tip2R",
+   "first": 1198901,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Finger3R",
+   "first": 1219064,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Tip3R",
+   "first": 1239227,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Finger4R",
+   "first": 1259390,
+   "start": 1286,
+   "last": 1633
+  },
+  {
+   "id": "Nella",
+   "key": "Tip4R",
+   "first": 1263218,
+   "start": 1286,
+   "last": 1633
+  },
+  {
+   "id": "Nella",
+   "key": "ThighL",
+   "first": 1267046,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "ShinL",
+   "first": 1287209,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "FootL",
+   "first": 1307372,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "ToeL",
+   "first": 1327535,
+   "start": 988,
+   "last": 1285
+  },
+  {
+   "id": "Nella",
+   "key": "ClavicleL",
+   "first": 1330813,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "ArmL",
+   "first": 1350976,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "ForearmL",
+   "first": 1371139,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "TwistL",
+   "first": 1391302,
+   "start": 1286,
+   "last": 2719
+  },
+  {
+   "id": "Nella",
+   "key": "HandL",
+   "first": 1407076,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Finger0L",
+   "first": 1427239,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Tip0L",
+   "first": 1447402,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Finger1L",
+   "first": 1467565,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Tip1L",
+   "first": 1487728,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Finger2L",
+   "first": 1507891,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Tip2L",
+   "first": 1528054,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Finger3L",
+   "first": 1548217,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Tip3L",
+   "first": 1568380,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Finger4L",
+   "first": 1588543,
+   "start": 1286,
+   "last": 2719
+  },
+  {
+   "id": "Nella",
+   "key": "Tip4L",
+   "first": 1604317,
+   "start": 1286,
+   "last": 2719
+  },
+  {
+   "id": "Nella",
+   "key": "Pink glass · a captured ripple",
+   "first": 1620091,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "prop-1",
+   "first": 1640254,
+   "start": 2820,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "prop-2",
+   "first": 1640265,
+   "start": 2820,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "prop-3",
+   "first": 1640276,
+   "start": 2820,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Rose · tail 1",
+   "first": 1640287,
+   "start": 2820,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Rose · tail 2",
+   "first": 1640298,
+   "start": 2820,
+   "last": 2820
+  },
+  {
+   "id": "Nella",
+   "key": "Two pieces of smoked glass",
+   "first": 1640309,
+   "start": 2820,
+   "last": 2820
+  },
+  {
+   "id": "Walker",
+   "key": "@",
+   "first": 1640320,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Walker",
+   "key": "Waist",
+   "first": 1671351,
+   "start": 33,
+   "last": 1627
+  },
+  {
+   "id": "Walker",
+   "key": "ThighR",
+   "first": 1688896,
+   "start": 33,
+   "last": 1627
+  },
+  {
+   "id": "Walker",
+   "key": "ShinR",
+   "first": 1706441,
+   "start": 33,
+   "last": 1627
+  },
+  {
+   "id": "Walker",
+   "key": "FootR",
+   "first": 1723986,
+   "start": 33,
+   "last": 1627
+  },
+  {
+   "id": "Walker",
+   "key": "ToeR",
+   "first": 1741531,
+   "start": 33,
+   "last": 1626
+  },
+  {
+   "id": "Walker",
+   "key": "HemR",
+   "first": 1759065,
+   "start": 33,
+   "last": 1627
+  },
+  {
+   "id": "Walker",
+   "key": "ThighL",
+   "first": 1776610,
+   "start": 33,
+   "last": 1627
+  },
+  {
+   "id": "Walker",
+   "key": "ShinL",
+   "first": 1794155,
+   "start": 33,
+   "last": 1627
+  },
+  {
+   "id": "Walker",
+   "key": "FootL",
+   "first": 1811700,
+   "start": 33,
+   "last": 1627
+  },
+  {
+   "id": "Walker",
+   "key": "ToeL",
+   "first": 1829245,
+   "start": 48,
+   "last": 1627
+  },
+  {
+   "id": "Walker",
+   "key": "HemL",
+   "first": 1846625,
+   "start": 33,
+   "last": 1627
+  },
+  {
+   "id": "Left",
+   "key": "@",
+   "first": 1864170,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "Palm",
+   "first": 1895201,
+   "start": 2820,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "Radius",
+   "first": 1895212,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "Sleeve",
+   "first": 1926243,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "Index",
+   "first": 1957274,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "IndexII",
+   "first": 1988305,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "IndexIII",
+   "first": 2019336,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "Middle",
+   "first": 2050367,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "MiddleII",
+   "first": 2081398,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "MiddleIII",
+   "first": 2112429,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "Ring",
+   "first": 2143460,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "RingII",
+   "first": 2174491,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "RingIII",
+   "first": 2205522,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "Little",
+   "first": 2236553,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "LittleII",
+   "first": 2267584,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "LittleIII",
+   "first": 2298615,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "Thumb",
+   "first": 2329646,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "ThumbII",
+   "first": 2360677,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Left",
+   "key": "ThumbIII",
+   "first": 2391708,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Right",
+   "key": "@",
+   "first": 2422739,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Right",
+   "key": "Palm",
+   "first": 2453770,
+   "start": 2820,
+   "last": 2820
+  },
+  {
+   "id": "Right",
+   "key": "Radius",
+   "first": 2453781,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Right",
+   "key": "Sleeve",
+   "first": 2484812,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Right",
+   "key": "Index",
+   "first": 2515843,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "IndexII",
+   "first": 2545334,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "IndexIII",
+   "first": 2574825,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "Middle",
+   "first": 2604316,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "MiddleII",
+   "first": 2633807,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "MiddleIII",
+   "first": 2663298,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "Ring",
+   "first": 2692789,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "RingII",
+   "first": 2722280,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "RingIII",
+   "first": 2751771,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "Little",
+   "first": 2781262,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "LittleII",
+   "first": 2810753,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "LittleIII",
+   "first": 2840244,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "Thumb",
+   "first": 2869735,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "ThumbII",
+   "first": 2899226,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Right",
+   "key": "ThumbIII",
+   "first": 2928717,
+   "start": 0,
+   "last": 2680
+  },
+  {
+   "id": "Rose",
+   "key": "@",
+   "first": 2958208,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Mint",
+   "key": "@",
+   "first": 2978371,
+   "start": 988,
+   "last": 2820
+  },
+  {
+   "id": "Copper",
+   "key": "@",
+   "first": 2998534,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Copper",
+   "key": "ForeL",
+   "first": 3029565,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Copper",
+   "key": "ForeR",
+   "first": 3060596,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Copper",
+   "key": "HindL",
+   "first": 3091627,
+   "start": 0,
+   "last": 2820
+  },
+  {
+   "id": "Copper",
+   "key": "HindR",
+   "first": 3122658,
+   "start": 0,
+   "last": 2820
+  }
+ ],
+ "gate": 32.59166666666546,
+ "clipStarts": {
+  "waiting": 0,
+  "offered": 43.93333333333148,
+  "receiving": 52.16666666666435,
+  "borrowed": 54.433333333330886,
+  "equipped": 57.199999999997395,
+  "catching": 68.53333333333394,
+  "filled": 70.5666666666689,
+  "returning": 81.70000000001109,
+  "reward": 83.80000000001276,
+  "taking": 88.36666666668306,
+  "complete": 90.46666666668473
+ },
+ "cues": [
+  {
+   "name": "line1",
+   "at": 44.04166666666481,
+   "level": 0.781,
+   "speed": 1,
+   "pan": -0.096,
+   "fade": 0
+  },
+  {
+   "name": "line2",
+   "at": 48.78333333333121,
+   "level": 0.817,
+   "speed": 1,
+   "pan": 0.103,
+   "fade": 0
+  },
+  {
+   "name": "rim",
+   "at": 52.69999999999765,
+   "level": 0.296,
+   "speed": 1,
+   "pan": 0.064,
+   "fade": 0
+  },
+  {
+   "name": "fold",
+   "at": 54.108333333330904,
+   "level": 0.14,
+   "speed": 1,
+   "pan": 0,
+   "fade": 0
+  },
+  {
+   "name": "line3",
+   "at": 54.55833333333088,
+   "level": 0.843,
+   "speed": 1,
+   "pan": 0.103,
+   "fade": 0
+  },
+  {
+   "name": "chime",
+   "at": 57.18333333333073,
+   "level": 0.16,
+   "speed": 1,
+   "pan": 0,
+   "fade": 0
+  },
+  {
+   "name": "wing",
+   "at": 57.46666666666405,
+   "level": 0.169,
+   "speed": 1,
+   "pan": 0.1,
+   "fade": 0
+  },
+  {
+   "name": "line4",
+   "at": 60.94166666666385,
+   "level": 0.754,
+   "speed": 1,
+   "pan": -0.096,
+   "fade": 0
+  },
+  {
+   "name": "catch",
+   "at": 69.07500000000104,
+   "level": 0.129,
+   "speed": 1,
+   "pan": 0,
+   "fade": 0
+  },
+  {
+   "name": "rim",
+   "at": 69.18333333333446,
+   "level": 0.266,
+   "speed": 1,
+   "pan": 0,
+   "fade": 0
+  },
+  {
+   "name": "wing",
+   "at": 69.8166666666683,
+   "level": 0.085,
+   "speed": 1,
+   "pan": 0,
+   "fade": 0
+  },
+  {
+   "name": "line5",
+   "at": 70.7750000000024,
+   "level": 0.643,
+   "speed": 1,
+   "pan": 0.103,
+   "fade": 0
+  },
+  {
+   "name": "rim",
+   "at": 82.21666666667817,
+   "level": 0.231,
+   "speed": 1,
+   "pan": -0.125,
+   "fade": 0
+  },
+  {
+   "name": "line6",
+   "at": 83.07500000001218,
+   "level": 0.783,
+   "speed": 1,
+   "pan": -0.096,
+   "fade": 0
+  },
+  {
+   "name": "line7",
+   "at": 85.41666666668071,
+   "level": 0.81,
+   "speed": 1,
+   "pan": 0.103,
+   "fade": 0
+  },
+  {
+   "name": "rim",
+   "at": 88.93333333335018,
+   "level": 0.295,
+   "speed": 1,
+   "pan": 0.063,
+   "fade": 0
+  },
+  {
+   "name": "chime",
+   "at": 90.21666666668453,
+   "level": 0.218,
+   "speed": 1,
+   "pan": 0,
+   "fade": 0
+  }
+ ],
+ "record": [
+  {
+   "at": 43.91666666666482,
+   "event": "greet",
+   "stage": "offered"
+  },
+  {
+   "at": 52.16666666666435,
+   "event": "jar",
+   "stage": "receiving"
+  },
+  {
+   "at": 54.433333333330886,
+   "event": "settled",
+   "stage": "borrowed"
+  },
+  {
+   "at": 57.18333333333073,
+   "event": "pocket",
+   "stage": "equipped"
+  },
+  {
+   "at": 68.53333333333394,
+   "event": "butterfly",
+   "stage": "catching"
+  },
+  {
+   "at": 70.5666666666689,
+   "event": "settled",
+   "stage": "filled"
+  },
+  {
+   "at": 81.69166666667775,
+   "event": "collector",
+   "stage": "returning"
+  },
+  {
+   "at": 83.78333333334608,
+   "event": "settled",
+   "stage": "reward"
+  },
+  {
+   "at": 88.35000000001638,
+   "event": "gift",
+   "stage": "taking"
+  },
+  {
+   "at": 90.45000000001805,
+   "event": "settled",
+   "stage": "complete"
+  }
+ ]
+}

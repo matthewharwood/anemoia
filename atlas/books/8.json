@@ -1,0 +1,414 @@
+{
+  "title": "The Makers of Morning",
+  "chapters": [
+    {
+      "name": "At the polishing wheel",
+      "lead": "Learn to see how an instrument comes apart before you touch a single screw. At the bench and in the Orrery, look for the part that stays where it is when everything around it changes.",
+      "entries": [
+        {
+          "name": "The brass bezel",
+          "kind": "Instrument · Optics",
+          "story": "Three rings hold the green glass in place. The outer one is broad enough to catch the desk lamp all the way round. Count the little gold strokes near the centre and you will find one for each hour of the day.",
+          "play": "Walk up to the lens and look closely before pressing E. Taking it clears the stand from the desk and exposes the tracing beneath it.",
+          "model": "Keep the 32 cm outer ring, twin side pins and 24 gold rays around the jade lens. Hide the whole assembly on pickup.",
+          "memory": "At the twenty-fourth stroke I miss winding a clock we never owned.",
+          "reveal": "Touch the last gold stroke before taking the lens. A pendulum starts swinging behind a little door in the brass foot."
+        },
+        {
+          "name": "The task lamp",
+          "kind": "Instrument · Light",
+          "story": "The task lamp stands to the left of the glass. Four little samples in copper cups stand to the right. A lens grinder can sit between the two and tell the colour of a stone by the light that leaks through its edges.",
+          "play": "Move slowly along the front of the desk to compare the warm lamp and the cool samples. Inspect the tracing with E once the glass is equipped.",
+          "model": "Fit eight ribs around a 37.7 cm tall amber globe on a brass stem. Keep the warm 840 lumen light beside the desk.",
+          "memory": "Your hand avoids the hot copper cup by habit. It’s always your first day at this bench.",
+          "reveal": "Look across the four samples at desk height. One has a second workshop inside, with a tiny hand reaching for the lamp."
+        },
+        {
+          "name": "The sun carriage",
+          "kind": "Instrument · Motion",
+          "story": "The moon hangs inside three hoops. On your next visit a sun turns among five, each carrying a thin edge of fire. Watch the centre of the instrument and you can see the common point about which both worlds turn.",
+          "play": "Read the lunar dial, descend and come back. Compare the sun with the moon from the entry, then approach the dial and press E to record the sun.",
+          "model": "Share the 1.99 m pivot between moon and sun. Give the solar assembly 5.9 cm of bob and a slower spin than the moon.",
+          "memory": "I was small enough to ride inside those hoops when the tower was only a sketch.",
+          "reveal": "Follow the slowest hoop through a full turn. A chalk platform slides out of the pivot and a child climbs aboard."
+        },
+        {
+          "name": "Nella the Grinder",
+          "kind": "Maker · Optics",
+          "story": "Nella can hear a scratch in a piece of glass. She draws the edge of a clean cloth over it and listens for the small interruption in the hiss. On her own spectacles she has left one scratch in the shape of a bird.",
+          "play": "Return to the bench after reading the sun. Ask Nella to test a spare lens. Follow the broken white line on its surface to learn where to polish.",
+          "model": "1.58 m maker in a linen apron and round spectacles. Track the fingertips along the lens and break the highlight at the scratch.",
+          "memory": "I know the sound of her cloth from afternoons I spent inside the glass.",
+          "reveal": "Angle Nella’s spectacles towards the wheel. Beyond the bird scratch, a window opens in a room lined with green glass."
+        },
+        {
+          "name": "Fern polish",
+          "kind": "Polish · Botanical",
+          "story": "The fern in Nella’s mortar was already lying on the path when she found it. Ground into a little morning dew, the leaf makes a pale green paste. A clean circle appears in it wherever a good lens rests.",
+          "play": "Combine the fallen frond and dew at Nella’s wheel. Polish the spare lens until the circle closes. A fresh dab fills any gaps left by a dry pass.",
+          "model": "18 cm stone mortar with a shallow swirl of green paste. Rotate a felt pad and erase the roughness mask along its track.",
+          "memory": "The paste smells like the path I used to take through a gate that was always bricked up.",
+          "reveal": "Wipe a path through the paste. The exposed stone becomes a garden wall with a gate swinging inwards through the bricks."
+        }
+      ]
+    },
+    {
+      "name": "The rain foundry",
+      "lead": "The tinker wants to carry a storm down to the school without making a puddle. Build a tin cup that rings in tune with the roof, then seal it with a stopper that lets the water out and keeps the sound.",
+      "entries": [
+        {
+          "name": "Roof tinker",
+          "kind": "Maker · Metal",
+          "story": "The roof tinker has every size of hammer on a belt that goes round him twice. His smallest hammer is the size of a tooth. He uses it to wake cups that have spent too many years on the shelf.",
+          "play": "Bring the polished test lens to his stall. Find the cup blank with an unbroken rim in its reflection. The tinker sets rejected blanks back on the shelf.",
+          "model": "1.64 m tinker with a double belt of tools. Lift a tiny mallet to each rim and turn three blanks on a low shelf.",
+          "memory": "You slept so well through the tapping in a market your grandparents only knew as ruins.",
+          "reveal": "Turn the smallest hammer head towards the roof. In its reflection the ruined stalls below fill with morning shoppers."
+        },
+        {
+          "name": "Verdigris grains",
+          "kind": "Reagent · Mineral",
+          "story": "Blue grains collect in the mouths of the brass fish that drain the roof. Left to themselves they turn into little green scales. The tinker gathers them before the first long storm and keeps them dry in a snuffbox.",
+          "play": "Catch three luminous grains in the box beneath a dry spout. Shut it when the scales begin to form. Another fish sheds fresh grains under the awning.",
+          "model": "12 cm fish spout in aged brass. Swap turquoise grains for flat overlapping scales and release three motes into a hinged box.",
+          "memory": "I spent whole afternoons feeding a fish this blue in a picture above my bed.",
+          "reveal": "Hold a bright scale against a painted sign. A fish passes behind the lettering and disappears up a crack in the wood."
+        },
+        {
+          "name": "Singing tin",
+          "kind": "Vessel · Sound",
+          "story": "A pinch of roof colour makes the blank ring like a bell. The note is still too high until the tinker draws a shallow groove just below the lip. For a moment the voices of cup and gutter run together.",
+          "play": "Dust the blank with roof grains and turn it under the scoring wheel. Stop where the two wave patterns meet. The tinker smooths a bad groove for another pass.",
+          "model": "9 cm tin cup on a rotating peg. Reveal a dark groove below the lip and align two sets of blue vibration lines.",
+          "memory": "I miss being called in to supper by that first, wrong note of a brand-new cup.",
+          "reveal": "Rest a finger in the groove after tapping. The metal opens into a round dining room with a place already set for you."
+        },
+        {
+          "name": "A seam of wax",
+          "kind": "Seal · Wax",
+          "story": "A bright line runs up one side of the cup where the sheet of tin comes together. The old seam will hold water easily enough. Sound, being thinner, needs a little amber wax pressed into the join.",
+          "play": "Roll a bead of stall wax along the seam and tap the rim. Press wax into any gap that whistles until the test note holds. Save a flake for the crossing.",
+          "model": "8 cm raised seam in folded tin. Advance a translucent amber bead along it and emit thin white wisps from remaining gaps.",
+          "memory": "The wax smells of candles on the cake my mother drew for me when she was six.",
+          "reveal": "Warm the wax seam in the lamp glow. A thin bakery window opens along it, full of cakes drawn in a child’s hand."
+        },
+        {
+          "name": "The weather stopper",
+          "kind": "Vessel · Closure",
+          "story": "The lid has two holes and a tiny wheel between them. Turn it one way and the water falls out. Turn it the other and a shower begins somewhere inside the metal, though the cup is quite dry.",
+          "play": "Fit the lid to the sealed cup. Catch the clear roof note, close the wheel on the third ripple and drain the water. A dull note lets you refill it.",
+          "model": "A 9 cm tin lid with a thumb wheel and paired ports. Show the open port with a cutaway and ripple the metal when sealed.",
+          "memory": "You used to turn that wheel to make it rain in a town you’d only seen on stamps.",
+          "reveal": "Set the wheel between its two stops. Behind the narrow slot a wet street runs through a row of postage stamps."
+        }
+      ]
+    },
+    {
+      "name": "In the swimming hall",
+      "lead": "Even underwater the school workshop is open. The mechanic will help you fit a reed to the rain cup. Across the pool a few drops of cloudy liquid can recover words worn away by years of swimming.",
+      "entries": [
+        {
+          "name": "The bath mechanic",
+          "kind": "Maker · Water",
+          "story": "The bath mechanic has made an island of two doors and a row of empty bottles. Each bottle is a different colour. There is just enough room on top for a workbench, a stool and one carefully balanced visitor.",
+          "play": "Call across from the tiled steps with the rain cup closed. When the bottle raft draws level, clamp its corner to the rail before stepping aboard.",
+          "model": "A 2.8 m raft of painted doors and green bottles. Rock the seated mechanic with the deck and limit roll when the clamp closes.",
+          "memory": "I know which bottle squeaks against the raft from a swim lesson I never took.",
+          "reveal": "Lean over the squeaking bottle. A swimming instructor on a tall chair is blowing bubbles up its neck."
+        },
+        {
+          "name": "A floating reed",
+          "kind": "Part · Reed",
+          "story": "A reed that floats at both ends is good for a whistle. A reed that floats at one end makes a serviceable pen. The mechanic has been sorting them all morning and has written three long letters in the process.",
+          "play": "Set the reeds side by side in the test trough. Lift the one lying level with the blue stripe. A tilted reed goes back into the tray for writing.",
+          "model": "Three 19 cm hollow stems with a pale cut end. Give each a distinct resting pitch and damp its motion in the water.",
+          "memory": "My fingers smell of ink from the letters I wrote before I could hold a pen.",
+          "reveal": "Look through the tilted reed. Its end opens onto a writing desk with an envelope sliding slowly towards the edge."
+        },
+        {
+          "name": "Rain whistle",
+          "kind": "Instrument · Sound",
+          "story": "The reed fits the smaller opening in the lid. When the cup releases its rain, the reed gives the sound a direction. At the far end of the hall a row of empty towels lifts towards you like a row of hands.",
+          "play": "Fit the level reed to the weather stopper. Aim through the chalk ring and open the cup to call the ferry. A sideways hiss means the reed needs turning.",
+          "model": "Seat the 19 cm reed in a slotted tin collar. Rotate the side cut towards the pool and run a narrow pressure wave down the hall.",
+          "memory": "I can hear the wet slap of my old towel in a pool where I’ve never been swimming.",
+          "reveal": "Turn the whistle over against your ear. A row of towel hooks runs along the inside towards a bright, dry changing room."
+        },
+        {
+          "name": "Chalk milk",
+          "kind": "Bath · Mineral",
+          "story": "In a little jar behind the diving board the chalk dust settles into layers as fine as the pages of a book. Shake the jar and every lesson the school ever held goes round in a white and silent storm.",
+          "play": "On the far bank, swirl loose chalk with clear pool water. Let the heavy dust settle, then pour the cloudy top layer into the shallow tray by the desk.",
+          "model": "14 cm stoppered jar with a white sediment bed. Blend two cloudy layers and lower the upper surface as liquid pours away.",
+          "memory": "Your initials slide down inside the jar in the teacher’s handwriting from next year.",
+          "reveal": "Wait for the last speck of chalk to settle. A little white lift descends through the layers to next year’s classroom."
+        },
+        {
+          "name": "Slate developer",
+          "kind": "Bath · Reveal",
+          "story": "Plain water passes straight over the slate. Chalk milk holds on wherever a stylus has bitten into the stone. When the pool light moves, the name stands up white and clear enough to cast a little shadow.",
+          "play": "Wash the slate in the tray and tilt it from the chipped corner. The name stays in the cuts. Dip it again if a stroke has yet to take the chalk.",
+          "model": "A 26 cm slate with incised strokes. Drain a thin white film downhill, leaving a raised chalk line in each channel.",
+          "memory": "Reading that name, I miss the friend who would have sat beside me if we’d moved.",
+          "reveal": "Rock the slate in the tray. Inside the last letter, the shadow of a school desk moves over to make room for a second."
+        }
+      ]
+    },
+    {
+      "name": "A bell from a seed",
+      "lead": "The named bell has lost the soft face of its hammer. The orchard smith can make a new one from a windfall, a ribbon and the dust left by a moth. A gentle blow should carry all the way through the hill.",
+      "entries": [
+        {
+          "name": "The orchard smith",
+          "kind": "Maker · Resonance",
+          "story": "The smith works at a stump with an anvil sunk into the middle. Each time her hammer lands a pear drops from the tree behind her. A padded basket has been waiting beneath the branch since before she was born.",
+          "play": "Show the developed slate at the stump. Match its final stroke to a stamp on the bare hammer to borrow it. The smith keeps the other heads in order.",
+          "model": "1.72 m smith in a russet apron with a stump anvil. Time a falling pear to a soft rebound of the hammering wrist.",
+          "memory": "I used to wait by that basket for the sound of a pear, long before the tree grew here.",
+          "reveal": "Look into the basket between strokes. Far below the woven rim a child is watching a young tree break through the earth."
+        },
+        {
+          "name": "Pear gum",
+          "kind": "Reagent · Botanical",
+          "story": "A clear bead gathers on a cut pear while the fruit turns brown around it. The orchard smith calls the bead a minute of summer. She can fasten two pieces of wood with one and smell the fruit all through winter.",
+          "play": "Halve the fallen pear at the stump and collect the clear bead on the wooden hammer. If it darkens, turn the other half towards the light.",
+          "model": "A 13 cm pear with a flat pale cut and seed pockets. Grow a convex bead on the face and darken the flesh from the edges.",
+          "memory": "You can taste the last day of a summer holiday your parents only planned.",
+          "reveal": "Turn the cut pear towards the sun. A line of tiny beach huts lights up around the dark oval of its seed."
+        },
+        {
+          "name": "Ribbon resin",
+          "kind": "Binder · Fibre",
+          "story": "The ribbons on the lowest branch have gone soft from years in the fog. Tease one apart and the red threads separate into fine straight hairs. A coat of pear gum draws them together again as a sheet of warm felt.",
+          "play": "Lay a shed ribbon in the pear gum and wind it round the hammer face. Pull the loose end to unwrap a wrinkle before pressing the cloth flat.",
+          "model": "Wrap a 42 cm strip of frayed red silk around a beech cylinder. Thicken the surface to felt as the amber gum disappears.",
+          "memory": "That strip of silk was my favourite colour when it was still inside a moth.",
+          "reveal": "Unroll the ribbon against the sky. A moth’s pale nursery hangs between its threads, rocking in the breeze."
+        },
+        {
+          "name": "Moth gold",
+          "kind": "Reagent · Dust",
+          "story": "Under the moth roost a small dish collects a gold dust so light that a sneeze could carry it over the hill. The smith waits for a moth to leave of its own accord before she uncovers the dish.",
+          "play": "Slide the felt face through the dish after the moths lift away. A gold edge marks even coverage. Wait for the next flight if a patch stays red.",
+          "model": "An 18 cm black dish with a shallow pile of reflective scales. Transfer flecks to the felt where it crosses the dish.",
+          "memory": "Dust on your sleeve, just like the morning you woke up small enough to live in a bell.",
+          "reveal": "Set a single scale on the glass. The black dish opens into the mouth of a great bell with a ladder up the side."
+        },
+        {
+          "name": "The softened hammer",
+          "kind": "Instrument · Sound",
+          "story": "The hammer has acquired a soft yellow cheek. Press it to the palm and it keeps the impression of a thumb for a second. Strike the right bell and it keeps the impression of a name for much longer.",
+          "play": "Fit the padded head to the bell with the slate name. Strike once to wake the road. A loose band gives a muffled tap and can be tightened at the stump.",
+          "model": "38 cm hanging striker with a red and gold pad. Compress the felt on contact and release a thin cloud of bright scales.",
+          "memory": "I recognise the whorls of my thumb in a pad the smith sealed in a box before I was born.",
+          "reveal": "Press a thumb across the felt grain. The ridges lift like the lid of a tiny box and a warm breath stirs the pad."
+        }
+      ]
+    },
+    {
+      "name": "The travelling works",
+      "lead": "In the last carriage a printer is making a ticket for a journey nobody has taken yet. Fetch the salt outside the window and learn to print a place by leaving a small part of the paper bare.",
+      "entries": [
+        {
+          "name": "The punch maker",
+          "kind": "Maker · Printing",
+          "story": "Each morning the punch maker empties his cuffs into a little tray. Out fall stars, tiny round moons and the occasional paper heart. He reads the shapes to tell which stops the train passed in the night.",
+          "play": "Bring the maker a clean ticket blank from the rear rack. Choose the corner that fits his guide. He returns a bent sheet with its edges pressed flat.",
+          "model": "1.68 m printer with inked cuffs and a brass loupe. Turn both wrists over a shallow tray and spill small paper shapes.",
+          "memory": "The paper hearts are scraps of a Valentine I waited for in someone else’s February.",
+          "reveal": "Slide a heart back up the maker’s cuff. Inside the sleeve a post office opens for one extra day in February."
+        },
+        {
+          "name": "Salt filings",
+          "kind": "Reagent · Mineral",
+          "story": "The salt beyond the windows grows into fine white whiskers on the latches. Held to the light, each crystal frames a little view of the sea you have only seen so far on the rims of the dining car plates.",
+          "play": "Draw the little catch tray under a closed window latch. Slide it inwards when the white whiskers curl. An early pull leaves the crystals to grow again.",
+          "model": "12 cm nickel latch with a sliding dish. Branch fine translucent needles from the lower edge and drop them on a full curl.",
+          "memory": "I know this shore from the blue rim of a plate I broke in a house I never entered.",
+          "reveal": "Peer through a crystal on the latch. A blue rim of surf breaks at the foot of a staircase made from broken plates."
+        },
+        {
+          "name": "Lampblack paste",
+          "kind": "Ink · Carbon",
+          "story": "A clean black line on the dining car ceiling leads straight to the printer’s lamp. He has been collecting the soot in a blue saucer. A grain of window salt makes the ink pull away from every crease in the paper.",
+          "play": "Stir a salt grain into the lampblack at the print table. Roll a test strip over a fold. Add a second grain only if the crease comes out black.",
+          "model": "15 cm blue saucer with dense black paste. Roll a dark film over rough paper and reveal a pale stripe along the fold.",
+          "memory": "The saucer has a crack where you dropped it in a kitchen that only exists in the ink.",
+          "reveal": "Turn the saucer until the crack points north. A kitchen floor spreads out across the black ink, tile by tile."
+        },
+        {
+          "name": "The empty die",
+          "kind": "Die · Aperture",
+          "story": "The smallest part of the ticket press is an empty rectangle cut into a block of brass. Look through it from the printer’s stool and you will see the unoccupied seat, framed exactly like a family photograph.",
+          "play": "Fit the die with its opening towards the vacant seat. Wait until the velvet is clear in the cutout to lower the press. Luggage interrupts the stroke.",
+          "model": "A 14 cm brass die with a small rectangular opening. Pin the press arm to its guide and frame the red seat through the gap.",
+          "memory": "In the cutout I see a woman I’ve missed all my life. The seat is still empty.",
+          "reveal": "Look through the die as the carriage turns. A woman rises from the empty seat and walks into the brass wall."
+        },
+        {
+          "name": "A ticket that folds",
+          "kind": "Pass · Paper",
+          "story": "The word HOME dries before the rest of the ink. A small space under it stays as white as a bedsheet in the sun. Turn the ticket over and there is a picture of a boat waiting in the grain.",
+          "play": "After the clear seat passes inspection, press the blank into the inked die. Lift it by the torn corner. The two pale folds should meet below the word.",
+          "model": "14 cm rag paper ticket with a torn corner and a blind boat emboss. Ease the ink from glossy to matte and expose both creases.",
+          "memory": "My handwriting is coming through the paper from the other side of the journey.",
+          "reveal": "Hold the wet ticket up to a window. Behind the last letter a hand finishes writing your name on the far shore."
+        }
+      ]
+    },
+    {
+      "name": "An island workshop",
+      "lead": "Some boats begin life as letters and others as tickets. Build a hull along the unprinted lines, mend its keel with the last of the market wax and prepare a dry berth for the flame stranded offshore.",
+      "entries": [
+        {
+          "name": "The bookbinder",
+          "kind": "Maker · Paper",
+          "story": "The bookbinder takes her shoes off before stepping onto a chart. The last pair left a muddy print in the middle of a bay. Sailors have been rounding the island of her left heel ever since.",
+          "play": "At the pier, show the binder the pale creases in your ticket. Follow her bare footprints to the folding board. Wet paper can dry under her press.",
+          "model": "1.56 m binder in a canvas pinafore, bare feet dusted with paper. Print a heel shape onto a gently rising map surface.",
+          "memory": "I learnt the shape of her foot as a child tracing an island on my bedroom wall.",
+          "reveal": "Set a dry heel beside the footprint. A paper island tips up on its edge to show the wallpaper of a child’s bedroom."
+        },
+        {
+          "name": "The ticket hull",
+          "kind": "Vessel · Fold",
+          "story": "For much of its life a hull looks like a hat. Then the binder sets a thumb beneath each corner and eases the points apart. The little valley between them deepens until you can climb right down into it.",
+          "play": "Bring the ticket corners together along the pale lines. Pull the ends apart at the binder’s board. Press the centre flat to undo an uneven keel.",
+          "model": "Scale the 14 cm ticket up to a 2.8 m skiff as the flaps unfold. Keep the HOME print legible on the inner port side.",
+          "memory": "Your knees still ache from that first long crossing when the boat was flat in your pocket.",
+          "reveal": "Peer down an unfinished fold. A boatload of weary passengers is waiting for your thumb to raise the other side."
+        },
+        {
+          "name": "Wax for the keel",
+          "kind": "Seal · Wax",
+          "story": "There is barely enough wax left from the market to cover a fingernail. Warmed by the paper it runs the whole length of the boat in a shining line. The smell of wet brass comes back with it.",
+          "play": "Run the saved flake along the folded keel until the line reaches the bow. The binder keeps spare wax beneath the board for a hull that still leaks.",
+          "model": "A 2.8 m folded edge with an amber bead following its seam. Break the waterline into little round drops on sealed sections.",
+          "memory": "I know the smell of our old wooden boat. My father never got past the drawing of the keel.",
+          "reveal": "Follow the wax line to the stern. Through its last clear bead a man is still drawing the boat around your feet."
+        },
+        {
+          "name": "The wick cradle",
+          "kind": "Part · Suspension",
+          "story": "The bookbinder has sewn a cradle inside the hull with thread left over from a very large atlas. It rocks the other way when the boat rolls. A match balanced on the rim will stay there all afternoon.",
+          "play": "Thread the two loose ends through opposite holes and test the cradle with a wooden match. Cross the ends again if the match falls into the boat.",
+          "model": "32 cm canvas sling on crossed linen cords. Counter the hull roll with a single suspended pivot and a shallow stop on each side.",
+          "memory": "My hands kept this cradle rocking through a winter when I was still a matchstick.",
+          "reveal": "Look up between the crossed cords from below. A whole winter sky rocks inside the cradle above the match."
+        },
+        {
+          "name": "Light in a bottle",
+          "kind": "Vessel · Light",
+          "story": "The lamp fits into the cradle with a finger to spare. A collar of thick glass screws down around the flame. When the last thread catches, the paper sides of the boat glow like the walls of a bedroom tent.",
+          "play": "Lift the rescued lamp into the level cradle. Turn the glass collar until its mark faces the bow to shield the wick. Unscrew it if the glow weakens.",
+          "model": "28 cm copper lamp with a clear threaded chimney. Rotate the sleeve down onto a gasket and cast a warm patch on the folded hull.",
+          "memory": "Under that glow you can hear the whispers from a sleepover that only your sister went to.",
+          "reveal": "Put an eye beside the flame. The shadow on the paper hull opens a tent flap and two small voices fall quiet."
+        }
+      ]
+    },
+    {
+      "name": "Tools for a cold house",
+      "lead": "Snow closes over the streets as soon as a footprint is made. In a workshop hanging from the roof, mix the glazier’s thaw and fit the lamp to the only window still dark in the row.",
+      "entries": [
+        {
+          "name": "The glazier",
+          "kind": "Maker · Windows",
+          "story": "The glazier wears a square of blue glass over one eye. With it she can find the oldest patch of frost in any window. She keeps such patches, carefully labelled, in a drawer full of summer postcards.",
+          "play": "Hold the lamp beneath her blue square. Pick out the dark sash that keeps its frost in the warm light. A bright pane sends you on to the next house.",
+          "model": "1.74 m glazier in a shearling coat and a square cobalt eyepiece. Tilt the filter down to overlay a frost pattern on the pane.",
+          "memory": "In her blue square I catch the last postcard of a holiday we kept postponing.",
+          "reveal": "Hold the blue square sideways. A postcard slips out of the frost, its hotel windows lit all the way to the sea."
+        },
+        {
+          "name": "Ash bloom",
+          "kind": "Reagent · Carbon",
+          "story": "On the inside of a cold chimney the ash grows in perfect little rosettes. Brush one into a jar and it goes flat. Add a breath of winter air and all its grey petals stand up again at once.",
+          "play": "Catch a rosette in the jar below the flue. Hold it in the rising snow to open its petals. A closed flower stays in the jar until the next cold gust.",
+          "model": "6 cm rosette of layered ash flakes. Fold the petals into a flat disc inside the jar and open them against the rising snow.",
+          "memory": "You know that flower from the wallpaper in a room that burned before they hung it.",
+          "reveal": "Watch an ash flower open from underneath. On the backs of the petals a wallpapered room assembles around the chimney."
+        },
+        {
+          "name": "Thawing blue",
+          "kind": "Bath · Thaw",
+          "story": "A spoonful of blue snow and an ash flower fill a vial with the colour of the sky just before breakfast. The mixture melts only the ice it touches. A flake on the outside of the vial will last for hours.",
+          "play": "Swirl the open ash flower with blue snow in the vial. Draw a line around the frozen socket. Fill breaks in the blue line to release the ice in one piece.",
+          "model": "11 cm glass vial of cloudy blue liquid. Trace a wet edge round a brass ring and lift away a single clear shell of ice.",
+          "memory": "The vial holds the exact colour of winter mornings before my street had houses.",
+          "reveal": "Tip the vial until the blue touches the cork. A street rises inside it, each house starting with its porch light."
+        },
+        {
+          "name": "Glass slippers",
+          "kind": "Part · Insulation",
+          "story": "The glazier calls the two little cups under a lamp its slippers. They are lined with felt cut from a child’s coat. The left one still has a fragment of a name stitched into the red cloth.",
+          "play": "Slip the felt cups over the two brass feet. Set the lamp on the test pane. If one side rattles, turn the cup until the stitched edge faces out.",
+          "model": "Pair of 4 cm clear glass cups with red felt inserts. Seat on separate foot pins and rock one loose foot during the test.",
+          "memory": "I miss a red coat I was too old to wear by the time it came off the loom.",
+          "reveal": "Turn the left cup inside out. The little felt pocket becomes a whole red coat hanging in a long, empty cloakroom."
+        },
+        {
+          "name": "The lamp socket",
+          "kind": "Instrument · Shelter",
+          "story": "There is a polished hollow in the sill the exact shape of the lamp. The brass inside is still warm. Either somebody has only just taken the old lamp away or this window has been waiting a very long time.",
+          "play": "Turn the fitted lamp into the dark sill. When both feet settle, leave it there to light the room. The glazier can free a stuck foot with more thaw.",
+          "model": "A 23 cm bronze base with twin cutouts and a quarter-turn latch. Warm the window from the sill upwards when both pins engage.",
+          "memory": "I used to warm my feet at that sill when the house was still a model in a shop window.",
+          "reveal": "Tap the warm brass from below. Beyond the hollow a child presses both feet to the glass of a model shop window."
+        }
+      ]
+    },
+    {
+      "name": "The unfinished lens",
+      "lead": "The last repair takes a coating off the glass. Work beside Nella to separate the light the lens has kept from the instrument that carried it. The room needs one and you will still need the other.",
+      "entries": [
+        {
+          "name": "Nella’s last wheel",
+          "kind": "Maker · Optics",
+          "story": "There is a wheel at the top of the canopy with the same worn notch as the one in the workshop. Nella rests her thumb there. The whole climb has taken her, by her account, the length of a single turn.",
+          "play": "Find Nella after the winter lamp is in its socket. Set the spare test lens in her wheel and turn the notch under her thumb to begin the final polish.",
+          "model": "Reuse the 1.58 m grinder. Cut a thumb notch into a horizontal brass wheel and pair one full turn with a slow movement of dawn.",
+          "memory": "That notch fits your thumb from all the turns Nella made before you met.",
+          "reveal": "Hold the notch still and let the workshop turn. Through the wheel’s centre you can see Nella finishing her first lens."
+        },
+        {
+          "name": "The dew bath",
+          "kind": "Bath · Release",
+          "story": "The leaves outside the house are made of glass. Each has gathered a drop of dew on its underside. In the grinding tray these drops come together in a perfectly round pool that reflects yesterday’s weather.",
+          "play": "Collect dew from three leaves and mix in the last of the fern polish. Test it on the spare lens. A green rim means it needs another drop of dew.",
+          "model": "Three 18 cm glass leaves with convex drops underneath. Merge drops on a 40 cm tray and clear a thin green edge around the pool.",
+          "memory": "I know yesterday’s weather in a place I’ve only ever seen upside down in a drop.",
+          "reveal": "Hang a dewdrop from the tip of the glass. A storm moves along an upside-down road inside it, one field at a time."
+        },
+        {
+          "name": "A silver backing",
+          "kind": "Layer · Reflection",
+          "story": "The silver behind the test lens comes loose like the skin on a saucer of milk. Lift it gently. On the underside a tiny square of lamplight lies exactly where a picture of your face should be.",
+          "play": "Float the silver from the test lens in the clear bath. Catch its square of light on the brass fork. If the film folds, lower it back into the dew.",
+          "model": "A 26 cm flexible silver disc over a jade lens. Peel from one edge with a curved rig and hold a square reflection on its underside.",
+          "memory": "For a moment I want my old room on the other side of the silver more than my own face.",
+          "reveal": "Lift the silver film against the sky. A little square of bedroom wall stays behind in the air, still warm to the touch."
+        },
+        {
+          "name": "The open setting",
+          "kind": "Instrument · Release",
+          "story": "Nella opens a gap in the brass ring with one turn of a screw. I always took the little seam for a fault in the casting. Through that gap there is just enough room for the last light of a room to get out.",
+          "play": "Turn the viewing glass until its gap faces the waiting sill. Rest it in the open fork and guide the borrowed light across. Lift it back before release to pause.",
+          "model": "Rotate a 32 cm brass setting between two pins. Draw a fine ribbon of light through the gap and widen it over the window ledge.",
+          "memory": "You’ve been waiting for this gap to open since the brass was still in the hill.",
+          "reveal": "Sight through the gap before releasing the light. A shaft runs down into the hill where the first brass ring is cooling."
+        },
+        {
+          "name": "A clear glass",
+          "kind": "Instrument · Optics",
+          "story": "You can see straight through the glass to the little desk again. There is a new scratch near the edge, the shape of a bird in flight. On the other side of the room Nella is looking for her spectacles.",
+          "play": "Once the house holds the light, lift the clear glass from the fork and return to the workshop. Keep it equipped to reveal the high gate on later visits.",
+          "model": "Retain the 26 cm jade disc and its forked silhouette. Remove the stored image, leave a fine bird scratch and preserve the gate glow.",
+          "memory": "I watched that bird fly out of a room I never lived in. Here is the line it left.",
+          "reveal": "Follow the bird scratch to the rim. A wing opens beyond the glass and a whole room of daylight slips out underneath."
+        }
+      ]
+    }
+  ],
+  "intro": "There are fingerprints on every miracle in the tower. Start at a lens grinder’s bench with a clean cloth. By the time you return, you will know how to bottle weather, fold a seaworthy hull and take the silver off a morning."
+}

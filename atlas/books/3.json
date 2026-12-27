@@ -1,0 +1,414 @@
+{
+  "title": "Rooms That Remember",
+  "intro": "Who shuts a door after the last person goes? In the tower even a kitchen can become a tomb. Keep one hand free as you walk. Most of the locks in these rooms are made for a human touch.",
+  "chapters": [
+    {
+      "name": "Two faces of the sky",
+      "lead": "Start with a small theft of light. A brass instrument leaves a clue behind on a desk. Two floors above it a greater instrument keeps time by the number of times you have passed through its door.",
+      "entries": [
+        {
+          "name": "The vacated desk",
+          "kind": "Study · Hidden clue",
+          "story": "Someone has set the brass foot of the glass right on top of a drawing. A few copper points stick out like the legs of a beetle. By the time you can see the whole pattern you are already part of it.",
+          "play": "At the desk press E to equip the viewing glass. Look down and use E again within 1.9 m to read the tracing about a second light.",
+          "model": "Oak top 3.09 m wide, green blotter and tilted chart. Hide the brass stand on pickup. Keep the compass inlay fixed.",
+          "memory": "That inkblot was my first mistake as his apprentice. We never met.",
+          "reveal": "Kneel under the desk. Below the inkblot hangs a tiny black island with a lamp burning in the apprentice’s hut."
+        },
+        {
+          "name": "An absence in the ferns",
+          "kind": "Trial · Equipment",
+          "story": "The trees grow as though they have been keeping a place for somebody tall and very thin. The first time I came here I could see straight through to the fog. I had left the glass at the shop.",
+          "play": "Walk between the trunks with the glass equipped. If the far ring is missing, turn back and use the city ring to collect the glass.",
+          "model": "A 30 m grove with an oval of luminous brass 10 m ahead of entry. Toggle the entire oval with the equipped glass.",
+          "memory": "I miss the swing that hung in that gap. Both trees are smooth where the ropes would bite.",
+          "reveal": "Stand between the trunks and look straight down. A swing runs back and forth through your shadow, scattering green dust."
+        },
+        {
+          "name": "Cradle of the moon",
+          "kind": "Study · First visit",
+          "story": "The crescent has a dark back. From the side you can see how a sliver of milk has been fitted to a ball of slate. Nine little lights keep the night sky from falling out of its frame.",
+          "play": "Use E at the lunar dial on your first arrival. Reading it records a clue here. You can still leave and return if you missed the inscription.",
+          "model": "A 1.13 m slate sphere with a raised selenite crescent. Turn it inside tilted orbits with a 42 mm vertical bob.",
+          "memory": "At bedtime I counted those nine lights from a cot in a house my parents only drew.",
+          "reveal": "Bring one eye level with the lowest orbit. Nine lamps come to rest over a cot made of pencil lines."
+        },
+        {
+          "name": "A room between hours",
+          "kind": "Trial · Return",
+          "story": "The secret of this clock is a short walk through the woods. You can spend all night beneath the moon and it will never set. Step out into the green air and a whole night can pass behind your back.",
+          "play": "Use the door behind you. In the Grove, turn around and use the nearby ring to go back up. The clock counts arrivals even if you skip the dial.",
+          "model": "Pearl ellipse on a 2.67 m tiled door. Mask the cut to the trees with a fade. Place the return view facing away from the ring.",
+          "memory": "I spent my favourite summer in the time it took that door to swing shut behind me.",
+          "reveal": "Prop the door open with your heel. In the thickness of the wood a field of barley ripens from left to right."
+        },
+        {
+          "name": "Cradle of the sun",
+          "kind": "Study · Second visit",
+          "story": "The blue wash on the stone has gone the colour of a peeled orange. Where the moon kept a small company of stars, a sun holds out thirty-two sharp rays. My hands warm up long before the first ray touches them.",
+          "play": "Approach the instrument on visit two or later and press E to record the sun. If you missed it on the way down, come back through the high ring.",
+          "model": "A 1.02 m sphere inside alternating long and short gold rays. Swap both body and light on arrival. Float through 59 mm.",
+          "memory": "I know the smell of those hot gold rays from the winter our town went without a sun.",
+          "reveal": "Walk behind the longest ray. A town of snow roofs lies in its shadow, with one bright lane where you stand."
+        }
+      ]
+    },
+    {
+      "name": "The buried laundry",
+      "lead": "A roof built over a roof built over a roof. At the bottom of the pile a laundry still takes in weather for washing. Follow a line of wet hems to find the one sound the washers could never get out.",
+      "entries": [
+        {
+          "name": "Brass washhouse",
+          "kind": "Study · Hidden clue",
+          "story": "Every tub has a lip dented in exactly the same place. Hold your ear near the dent and you can hear where the rain has been. First a roof, then a line of shirts, then a small room built to hold the noise.",
+          "play": "Tip the basin with the shirt stamped on its rim. The matching laundry door steams open. Other basins pour back into the common drain.",
+          "model": "Three 1.2 m hammered brass tubs on short axles. Stamp distinct raised symbols at the dents. Animate one sheet of steam.",
+          "memory": "The lip of every tub fits my chin. I grew up in the steam here before they built the roof.",
+          "reveal": "Rest your chin on the first dent. The room rises around you until the washcloths overhead are as big as sails."
+        },
+        {
+          "name": "The sheet maze",
+          "kind": "Maze · Sightline",
+          "story": "A whole street hangs here by wooden pegs. Silhouettes of windows and railings show through the cotton. One tiny window contains a hand with its finger pointed down, sewn in dark green thread.",
+          "play": "Stand where the two half windows line up. Follow the finger to the low hatch. Lost among the sheets, follow bare boards back to the tubs.",
+          "model": "Hang 2.4 m cotton panels in staggered rows. Pin upper corners, ripple hems and keep embroidered sight marks still.",
+          "memory": "In the embroidered window of a street I never lived on, my mother still waves me in.",
+          "reveal": "Part the sheets at the stitched window. A warm kitchen extends sideways through the seam, just wide enough for your hand."
+        },
+        {
+          "name": "Dry cistern",
+          "kind": "Lock · Sequence",
+          "story": "Three mouths of green copper open into a perfectly dry tank. Rings of old water climb the walls like anniversaries. On each ring somebody has drawn a mouth with a different number of teeth.",
+          "play": "Turn the taps in order from the lowest stain upward, matching teeth to notches. A wrong tap drains the tank and exposes the sequence again.",
+          "model": "A 4 m brick cylinder with three copper valves. Raise a flat water surface below the walkway. Float a key on cork.",
+          "memory": "You probe the gap in your teeth. The cistern still has the milk tooth you lost next spring.",
+          "reveal": "Look back into the drained tank from its lowest step. A white tooth the size of a house has taken the place of the stairs."
+        },
+        {
+          "name": "Tomb of a storm",
+          "kind": "Tomb · Release",
+          "story": "The washing women used to put the last thunder of summer in a jar and seal the lid with beeswax. In winter they could get a little of it out on the point of a pin. This one rattles in the dark.",
+          "play": "Take the floating key to the jar cabinet. Open just the vent to send thunder up the flue. The wax keeps the rest of the storm in reserve.",
+          "model": "Set a 0.6 m green jar in a stone niche. A brass vent turns a quarter circle. Pulse a violet cloud inside the glass.",
+          "memory": "We used to save the thunder for my birthday. The wax still bears a date no calendar has.",
+          "reveal": "Hold the seal against the lamp. In its thin amber edge a birthday table shakes as thunder runs under the plates."
+        },
+        {
+          "name": "The ear of the roof",
+          "kind": "Trial · Capture",
+          "story": "Thunder wakes a gutter shaped like the inside of an ear. The cup beneath it is bone dry even as the drops strike the tin. Lift it carefully and the whole wet evening comes away in your hand.",
+          "play": "Hold the tin cup under the open flue until the three rings appear. Take it to the school. A dropped beat leaves the cup in reach for another try.",
+          "model": "A 0.12 m tin mug with a loop of rolled sheet metal. Show three concentric ripples of light on its dry inner wall.",
+          "memory": "Your ear against the tin, you hear the rain on a tent you begged for and never got.",
+          "reveal": "Turn the empty cup upside down over your eye. Daylight seeps through the red seams of a canvas tent."
+        }
+      ]
+    },
+    {
+      "name": "The sunken register",
+      "lead": "Under the painted lines of a swimming hall lies a school day that has yet to end. Bring the sound of rain. The ferry can carry you to the desks, but only a pupil can let you out.",
+      "entries": [
+        {
+          "name": "A gym full of rain",
+          "kind": "Study · Hidden clue",
+          "story": "A red ball rolls along the ceiling. So do two blue ones. In the floor below them you see their reflections bob and part each time a fresh drop lands. Somewhere under your feet is the way to the ferry.",
+          "play": "Trace the red reflection to the drain and open its grate. The water drops a handspan, enough to show the steps. The blue trails loop back.",
+          "model": "A 16 m varnished court under a shallow reflective plane. Roll three 22 cm rubber balls on splines with matching floor ghosts.",
+          "memory": "A ball thumps overhead. My knees sting from a game that was called off before it began.",
+          "reveal": "Lie on the centre stripe and follow the red ball. On the ceiling a pair of bare knees slides to a stop beside you."
+        },
+        {
+          "name": "The ferry bell",
+          "kind": "Lock · Resonance",
+          "story": "The bell by the deep end has been hung upside down. A ring of rust shows how full it ought to be. A boatman on the far side lifts one hand to his ear whenever the roof begins to creak.",
+          "play": "Play the rain from your cup into the bell. When the rust line glows, board the ferry. If you step off early it waits against the wall.",
+          "model": "Upturned 0.8 m iron bell on a tiled pier. Chase the rust seam with blue light and shiver the mooring rope in time.",
+          "memory": "The rust tastes of the first summer I worked the ferry, a hundred years before the flood.",
+          "reveal": "Duck beneath the bell stand. Below the rust line a dry ferry office still has your lunch wrapped on its counter."
+        },
+        {
+          "name": "Cloakroom for two",
+          "kind": "Lock · Balance",
+          "story": "Two coat hooks droop under the weight of one wet scarf. Underneath, two pairs of shoes are tucked neatly heel to heel. The little ones are full of chalk and the big ones are full of water.",
+          "play": "Lift the scarf and drape one end over each hook until both point level. An uneven hang tilts the floor mirror toward the lighter end.",
+          "model": "A 1.4 m knitted scarf with three drape poses. Link twin sprung brass hooks to a pivoting mirror and a latch in the skirting.",
+          "memory": "One wet scarf between us, and I miss the twin I only had on rainy days.",
+          "reveal": "Put your shoes beside the smaller pair and face the mirror. A second cloakroom opens behind you in the rain."
+        },
+        {
+          "name": "The alphabet vault",
+          "kind": "Maze · Sightline",
+          "story": "The walls are lined with pieces of blackboard. Each has half a letter and a date in careful chalk. A row of sticks and loops follows Z. The corridor gets narrower with every passing year, until you can reach both walls at once.",
+          "play": "Look down the aisle through the glass. Pair the chalk halves across the gap to spell DESK. A wrong pair leaves a white smudge you can wipe away.",
+          "model": "A 7 m slate passage with four pairs of sliding plaques. Snap letter halves to the same sightline. Fade chalk dust on reset.",
+          "memory": "I could still write our extra letter, the one the teacher kept just for days under water.",
+          "reveal": "Look along the wall from the last plaque. The chalk after Z stands out into the aisle like a ladder down into blue water."
+        },
+        {
+          "name": "The last desk",
+          "kind": "Tomb · Inscription",
+          "story": "Under the lid of the desk with the chipped foot lies a silver pin, bent nearly double. Somebody scratched a single name into the slate. Run a finger over the grooves and you can feel how hard they pressed.",
+          "play": "Rub chalk over the slate inside the desk. Read the recovered name to open the orchard stile. The letters stay legible when you come back.",
+          "model": "An oak desk 0.68 m tall with a hinged lid. Blend chalk into engraved strokes on a 24 cm slate. Chip the front foot.",
+          "memory": "The name dates back two hundred years. My hand still aches where I bent the pin.",
+          "reveal": "Sight along the bent pin. The groove of your name winds away as a cobbled street, worn low where the letters meet."
+        }
+      ]
+    },
+    {
+      "name": "A hill of hollow pears",
+      "lead": "The orchard keeps a bell for every name the school has lost. Some lie so deep under the hill that the roots have grown through their handles. Carry the slate where the mist is thickest.",
+      "entries": [
+        {
+          "name": "Orchard of knots",
+          "kind": "Maze · Sequence",
+          "story": "A red bow marks each fork in the row. I used to follow the longer tail until I noticed that the wind changed its mind every few minutes. The knots themselves have always leaned the same way.",
+          "play": "Take the turn indicated by each fixed knot. Three correct turns reveal a root stair. A wrong turn leads past the last bow you read.",
+          "model": "Pear boughs 1.8 m above the path. Skin two silk tails to the wind and lock the bulky knot to a left or right twig.",
+          "memory": "My left hand ties the bow the way a little sister I never had taught me.",
+          "reveal": "Circle the first tree backwards. A child’s left hand works on a second bow just inside the bark."
+        },
+        {
+          "name": "The wind crypt",
+          "kind": "Tomb · Release",
+          "story": "There are plugs of carded wool in the pipes of the hill. One has the grey ends of a sheep that has slept out in bad weather. A little warm air leaks around it and stirs the hairs on your wrist.",
+          "play": "Pull the grey plug to fill the crypt with wind. White plugs whistle in warning and seat themselves again. Follow the moving grass to the bronze.",
+          "model": "A 3 m turf vault with ceramic pipes. Lift one 15 cm tuft of wool on a short track. Bend grass away from the opened pipe.",
+          "memory": "That soft draught used to find my toes through a trapdoor we drew on the bedroom floor.",
+          "reveal": "Lift the wool to your cheek. Through the pipe you can see the soles of two bare feet dangling through a chalk square."
+        },
+        {
+          "name": "A moth in the bronze",
+          "kind": "Study · Hidden clue",
+          "story": "One moth has left a portrait in powder. Two pale wings printed on the side of a bell make it look, from far off, as if the metal has grown ears. A line of writing runs between them.",
+          "play": "Catch the wing marks in the glass and read from the narrow ends out. A backward reading gives the old orchard rhyme instead of the bell order.",
+          "model": "Curved bronze panel 1.5 m across. Use a dusty wing decal and a grazing highlight to separate the two lines of script.",
+          "memory": "Dust on my thumb, and I can sing all six verses in a language the orchard forgot.",
+          "reveal": "Cup the wing print in your palms. Six rows of pear trees rise from the powder, each humming a different verse."
+        },
+        {
+          "name": "The namesake",
+          "kind": "Lock · Resonance",
+          "story": "One bell has worn very thin where a small hand would touch it. Beneath the rim, in the exact uneven hand of the drowned school, is the name. Even the place where the pin slipped is there.",
+          "play": "Match the inscription to your slate and draw the rope once. A different bell sheds a pear and falls quiet. The namesake keeps ringing.",
+          "model": "A 2.1 m cast bell with a polished patch at hand height. Hinge the clapper separately and make a single pear drop on a miss.",
+          "memory": "The bell calls me by the name my parents crossed out before I was born.",
+          "reveal": "Stand inside the bell and look up the rope. High above, a pencil keeps crossing out your name on a kitchen calendar."
+        },
+        {
+          "name": "The road asleep",
+          "kind": "Trial · Passage",
+          "story": "At first I took the ridges in the moss for the backs of sheep. Then the first stone turned over in its sleep and showed the white stripe down its middle. The hill had been keeping a road warm.",
+          "play": "Walk along the stripe after the named bell sounds. Wait on a flat stone if the next one is still rolling. The stripe stays lit all the way to the train.",
+          "model": "A row of 1.6 m basalt sleepers with chalk stripes. Roll them in a travelling wave, locking each flat before opening the path.",
+          "memory": "You miss the jolt that woke you in the back seat, miles along a road still asleep in the hill.",
+          "reveal": "Press an ear to the last sleeping stone. A back seat rolls past under the road with your coat folded into a pillow."
+        }
+      ]
+    },
+    {
+      "name": "The long compartment",
+      "lead": "The railway built a carriage for people who never caught their train. You can reach it by walking against the motion of the wheels. Take care what you put down there, even for a minute.",
+      "entries": [
+        {
+          "name": "The wrong end of a train",
+          "kind": "Maze · Direction",
+          "story": "A brass rail runs the length of the sleeper. Brush it with the back of a knuckle and you can feel the wheels counting the miles. Halfway along, under a patch of green velvet, the count runs backwards to a station I know only by the smell of warm bread.",
+          "play": "Follow the rail against the travelling pulse. At the velvet patch turn into the unnumbered berth. Following the pulse brings you back to the tea cart.",
+          "model": "A 9 m corridor with a fluted brass rail. Sweep a bright reflection along its length and reverse it at the velvet splice.",
+          "memory": "For one warm inch of velvet my hand is small enough to fit inside my father’s again.",
+          "reveal": "Slide a finger under the velvet. The corridor shrinks to the length of a palm and a larger hand curls round the far end."
+        },
+        {
+          "name": "Berth of the salt bride",
+          "kind": "Tomb · Inscription",
+          "story": "A wedding dress lies tucked up under the blankets. The raised dots in the lace are little crystals of salt. On the pillow somebody has left a note in a neat hand asking to be woken at the sea.",
+          "play": "Lift the lace toward the reading lamp to cast a carriage number on the pillow. Leave the crystals in place. Lowering the lace restores the note.",
+          "model": "A 1.9 m berth with a dim amber sconce. Use a cutout lace hem on a curved rig and project the number onto a linen pillow.",
+          "memory": "I can taste the salt on my fingers from carrying her train at a wedding she called off.",
+          "reveal": "Pull the blanket back as far as the pillow. The lace runs on down an empty aisle to a pair of wet shoes at the altar."
+        },
+        {
+          "name": "The missing carriage",
+          "kind": "Lock · Sequence",
+          "story": "Inside the baggage case a toy railway goes round a hill painted on a tin of biscuits. One pair of wheels runs by itself. A twist of lace caught in the axle waves whenever it passes the station.",
+          "play": "Set the carriage marked with the number from the lace on the loose wheels. A mismatch rolls into a siding where you can pick it up again.",
+          "model": "A 0.95 m oval track around a painted tin. Snap wooden carriages to magnetic axles. Split the rail at a spring turnout.",
+          "memory": "You know which side to wave from as the tiny train passes a station that was never built.",
+          "reveal": "Wave at the tin hill through the luggage handle. A platform slides out of the painting to let your shadow board."
+        },
+        {
+          "name": "A place laid for air",
+          "kind": "Trial · Restraint",
+          "story": "The dining car is full. At least that is what the place settings say. Opposite you a clean white napkin rises and falls very gently, like the chest of a person sleeping under a sheet.",
+          "play": "Hang your bag on the rack hook and sit across from the empty place. If you put anything on the seat, move it to the hook to let the train continue.",
+          "model": "A 0.52 m velvet cushion with a subtle compression pose. Pin one napkin corner under a plate. Breathe through the other three.",
+          "memory": "I still move my cup to make room for the elbow of the stranger who never sat down.",
+          "reveal": "Lower your head to the level of the cup. In the tea a bent elbow nudges a second table up against your own."
+        },
+        {
+          "name": "The punch room",
+          "kind": "Lock · Impression",
+          "story": "All the paper in the train passes through the little room at the end of the saloon. A silver jaw hangs open above a roll of tickets. Between its teeth is a hole the precise shape of a lit window.",
+          "play": "After the guard checks the empty seat, feed the blank strip to the press. Take the ticket home. A short pull leaves the paper attached.",
+          "model": "Mount a 0.4 m nickel punch on a walnut desk. Pivot the jaw, advance the roll and swap in a ticket with a window cutout.",
+          "memory": "That neat square of waste paper is the kitchen window I left lit in another life.",
+          "reveal": "Catch a scrap beneath the press and hold it to the dark. Beyond its edge someone moves about a kitchen, setting out two bowls."
+        }
+      ]
+    },
+    {
+      "name": "The drowned lighthouse",
+      "lead": "A lamp still burns below the waterline. The keepers wrote down the way to it, then folded their instructions into the very islands they described. The first fold is the one in your pocket.",
+      "entries": [
+        {
+          "name": "Crease room",
+          "kind": "Lock · Fold",
+          "story": "A long table slopes into the water. In place of a cloth there is a diagram of two hands with the fingertips touching. The space between their thumbs is just the size of the window in your ticket.",
+          "play": "Place the punched window over the thumbs. Fold along the lit edges to make a boat for the lamp. Lift a corner to undo the last crease.",
+          "model": "A 0.23 m cream ticket in six rigid paper panels. Hinge along scored lines. Keep the punched window visible on the bow.",
+          "memory": "Your thumbs find the fold a sailor taught you on the voyage you watched from shore.",
+          "reveal": "Pinch the ticket into a shallow V and peer along it. A sailor on the fold waves to a much larger you on the shore."
+        },
+        {
+          "name": "Chartwell",
+          "kind": "Study · Hidden clue",
+          "story": "On the wall of the well a coastline unrolls as the tide goes out. Whole villages slip into view, as small as the letters of a book. One jetty is drawn with the same red ink as the palms of the hands.",
+          "play": "Wind the bucket down until its shadow touches the red jetty. Read the hull mark in the glass. Release the handle to try another depth.",
+          "model": "A 2.6 m paper cylinder with curled map edges. Rig a bucket on a vertical track and cast its hull shadow on the inner wall.",
+          "memory": "One turn of the winch and I’m eating ices with my grandmother as a girl on the pier.",
+          "reveal": "Lean over the well until the bucket hides the jetty. Two children lean out from under it with dripping ice creams."
+        },
+        {
+          "name": "The keel cemetery",
+          "kind": "Tomb · Passage",
+          "story": "The ships were put to bed keel up. Through the ribs you can see lists of groceries, a recipe for ink and one long apology written over and over again. An old keel makes a fine bridge at low tide.",
+          "play": "Cross beneath the wreck bearing the hull mark. Other ribs lead to small reading bays. Climb the paper steps back to the mark at any tide.",
+          "model": "An 8 m paper hull on split cedar ribs. Let torn margins flutter independently. Use a fixed dry ledge above the water.",
+          "memory": "My shopping list lines the hull. I miss Sunday suppers with the crew of a ship lost before my time.",
+          "reveal": "Step between the ribs and unfold the shopping list. An extra place slides out at a long table under the seabed."
+        },
+        {
+          "name": "Tide lock",
+          "kind": "Lock · Balance",
+          "story": "Two glass chambers take turns being the sea. A brass fish hangs exactly halfway between them, its tail trapped in the hinge. Each time the water changes sides the fish tries to turn around.",
+          "play": "Level both chambers with the sluice wheel. When the fish lies flat, slide the bolt under its nose. Overshoot and the wheel turns freely back.",
+          "model": "A 2 m double tank with linked water planes and visible graduations. Tilt a brass pointer fish around its tail pin.",
+          "memory": "We used to wind that brass fish by the bed and fall asleep as the sea changed sides.",
+          "reveal": "Turn the wheel from the far side. Water drains out of a bedroom at the bottom of the tank, leaving the sheets perfectly dry."
+        },
+        {
+          "name": "A fire under glass",
+          "kind": "Trial · Rescue",
+          "story": "The old keeper has left the light on under a diving bell. Behind the steamed glass a flame the size of a fingernail leans constantly toward the north. The nearest shore is already white with snow.",
+          "play": "Float the folded ticket under the raised bell and lower the lamp into it. If the tide lifts it away, pull the boat back on its thread.",
+          "model": "A squat mica lantern 0.14 m high with a wire bail. Suspend it on a pulley and bias the flame toward the snowy shore.",
+          "memory": "How many winters I spent trimming that wick in a lighthouse I first saw this morning.",
+          "reveal": "Shade the flame with your thumb. The bell fills with a spiral staircase worn smooth on the side where you used to climb."
+        }
+      ]
+    },
+    {
+      "name": "The upside-down street",
+      "lead": "The houses have tipped over in the snow. A few things inside them still remember which way is down. Bring the little lamp from the sea and use those things to find a window that has gone cold.",
+      "entries": [
+        {
+          "name": "House on a hook",
+          "kind": "Maze · Direction",
+          "story": "A perfectly ordinary red house hangs from its doorknocker. Snow has settled on the bottom of the front step and the letter box yawns toward the sky. Someone has swept a neat path along the gutter.",
+          "play": "Walk the swept gutter to the attic door. Follow the dangling keys to find the floor inside. The roof rail catches a wrong turn.",
+          "model": "An inverted 7 m timber facade with a brass ring above the walk. Suspend keys on plumb chains. Fix the camera horizon.",
+          "memory": "My palm knows the weight of the knocker from the years before they hung a house on it.",
+          "reveal": "Look through the raised knocker. The whole red house swings inside the ring on the front door of a much smaller house."
+        },
+        {
+          "name": "Parlour of ashes",
+          "kind": "Study · Hidden clue",
+          "story": "The fireplace is up near the ceiling. A grey snowfall climbs slowly into its mouth, piece by piece, until a folded scrap on the rug is all that remains of the fire. It smells of bitter orange peel.",
+          "play": "Hold the lamp near the scrap to reveal a row of fruit marks. Keep the paper below the rising ash or wait for it to settle back on the rug.",
+          "model": "A soot-black grate 1.1 m wide with rising paper flecks. Reveal three stencilled fruits under a warm local light.",
+          "memory": "I smell peel on the fire and miss a Christmas my family spent in somebody else’s photograph.",
+          "reveal": "Follow one flake of ash up the flue. Through a square of firelight the family in a photograph turns to make room for you."
+        },
+        {
+          "name": "The cold pantry",
+          "kind": "Lock · Sequence",
+          "story": "In the jars of marmalade the peel has sunk to the top. A label on each lid gives the winter it was made. The last jar was put away in a year I remember very well, though I had yet to be born.",
+          "play": "Turn the lids in the fruit order on the scrap. A frost line joins the correct jars and outlines a window. A wrong lid turns back by itself.",
+          "model": "Five 18 cm amber jars on a sagging pine board. Rotate the enamel lids independently and grow a frost line across the glass.",
+          "memory": "That bitter strip of rind was mine. I held the spoon the winter my father cut his first tooth.",
+          "reveal": "Roll the last jar across the counter. A winter nursery revolves inside it and a silver spoon taps the glass for more."
+        },
+        {
+          "name": "A square of dark",
+          "kind": "Trial · Release",
+          "story": "From the pantry you can see straight into a street of warm windows. One pane is missing from the pattern. Against it the small flame stands perfectly straight for the first time since leaving the sea.",
+          "play": "Fit the rescued lamp into the bracket below the dark pane. Let go when the glass clears. The lamp stays there and lights the door beside it.",
+          "model": "A 0.9 m square sash with an iron cradle at its base. Blend frost to clear glass and warm the wall behind the player.",
+          "memory": "Every night I left a lamp for you in that window. The wall was solid brick until today.",
+          "reveal": "Peer between the lamp and its bracket. Inside the brickwork a staircase of lit windows climbs towards a knock at the door."
+        },
+        {
+          "name": "My height in pencil",
+          "kind": "Tomb · Inscription",
+          "story": "The door frame is striped with pencil marks. I know exactly which one I used to stretch to reach, and where the wood splintered when I tried to rub it out. I have never set foot in this house.",
+          "play": "Match the splintered mark to the line on the opposite wall through the glass. The attic opens. If you lose the line, stand on the worn mat.",
+          "model": "A 2.05 m painted jamb with a chipped edge at eye level. Put pencil marks on a decal strip and hinge the upper hatch.",
+          "memory": "The splinter is still under my thumbnail. We only ever drove past this house.",
+          "reveal": "Set your thumbnail against the splinter. The lawn runs sideways past the jamb and you are looking out of a moving car."
+        }
+      ]
+    },
+    {
+      "name": "The house of last things",
+      "lead": "The last house is built around a patch of morning. Every room has lent some light to the glass. To see where it belongs you must put all the old shadows back in their proper places.",
+      "entries": [
+        {
+          "name": "Vestibule of leaves",
+          "kind": "Maze · Sightline",
+          "story": "The glass leaves have laid a second forest on the floor. Its trees are made of shadows that split into colours at the edges. In one of the gaps I recognise the path I took the day I left the shop.",
+          "play": "Stand where the two broad trunk shadows meet. Follow the clear strip between them to the clock room. Coloured paths curve back to the door.",
+          "model": "A 6 m canopy of faceted glass leaves. Project two stable trunk shapes on limestone and drift the finer shadows around them.",
+          "memory": "My first long walk without a grown-up was under these trees, when they were still sand.",
+          "reveal": "Look back through a fallen leaf. Your first barefoot tracks are still filling with sand between the roots."
+        },
+        {
+          "name": "The timekeeper’s tomb",
+          "kind": "Tomb · Release",
+          "story": "Under a round stone with the hours cut into it sleeps the keeper of the clock. The hands still move, very slowly, apart from one that has caught on the tiny brass nail marking sunrise.",
+          "play": "Free the short hand when its shadow covers the nail. Miss the mark and the long hand carries the shadow round again. The lid stays shut.",
+          "model": "A 1.8 m limestone dial with two brass hands on concentric pins. Let the short hand flex against a raised nail before release.",
+          "memory": "My grandfather used to take me fishing in the hour caught under that nail.",
+          "reveal": "Slip a thread beneath the brass nail. It drops into a river under the dial and a second float bobs beside yours."
+        },
+        {
+          "name": "A mirror for two",
+          "kind": "Lock · Balance",
+          "story": "The mirror has two silver backs and no face. On one side a crescent shivers on the plaster. On the other a warm disc crawls along the skirting. Together they would make a circle with a seam down the middle.",
+          "play": "Turn the mirror until moon and sun meet at the window latch. If the beams cross too high, use the low handle to tip the frame down.",
+          "model": "Oval 1.5 m silvered mirror on twin pitch and yaw pins. Use two shaped light patches with a narrow seam on alignment.",
+          "memory": "I had a brother on the moon side of the glass. We shared a freckle by the ear.",
+          "reveal": "Turn your ear to the silver edge. Beyond a freckle in the glass, a boy cups his hand to hear you better."
+        },
+        {
+          "name": "A room lent to morning",
+          "kind": "Trial · Release",
+          "story": "There is a clean patch on the sill where a vase might have stood. You set the glass there and the grain of the wood fills with the colours of every room you ever left. The house takes one long breath.",
+          "play": "Use the glass on the cleared sill to give back the borrowed light. Lift it again to see the way home. The lens still works after the transfer.",
+          "model": "A 1.3 m oak sill with a worn circle. Carry a soft spectral band through the grain and leave the centre of the lens transparent.",
+          "memory": "You move aside for the vase, as you did on a thousand mornings in a house you never owned.",
+          "reveal": "Breathe on the clean circle. A vase of mist rises through the sill, its long roots trailing through the ceiling below."
+        },
+        {
+          "name": "The mark on the bench",
+          "kind": "Study · Return",
+          "story": "On the desk a ring of dust has formed around the place where the brass foot belonged. A thread of morning crosses it from the wrong side of the room. I set a finger in that line and it was warm.",
+          "play": "Back at the workshop, inspect the chart again to see where the light went. Leave the glass equipped so the way through the Grove remains open.",
+          "model": "Reuse the 3.09 m desk and add a 0.42 m dust ring. Wake a hairline of amber on the chart after the light has been returned.",
+          "memory": "There’s my small fingerprint in the dust. I envy the child who got to grow up here.",
+          "reveal": "Look at the dusty whorl through the clear glass. A child on a bicycle follows the ridges home, one turn at a time."
+        }
+      ]
+    }
+  ]
+}

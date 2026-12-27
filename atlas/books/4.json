@@ -1,0 +1,414 @@
+{
+  "title": "A Grammar of Light",
+  "chapters": [
+    {
+      "name": "The lesson of twice",
+      "lead": "Begin with a spell you can cast just by walking back into a room. The workshop holds a clue to it, the glass makes the climb possible, and the instrument changes while you are away.",
+      "entries": [
+        {
+          "name": "The desk tracing",
+          "kind": "Sign · Trace",
+          "story": "A circle printed on the desk has been hiding under a circle made of glass. Lift one and the other stays behind. Here is a small drawing that can tell you something about the future of a room you have yet to enter.",
+          "play": "Take the viewing glass with E. Look down at the tracing and press E again within 1.9 m to read the hint about a returning visitor.",
+          "model": "Use the 1.01 m sheet on green felt. Keep its copper compass fixed while the glass and stand vanish together.",
+          "memory": "There’s a whole afternoon of my childhood in that circle. The ink dried a century ago.",
+          "reveal": "Follow the compass line past its join. The paper curls into a stair and a small hand comes up carrying a pencil."
+        },
+        {
+          "name": "A ring in the trees",
+          "kind": "Sight · Reveal",
+          "story": "Count the rings as you walk through the ferns. One belongs to the city and waits behind you. The other hangs between the trees ahead, shining through a piece of air that looked perfectly ordinary a minute ago.",
+          "play": "Keep the viewing glass equipped and press E at the far ring to ascend. Without the glass, use the ring behind you to return to the desk.",
+          "model": "A gold ellipse with a 91 cm horizontal radius, a blue pendant and fine sparks. Gate its visibility on the equipped glass.",
+          "memory": "Your shortcut home has just appeared between two trees you’ve never seen.",
+          "reveal": "Look through the ring from behind a trunk. Your old street continues up the tree, with a porch light at every fork."
+        },
+        {
+          "name": "The second hour",
+          "kind": "Time · Return",
+          "story": "The moon is a black stone with a sliver of white light sunk into its side. Walk away and come back. A sun with thirty-two pointed rays has taken its place, though the pillars still stand exactly where they were.",
+          "play": "Read the moon with E, descend through the door and turn back to ascend again. Read the sun to record the second hour. Waiting in place will not turn it.",
+          "model": "Swap the 1.13 m slate globe for a 1.02 m sun on visit two. Change blue light to amber at the same pivot.",
+          "memory": "I miss falling asleep in that cold blue light. This is the first time I’ve been inside.",
+          "reveal": "Crouch until the moon slips behind the lowest hoop. A bed appears in its crescent with the blankets still rising."
+        },
+        {
+          "name": "The absent tutor",
+          "kind": "Wizard · Optics",
+          "story": "At the desk after sunrise a figure appears in the glass with one hand raised. There is no one standing on the other side. The figure draws a little half circle in the air and waits for you to finish it.",
+          "play": "After reading the sun and returning to the desk, trace the missing half with your gaze. Follow the fading arc again if the endpoints fail to meet.",
+          "model": "Frame a 14 cm ghost image in the lens. Clip a hand gesture to the curved surface and fade a gold arc behind the fingers.",
+          "memory": "She finishes a drawing I started in another child’s margin.",
+          "reveal": "Complete the tutor’s arc backwards. A long school corridor bends around the lens, ending at the back of your chair."
+        },
+        {
+          "name": "A spare reflection",
+          "kind": "Sight · Imprint",
+          "story": "There is a thumbprint on the glass that will never polish out. Inside its ridges the little desk lamp is still burning. Carry it into the wet market and the lamp will shine even when you close your eyes.",
+          "play": "Centre the lamp in the glass and hold still until the print glows. Carry that light to the roof. Returning to the bench refreshes a faint image.",
+          "model": "Layer a 2 cm whorl over the glass. Hold a tiny amber lamp reflection in its ridges as the surrounding scene changes.",
+          "memory": "In the whorl of your thumb a stranger is making your favourite breakfast on a little stove.",
+          "reveal": "Turn your thumb in front of the lamp. The shadow on the wall opens a kitchen drawer and takes out a small spoon."
+        }
+      ]
+    },
+    {
+      "name": "What the roof repeats",
+      "lead": "The roof wizard hears patterns in the drains that most people miss. Learn to pick out one drop, turn a short stretch of rain around and keep a sound safe in the empty part of a cup.",
+      "entries": [
+        {
+          "name": "The Gutter Wizard",
+          "kind": "Wizard · Weather",
+          "story": "The oldest stallholder wears an umbrella like a hat. Little copper chains hang all round its edge. When she nods at a customer they rattle out the exact rhythm of the rain over that person’s house.",
+          "play": "Show her the lamp print under the awning. Follow the chain that catches its light to a listening pipe. The chain hangs still outside the shade.",
+          "model": "1.54 m woman in a dark slicker with a ribbed umbrella crown. Rig six bead chains to swing independently on a nod.",
+          "memory": "The chains tap out a night of rain you slept through in a house that stayed a drawing.",
+          "reveal": "Stand directly under the wizard’s hat. Its ribs fan into attic rafters where a storm beats on a roof drawn in pencil."
+        },
+        {
+          "name": "Eavesdropping",
+          "kind": "Sound · Listen",
+          "story": "There are three long pipes in the wall of the laundry. Put an ear to the middle one and you can hear sheets being wrung out six floors above. Beneath the twist of linen runs a lighter, steadier beat.",
+          "play": "Listen at each pipe. Pick the one with three even knocks to mark its outlet. Watch the matching dents flash on the pipe if the room is noisy.",
+          "model": "Three 12 cm copper pipe mouths with flared lips. Bind concentric highlights and a local knock to the same pulse.",
+          "memory": "Hearing the sheets twist, I know which side of a bed I never slept in was mine.",
+          "reveal": "Put the glass to the quietest pipe. A row of beds stretches down the bore, their sheets turning as one."
+        },
+        {
+          "name": "Dry circle",
+          "kind": "Ward · Shelter",
+          "story": "A dry circle keeps the exact shape of the thing that cast it. The first one I made had two small ears where my fingers crossed the glass. For an afternoon the laundry cats refused to walk anywhere near it.",
+          "play": "Project the lamp print onto the marked outlet. Stand inside the dry patch to read the direction of the drops. Step out to move the patch again.",
+          "model": "A 1.5 m circle cuts a hard edge in the rain field. Feather the wet floor around it and add two small finger shadows.",
+          "memory": "My ears used to stick out like that in the shadow of a child born much later.",
+          "reveal": "Make the two finger shadows meet. Between them a dry tunnel opens through the rain at the height of a cat."
+        },
+        {
+          "name": "Rain in reverse",
+          "kind": "Time · Reverse",
+          "story": "One drop pauses at the point of a brass tooth. It swells, rolls up the gutter and takes a thread of smaller drops back into the cloud. Somewhere high overhead a woman is having trouble filling her kettle.",
+          "play": "Follow the marked drops upwards with the glass. A rising stream leaves one clear bead below the tooth. Lower the glass to start the fall again.",
+          "model": "Reverse a 2.4 m ribbon of falling water along its path. Hold one bead on a pointed spout and reflect the lamp inside it.",
+          "memory": "The drop goes up. You smell tea from the upstairs flat they never added to the plans.",
+          "reveal": "Trace one drop all the way up the gutter. It climbs the leg of a kitchen chair fixed to the underside of the cloud."
+        },
+        {
+          "name": "A cupful of weather",
+          "kind": "Sound · Keep",
+          "story": "For a second the cup sings more loudly than the whole roof. Then the metal falls quiet. Put the rim close to your cheek and you will feel the faint patter of rain on a street you can no longer see.",
+          "play": "Hold the tin cup under the clear bead. Cover it as the third ripple touches the rim to keep the rain call. Lift the lid to try again before leaving.",
+          "model": "9 cm tin cup with a fitted lid. Send three bright ripples out in sequence and let the last one linger under the rim.",
+          "memory": "I could get off at my stop by the sound inside that tin. The tram never ran here.",
+          "reveal": "Tip the sealed cup against the light. A tram circles the inside wall and stops at a tiny platform under your thumb."
+        }
+      ]
+    },
+    {
+      "name": "The damp alphabet",
+      "lead": "In the drowned school, a word can float for years between its first letter and its last. Follow the teacher’s chalk under the water, call the ferry and bring a missing name back to the surface.",
+      "entries": [
+        {
+          "name": "A teacher of tides",
+          "kind": "Wizard · Letters",
+          "story": "The teacher has kept a piece of chalk dry in the bend of his elbow. His sleeves drift out like two pale flags. He writes a question in the air, then turns each letter round so you can read it from the bank.",
+          "play": "Stand at the dry end of the hall and tip the sealed cup towards the teacher. He draws a hollow circle to show you where to put your breath.",
+          "model": "1.78 m teacher with rolled white sleeves. Fix a chalk nub to the index finger and rotate its floating marks towards the shore.",
+          "memory": "I flinch at the squeak I know is coming. The school closed before I was born.",
+          "reveal": "Walk round the teacher’s floating question. On the back, a chalk doorway opens into the classroom before the flood."
+        },
+        {
+          "name": "Chalk breath",
+          "kind": "Air · Inscribe",
+          "story": "At school we learned to breathe on cold windows before writing our names. It works just as well on a circle made of chalk. The trick is to stop in time to leave a little clear space for the ferry to see through.",
+          "play": "Cloud the chalk circle with one breath, leaving its centre clear. If it fills, wait for the mist to thin and copy the teacher’s short gesture.",
+          "model": "42 cm suspended chalk loop. Spread a milky mask inwards from the rough edge and clear it slowly in warm patches.",
+          "memory": "I leave a clear spot for my sister’s face. She and I only ever shared a photograph.",
+          "reveal": "Look through the clear part of your breath. A child on the far bank draws a second circle just inside yours."
+        },
+        {
+          "name": "The ferry call",
+          "kind": "Sound · Summon",
+          "story": "Turn the cup towards the water and the school roof comes back for a moment. Rain taps above every desk. Far down the hall a light moves sideways and a flat little boat noses through the double doors.",
+          "play": "Open the rain cup inside the chalk circle to call the ferry. Wait for the light to reach the steps. The cup keeps the pattern for a missed crossing.",
+          "model": "Track a 3.6 m flat ferry towards the landing. Couple the approach of a hooded light with expanding rings on the pool.",
+          "memory": "At the sound of the ferry I reach for a schoolbag that still hangs in an unopened shop.",
+          "reveal": "Wait at the landing after the ferry arrives. A shop window rises beneath the hull, schoolbags swaying on hooks."
+        },
+        {
+          "name": "An air pocket",
+          "kind": "Ward · Shelter",
+          "story": "The boatman wears a little ball of air on the end of a cord. Let it go and it spreads into a clear room beneath the surface. For a few breaths you can hear pencils rolling about in an open drawer.",
+          "play": "At the far rail, draw the chalk circle over the submerged desk. Reach through the opening for a slate. A broken circle lifts your hand back to safety.",
+          "model": "Open a 1.4 m ellipsoid through the water surface. Refract its upper edge, hold the desk steady and release bubbles on closing.",
+          "memory": "Somewhere in that bubble my pencil is still rolling off the desk of another child.",
+          "reveal": "Roll the bubble against a desk drawer. Through the keyhole a rolling pencil crosses an endless dry classroom floor."
+        },
+        {
+          "name": "The returning name",
+          "kind": "Sound · Restore",
+          "story": "There is a groove for each letter under the silt. As you follow them the teacher softly calls the roll. On the last name he lifts his head towards a hill that is only a smudge of green beyond the windows.",
+          "play": "Follow the grooves from the chipped corner to hear the missing name. Trace a letter again if it fades. Its completed outline travels with the slate.",
+          "model": "26 cm slate in a split beech frame. Fill shallow strokes with white light one at a time and retain the finished inscription.",
+          "memory": "You turn at the name you answered to for six years before your parents met.",
+          "reveal": "Lift the slate above the pool. The last letter opens a little locker in the reflection, with your coat still inside."
+        }
+      ]
+    },
+    {
+      "name": "Learning the wind",
+      "lead": "The name on the slate belongs to a bell. Its neighbours will try to sing along. Separate one thread of sound from the orchard and let a single note reach the great sleeper in the hill.",
+      "entries": [
+        {
+          "name": "The Bell Reader",
+          "kind": "Wizard · Sound",
+          "story": "The reader carries a horn so long its end has to travel on a wheel. At every tree he stops to turn the mouth of the horn towards the roots. The little wheel leaves one continuous track in the wet grass.",
+          "play": "Place the inscribed slate beside the reader. Turn his horn until the letters stir. The wheel track shows the direction to follow if the sound is faint.",
+          "model": "A 1.8 m brass horn on a small wooden wheel. Give the hooded reader a two-handed steering pose and print a narrow grass trail.",
+          "memory": "The squeak of his wheel takes me back to an orchard they planted after we left.",
+          "reveal": "Peer through the small end of the horn. Ahead of the wheel, an entire orchard grows in the groove of its track."
+        },
+        {
+          "name": "Thread of sound",
+          "kind": "Sound · Trace",
+          "story": "The name unwinds from the slate in a thread so fine you can see it only against the dark bark. On a windy day it blows across the whole orchard. Where it catches, a ribbon starts moving against the breeze.",
+          "play": "Raise the slate against a dark trunk. Follow the thread to the ribbon blowing uphill. If the thread snaps in the light, find the next patch of shade.",
+          "model": "Run a 4 m gold filament along a moving curve. Lift a silk ribbon against the wind at the point where the two ends meet.",
+          "memory": "My fingers ache from winding this thread in a winter that belongs to the tree.",
+          "reveal": "Wind a loop of the thread around a twig. The loop frames a room deep in the trunk where a spindle turns by itself."
+        },
+        {
+          "name": "Orchard hush",
+          "kind": "Ward · Silence",
+          "story": "A pear split by the rain lies under each of the lesser bells. Close your hand around one and a little silence falls from the branch. Even the moths seem startled by the sudden quiet of their wings.",
+          "play": "Cup a split pear beneath each neighbouring bell to quiet it. Open your hand to undo a choice. Leave the bell above the uphill ribbon free to sound.",
+          "model": "Three 12 cm split pears with amber flesh. Dampen the nearby bell swing and settle a veil of pollen when a pear closes.",
+          "memory": "You miss the racket of wings in the bell that has been silent since it was cast.",
+          "reveal": "Split the silence with a fingertip. A thin slice of the bell swings aside to show an attic full of sleeping wings."
+        },
+        {
+          "name": "Calling by name",
+          "kind": "Sound · Name",
+          "story": "The name fits into a row of tiny hollows just above the lip of the bell. For one instant the letters stand out like beads of warm wax. Then a note passes straight through your ribs and into the ground.",
+          "play": "Align the name with the hollows and strike once. An unmatched letter drops back to the slate. Restore the missing stroke and turn the glass again.",
+          "model": "78 cm bronze bell with a band of recessed letters. Pulse warm light along the inscription and flex the hanging strap.",
+          "memory": "The hollows fit my name in the alphabet I was going to learn next summer.",
+          "reveal": "Read the name from inside the bell. The letters resolve into lit windows on the far side of a night street."
+        },
+        {
+          "name": "Wake the road",
+          "kind": "Air · Awaken",
+          "story": "Below the grass a very long back arches, first at one end and then at the other. The fog rolls off it in blankets. A track with two bright rails runs all the way to the edge of evening.",
+          "play": "Follow the travelling note downhill with your gaze. Cross when both rails settle level. If the road rolls again, wait at a ribbon post for the next breath.",
+          "model": "Animate a 12 m section of road over linked ribs. Send a slow lift along them and draw fog away from the two metal rails.",
+          "memory": "I could draw the whole railway from the nights I spent asleep inside the hill.",
+          "reveal": "Rest an ear against the rail before it settles. A station platform passes underneath you inside the sleeping hill."
+        }
+      ]
+    },
+    {
+      "name": "A spell for one less",
+      "lead": "Every reflection in the sleeping car takes up a little room. Count the passengers twice, give a restless shadow a place to go, and keep one red cushion clear until the train reaches the sea.",
+      "entries": [
+        {
+          "name": "The Carriage Mage",
+          "kind": "Wizard · Reflections",
+          "story": "The conductor’s violet coat has nine buttons in the carriage and ten in the window. When he bows, the extra button rolls down the pane and stops at the place where the next lesson is about to begin.",
+          "play": "Walk beside the conductor’s reflection. Touch the pane where the loose button stops to reveal a second aisle. A tap anywhere else calls him back.",
+          "model": "1.8 m conductor in violet wool. Mirror the upper body beyond the pane and run an extra brass button down a separate path.",
+          "memory": "You miss the extra button as soon as it falls. You sewed it on in his reflection.",
+          "reveal": "Follow the tenth button below the window frame. A tiny tailor pulls it through a hole in the floor of the next car."
+        },
+        {
+          "name": "Window double",
+          "kind": "Sight · Double",
+          "story": "Look at the glass just as the train leaves a lamp behind. For a second you can see the country outside and the people inside with equal clearness. Someone in the aisle is counting you too.",
+          "play": "Raise the glass as a lamp recedes and hold the two rows of seats together. The unpaired passenger casts a long shadow. Another lamp follows each bend.",
+          "model": "Blend a reflected 2.2 m train bay over the salt flats. Stretch a single extra shadow down the aisle at equal exposure.",
+          "memory": "In the glass I’m coming back from the trip I’m still saving up to take.",
+          "reveal": "Match your face to the returning traveller’s. The two aisles join behind your head and the rear doors open in both."
+        },
+        {
+          "name": "Borrow a pause",
+          "kind": "Time · Borrow",
+          "story": "There is a pause between the two clicks of the wheels at a joint. A carriage mage can lift it out and spend it elsewhere. Passengers who sleep through this business sometimes wake with the hiccups.",
+          "play": "Catch the gap between two wheel clicks by closing the glass. Open it near the shadow to slow its stride. Watch the paired floor lights for the same gap.",
+          "model": "Use two 6 cm floor lights alongside a timed wheel sound. Slow the shadow alone and keep the passing landscape moving.",
+          "memory": "Two clicks and you feel the old delight of staying up past a bedtime you never had.",
+          "reveal": "Hold the pause against a reading lamp. A midnight bedroom opens inside its shade, the clock stuck between ticks."
+        },
+        {
+          "name": "Room for one",
+          "kind": "Ward · Vacancy",
+          "story": "The extra shadow would like a seat. You can see it trying the edge of the cushion with one careful hand. The conductor unfolds his newspaper and a rectangle of darkness opens between the columns.",
+          "play": "Draw the shadow from the empty seat onto the open paper. Fold the page when its fingers clear the seam. If a fingertip remains, open the paper again.",
+          "model": "A 55 cm newspaper spread with a dark moving hand mask. Fold both leaves around the shadow and clear the velvet seam.",
+          "memory": "I recognise the little hand in the paper from the years my shadow spent at school.",
+          "reveal": "Unfold just one corner of the newspaper. Between the columns your shadow is hanging up a coat in a school corridor."
+        },
+        {
+          "name": "A printed promise",
+          "kind": "Sign · Passage",
+          "story": "At the press the conductor lifts the corner of a printed ticket. A faint grey hand waves goodbye on one side. The other carries the word you had been hoping to read since the rain started falling in the arcade.",
+          "play": "Keep the seat clear through inspection and collect the ticket at the press. Tilt it to reveal its folds. The conductor waits if the shadow returns.",
+          "model": "14 cm pale ticket with a torn corner. Fade a waving hand into the grain and reveal diagonal lines at a grazing angle.",
+          "memory": "You can smell the front hall of an unbuilt house through that one printed word.",
+          "reveal": "Place the ticket flat against the glass. The white space under the print becomes a lit letterbox facing into a hall."
+        }
+      ]
+    },
+    {
+      "name": "An atlas afloat",
+      "lead": "The sea on an old chart looks perfectly flat until you lift one corner. A witch in a coat of maps teaches you to shorten a crossing, hold back a tide and carry fire through a wave.",
+      "entries": [
+        {
+          "name": "The Chart Witch",
+          "kind": "Wizard · Distance",
+          "story": "I found her sewing two coastlines together on the pier. Little waves slid across her lap every time she drew the thread tight. When I asked how far it was to the lamp, she held up two fingers a thumb’s width apart.",
+          "play": "Show the witch the creased ticket. Touch the two coastlines she joins to mark the landing. A loose stitch means one point lies outside the chart.",
+          "model": "1.6 m seated figure in overlapping map leaves. Pin a moving cord between both hands and draw two paper edges together.",
+          "memory": "I miss a seaside town the witch made this morning with three small stitches.",
+          "reveal": "Pull gently on a loose stitch in the witch’s coat. Two headlands part to reveal a seaside town folded between them."
+        },
+        {
+          "name": "A fold of distance",
+          "kind": "Space · Fold",
+          "story": "Fold the ticket until the two ends of the printed line touch and a narrow keel rises between them. In the hollow above the keel there is just enough space for a traveller who is willing to sit very still.",
+          "play": "Bring the marked points together along the lit creases. Launch the ticket boat from the pier when the bow rises. Flatten a wrong fold to try again.",
+          "model": "Transform a 14 cm ticket into a 2.8 m skiff through hinged panels. Keep the torn corner visible as a pennant at the bow.",
+          "memory": "That narrow crease in my ticket is the valley where someone else taught me to swim.",
+          "reveal": "Open the ticket halfway over the water. The valley of the crease fills with an inland lake and one occupied canoe."
+        },
+        {
+          "name": "True north",
+          "kind": "Sight · Bearing",
+          "story": "The needle on this sea turns towards the warmest thing it can remember. On my first crossing it pointed straight back at the dining car. It took an effort to think of anything beyond the soup.",
+          "play": "Hold the lamp print from the workshop over the compass. Follow the needle to the light beyond the islands. Lower the glass to check the pier bearing.",
+          "model": "An 11 cm ivory dial set into the prow. Swing a blue needle between two bearings and steady it beneath a warm reflection.",
+          "memory": "The needle points back to a soup I’ve craved since childhood. The recipe was lost at sea.",
+          "reveal": "Turn the compass upside down. A little dining car circles the underside of the dial, going faster near the hot soup."
+        },
+        {
+          "name": "Tide on a string",
+          "kind": "Time · Tether",
+          "story": "The witch keeps a length of low tide wound round a stick. Pay out a little string and a wet staircase appears on the side of the island. Barnacles open and shut like children testing a row of tiny doors.",
+          "play": "Unwind the cord as the water withdraws. Tie it at the first exposed step to hold the tide. Release it from the boat if the lower steps stay covered.",
+          "model": "Four paper steps over 1.2 m of rise. Slide a wet edge down their faces as a linen cord unwraps from a driftwood spindle.",
+          "memory": "You know which step used to hurt your bare feet when the staircase was still a wave.",
+          "reveal": "Look beneath the last wet step. The rest of the staircase runs straight up through a wave that never quite breaks."
+        },
+        {
+          "name": "A dry flame",
+          "kind": "Ward · Shelter",
+          "story": "The lamp burns inside a sphere of seawater turned inside out. Tiny fish swim up to its surface and stare into a little pool of dry air. Their faces are the first things to appear on the rescued glass.",
+          "play": "Draw the school’s air circle around the flame before lifting the lamp. Hold the circle until the lamp is aboard. If it breaks, the tide sets the lamp back.",
+          "model": "Enclose a 28 cm copper lamp in a refractive shell. Keep the flame steady and move three small fish outside the boundary.",
+          "memory": "I see my favourite fish from the bowl my parents nearly bought.",
+          "reveal": "Touch the inside of the air sphere with the glass. The fish swim out through a round window into a dry sitting room."
+        }
+      ]
+    },
+    {
+      "name": "The weather indoors",
+      "lead": "The houses hang from their streets like fruit. To reach the one you remember, decide which way the weather is falling and learn to follow a footprint made by someone walking on the ceiling.",
+      "entries": [
+        {
+          "name": "The Winter Guest",
+          "kind": "Wizard · Gravity",
+          "story": "A woman in white knocks on the ceiling with the heel of one boot. Snow falls up to meet it. She hangs a coat on the floor below her and steps politely aside to let you into the street.",
+          "play": "Lift the rescued lamp beneath the guest. Follow the rising snow to her doorway. With the lamp lowered, the flakes show the way back to the quay.",
+          "model": "1.68 m woman in white felt boots. Rig her walk against an overhead plane and curve a stream of snow towards the lifted heel.",
+          "memory": "I used to count those boot taps from bed in a house that had no upstairs.",
+          "reveal": "Stand under a lifted boot and look straight up. A small bed is tucked into the arch of the sole, covers turned down."
+        },
+        {
+          "name": "The falling ceiling",
+          "kind": "Space · Inversion",
+          "story": "Somebody has set the breakfast table above your head. The spoons begin to slide towards the wall. When the first one drops, its small bright bowl shows the room the way it ought to be.",
+          "play": "Catch the spoon’s reflection in the glass. Turn it until the two floors line up to open a crossing. Step away from the table to let the room settle.",
+          "model": "16 cm silver spoon with a convex back. Rotate the reflected room inside its bowl while keeping the player’s horizon level.",
+          "memory": "Your place is set in the spoon. It’s the chair they never bought for the table.",
+          "reveal": "Roll the spoon onto its other side. A missing chair falls out of its reflection and lands neatly on the ceiling."
+        },
+        {
+          "name": "A trail in ash",
+          "kind": "Sight · Trace",
+          "story": "On a white street it is easy to overlook a white footprint. A pinch of ash finds every little hollow left by a heel. The guest wears a star of seven nails on her left boot and six on her right.",
+          "play": "Shake ash across the snow at the fork. Follow the alternating stars to a dark sash. A fresh fall covers the marks, so keep the ash jar within reach.",
+          "model": "24 cm sole impressions with six and seven nail dots. Pool dark particles in the depressions and soften them under fresh snow.",
+          "memory": "I’ve been following the prints of the boots I will wear when I am old.",
+          "reveal": "Look into the seventh nail mark. A staircase spirals around a bootlace towards the street where your hair turns white."
+        },
+        {
+          "name": "A window lit",
+          "kind": "Time · Rekindle",
+          "story": "Inside the unlit window a table is laid for breakfast. When the lamp touches the sill a thread of steam rises from the cup. For the first time since you entered winter something warm is moving on its own.",
+          "play": "Rest the rescued lamp in the dark window. Align its flame with the reflected cup to restore the last warm minute. Reposition the lamp if steam stalls.",
+          "model": "A 90 cm wood sash with a bronze lamp shoe. Animate amber spill across the table and lift a thin curl of steam above the cup.",
+          "memory": "Your tea is exactly as you left it on a morning you can only have dreamed.",
+          "reveal": "Let the steam cross your line of sight. For a moment the dark sash opens onto a kitchen one morning further back."
+        },
+        {
+          "name": "Recognition",
+          "kind": "Sign · Recall",
+          "story": "There is a chip in the cup just where you expected it to be. You know that the small drawer sticks and that somebody keeps string in the large one. You have never been inside this house in your life.",
+          "play": "Point the glass at the chip and then the drawer that holds the string. Seeing the remembered detail opens the upper door. Try the other drawer if needed.",
+          "model": "8 cm cream cup with a dark chipped lip. Slide the larger oak drawer open to reveal red twine and light the lintel above it.",
+          "memory": "I miss the tug of a drawer I knew would stick before I saw the house.",
+          "reveal": "Draw the sticky drawer all the way out. A hallway lit by one red bulb runs on behind it to a second, smaller drawer."
+        }
+      ]
+    },
+    {
+      "name": "The gift of an hour",
+      "lead": "At the top of the glass canopy the first lesson is waiting for its other half. Stand in the light of two mornings, let one pass out of the glass and carry the instrument back down to the city.",
+      "entries": [
+        {
+          "name": "The tutor in full",
+          "kind": "Wizard · Optics",
+          "story": "The small figure in the viewing glass is standing beside you at last. Her raised hand finishes the half circle you drew in the workshop. Where the two lines meet, her sleeve is full of little windows.",
+          "play": "Bring the lamp print to the tutor’s palm. Complete the familiar arc to open a view into the house. The guide line returns if you lose it against the sky.",
+          "model": "Project a 1.7 m figure through layered glass. Match the small tutor’s hand pose and light a row of apertures along her sleeve.",
+          "memory": "One window in her sleeve looks into the room where I grew up if my parents had stayed.",
+          "reveal": "Catch the tutor’s sleeve against the dawn. One square of light falls across your feet and opens like a trapdoor."
+        },
+        {
+          "name": "The room of two skies",
+          "kind": "Sight · Double",
+          "story": "One sky is pale above the canopy. Another, the colour of tea, hangs in the window of the house. In the brief space where they overlap you can just make out a desk and a brass stand with an empty fork.",
+          "play": "Face the house and align the two dawns as you did the train seats. Find the bare fork in the overlap. Step under the canopy if the glare hides it.",
+          "model": "A 2.6 m glazed bay with two sky layers. Fade a silhouette of the workshop stand into their overlap at the correct bearing.",
+          "memory": "My desk looks bare without the glass. I’ve never sat on that side of the window.",
+          "reveal": "Walk sideways while both skies overlap. Between them a narrow room appears with a desk facing each way."
+        },
+        {
+          "name": "Open your hand",
+          "kind": "Ward · Release",
+          "story": "A loop of light is wound tight round the glass. Open one finger at a time and the loop loosens. At the last finger it hangs in the air like a bright bangle still holding the warmth of a wrist.",
+          "play": "Ease the reflected hand open from thumb to little finger. The loop suspends itself over the stand. Close the hand to gather it back before the gift.",
+          "model": "22 cm band of warm light with five contact points. Relax each point in turn, then suspend the loop at the height of the fork.",
+          "memory": "You can still feel the pale line where the bracelet would have been.",
+          "reveal": "Turn the loose loop upright. A whole arm’s length of summer trees grows down through its centre towards your palm."
+        },
+        {
+          "name": "A light left behind",
+          "kind": "Time · Gift",
+          "story": "The last instant of the old room slides across the sill. A table acquires a pool of lamplight and a chair casts a shadow on the wall. There is nobody in the chair. There is, at last, enough light to read by.",
+          "play": "Place the free loop on the sill and let the room brighten. Wait for the chair’s shadow before taking the city passage. The glass stays in your hand.",
+          "model": "Move the 22 cm loop across the sill and dissolve it into a warm floor patch. Fade in a single long chair shadow at the end.",
+          "memory": "I have a favourite chair in a house that has never had a visitor.",
+          "reveal": "Sit in the chair’s shadow. On the far side of the wall someone pulls a reading lamp close enough to share."
+        },
+        {
+          "name": "The first hour again",
+          "kind": "Time · Return",
+          "story": "At the bench a bright circle lies on the paper. For a moment you think you have brought the light home after all. Then a cloud moves over the street and the circle moves with it. This is today’s sun.",
+          "play": "Return to the workshop and inspect the new patch of sun. Walk back through the arch with the glass to check that the Grove still offers both rings.",
+          "model": "Sweep a 30 cm disc of cool daylight over the tracing. Keep the glass pickup hidden and retain the existing gate visibility rule.",
+          "memory": "That moving circle is a summer afternoon I used to watch from inside the paper.",
+          "reveal": "Hold the edge of the tracing up to the sun. A small round courtyard opens in the paper with a long afternoon inside."
+        }
+      ]
+    }
+  ],
+  "intro": "The first wizard I knew could put a sunset into a button. Her lesson took years to understand. A spell needs three things you can point to in the world. Find a sign, make a gesture, then watch for an answer."
+}

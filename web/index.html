@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <meta name="theme-color" content="#141c19" />
+    <meta name="description" content="Anemoia · A first-person encounter in The Grove" />
+    <title>Anemoia · First Catch</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M29 21A13 13 0 1 1 26 9Q31 23 18 24Q7 25 9 14Q13 7 19 12Q22 16 16 17' stroke='%23e5b990' stroke-width='2.5' fill='none'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <main id="stage">
+      <canvas
+        id="world"
+        aria-label="Anemoia. Click to walk or take an item. Drag to look down. Use W, A, S, D or the arrows to explore. Press R to follow the butterfly."
+        tabindex="0"
+      ></canvas>
+      <div id="stick" hidden><i></i></div>
+      <aside id="hint" aria-label="Walk controls">
+        <span class="desktop"><b>Click</b> Walk or take &nbsp; &nbsp; <b>Drag</b> Look around</span>
+        <span class="phone">Tap to walk or take &nbsp;·&nbsp; Drag to look</span>
+        <button id="tour"><b class="desktop">R</b> Follow the path <i>→</i></button>
+      </aside>
+      <button id="help" aria-label="Walk controls" aria-haspopup="dialog" title="Controls (?)">?</button>
+      <output id="stats" hidden></output>
+      <dialog id="guide" aria-labelledby="chapter">
+        <section>
+          <p>Anemoia</p>
+          <h1 id="chapter">The Grove</h1>
+          <div class="line">
+            Follow the copper butterfly past the fern. At the fork, turn right towards the snail. Drag down to
+            see your feet.
+          </div>
+          <dl class="desktop">
+            <dt>Walk or collect</dt>
+            <dd>Click</dd>
+            <dt>Use a pocket jar</dt>
+            <dd>Click it &nbsp; / &nbsp; 2</dd>
+            <dt>Take, catch or give</dt>
+            <dd>Click &nbsp; / &nbsp; Enter</dd>
+            <dt>Walk</dt>
+            <dd>W A S D</dd>
+            <dt>Move faster or slower</dt>
+            <dd>Shift &nbsp; / &nbsp; C</dd>
+            <dt>Look around</dt>
+            <dd>Drag &nbsp; / &nbsp; Arrows</dd>
+            <dt>Brush the fern</dt>
+            <dd>E</dd>
+          </dl>
+          <div class="phone line">
+            Tap the path to walk. Tap an item to take it. Drag on the right to look. Select the jar, then tap
+            the butterfly.
+          </div>
+          <nav>
+            <button id="continue">Keep walking <b>Esc</b></button>
+            <button id="follow">Follow the path <b>R</b></button>
+            <button id="again">Back to the start <b>H</b></button>
+            <button id="lock">Lock the pointer <b>P</b></button>
+            <button id="expand">Toggle full screen <b>F</b></button>
+            <button id="cc" aria-pressed="true">Subtitles <b>On</b></button>
+            <button id="quality" title="Automatic, high detail or lower graphics load">
+              Graphics <b id="setting">Auto</b>
+            </button>
+            <button id="mute" aria-pressed="false">Mute sound</button>
+            <button id="inspect" aria-pressed="false">
+              <span id="inspect-text">Inspect volumes</span><b>F4</b>
+            </button>
+          </nav>
+        </section>
+      </dialog>
+      <div id="loading" role="status"><span>Anemoia</span><small id="status">Entering the grove</small></div>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

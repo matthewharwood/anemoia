@@ -1,0 +1,42 @@
+{
+  "name": "anemoia-grove",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "check": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "build": "npm run check && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "bake": "cd .. && cargo run --release --locked -- --bake-web && node web/tools/bake.mjs",
+    "volumes": "rustc --edition 2024 --crate-type cdylib --target wasm32-unknown-unknown -C opt-level=s -C panic=abort -C strip=symbols tools/volumes.rs -o public/grove/volumes.wasm",
+    "portable": "npm run build && node tools/portable.mjs",
+    "playtest": "node tools/playtest.mjs && node tools/paths.mjs && node tools/rig-check.mjs && node tools/revisit.mjs",
+    "test:lesson": "node tools/first-catch/shaders.mjs && node tools/first-catch/play.mjs && node tools/first-catch/continuity.mjs && node tools/first-catch/fit.mjs",
+    "rehearse": "node tools/first-catch/rehearse.mjs && node tools/first-catch/nursery.mjs",
+    "benchmark": "node tools/benchmark.mjs",
+    "film": "node tools/record.mjs",
+    "motion": "node tools/export-motion.mjs",
+    "stage": "npm run motion && node tools/export-stage.mjs",
+    "actors": "bash tools/sculpt.sh Venn Nella LastStop && node tools/rig.mjs Venn Nella LastStop && node tools/cabin.mjs"
+  },
+  "dependencies": {
+    "meshoptimizer": "1.3.0",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "@types/node": "26.6.12",
+    "@types/three": "0.188.0",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "gltfpack": "1.3.0",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "sharp": "0.35.6",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}

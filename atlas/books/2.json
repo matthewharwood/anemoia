@@ -1,0 +1,414 @@
+{
+  "title": "A Guard at Every Door",
+  "chapters": [
+    {
+      "name": "A hand at the glass",
+      "lead": "A first watch begins empty-handed. Learn the reach of your eye at the bench, your stride under the arch and your fingers among the ferns. Venn will want to see all three before lending you a sword.",
+      "entries": [
+        {
+          "name": "Viewing glass",
+          "kind": "Kit · Sight",
+          "story": "Nothing at the bench looks much like armour. Yet pick up the round glass and there will be one more way out of the woods than there was a moment ago. A good scout counts exits first.",
+          "play": "Face the glass at the desk and press E to equip it. If you missed it, take the city ring behind the Grove arrival and try again.",
+          "model": "Keep the 26 cm jade disc on its forked brass stand. Hide the complete prop on pickup.",
+          "memory": "My thumb fits the worn place on the brass. My first shift starts tomorrow.",
+          "reveal": "Press a thumb to the worn brass. Through the print, a tiny apprentice is unlocking the workshop from the street."
+        },
+        {
+          "name": "The lit arch",
+          "kind": "Drill · Footwork",
+          "story": "Light runs up the middle of the arch like a thread stretched to mark a finish. The doors look heavy enough to stop a cart. You can pass through at a walk without even putting up a hand.",
+          "play": "Walk through the teal arch to the right of the desk. The threshold works with empty hands too, so check the glass before you leave.",
+          "model": "Frame a 1.92 m tiled opening in dark wood. Centre a pearl on the luminous seam and trigger travel on crossing.",
+          "memory": "That line of blue light used to come under your bedroom door in a town they never built.",
+          "reveal": "Back through the arch while watching its seam. Halfway across, it opens a crack onto a carpeted upstairs landing."
+        },
+        {
+          "name": "Fern drill",
+          "kind": "Drill · Reach",
+          "story": "A frond gives under a fingertip and swings back past its resting place. Even a leaf needs room to stop. Watch the last small quiver before you decide where the tip of your blade should come to rest.",
+          "play": "Centre a nearby fern and left-click to brush it. Back beyond 1.85 m and try again to learn where a deliberate touch falls short.",
+          "model": "Retain the fern at 0.97 m anchor height. Veined leaflets bend on contact and oscillate back on a damped spring.",
+          "memory": "I miss the tickle of these leaves against the knees of a much taller child.",
+          "reveal": "Brush the frond and crouch as it swings back. Each pair of leaflets shelters a smaller pair of knees in the moss."
+        },
+        {
+          "name": "Venn of the Threshold",
+          "kind": "Guard · Scout",
+          "story": "On the morning after the sun appears, a woman in fern green sits on the sill counting your footsteps. She has stitched tiny brass rings into the hem of her coat, one for every door she has held.",
+          "play": "After reading the sun, meet Venn by the workshop arch. Point out the way back to the Grove from the desk to begin her guard drill.",
+          "model": "1.72 m guard in a split wool coat. Rig the hem rings in short chains and turn her gaze towards the arch.",
+          "memory": "My mother’s footsteps come out of that coat. She lived and died before Venn was born.",
+          "reveal": "Lift the last ring on Venn’s hem. The floor far below it is a station concourse full of shoes hurrying home."
+        },
+        {
+          "name": "Hinge sword",
+          "kind": "Blade · Folding",
+          "story": "Venn’s sword closes like a carpenter’s rule. Open, it spans the gap between two floorboards worn pale by her boots. Closed, it fits the long pocket she once used to carry a loaf of bread.",
+          "play": "Extend the blade from the pale board to lift a practice latch. A red hinge means you are too close. Step back until the joint locks.",
+          "model": "88 cm straight steel blade in two equal leaves. Pivot the central brass knuckle and animate a sliding lock.",
+          "memory": "I miss the heel of a loaf that cooled in this pocket a hundred years ago.",
+          "reveal": "Fold the sword halfway in the sun. Inside the hinge an oven door opens and a warm loaf slides out on a little tray."
+        }
+      ]
+    },
+    {
+      "name": "Under a brass roof",
+      "lead": "A whole street is leaking. The roof patrol has a short time between squalls to free a gutter and give the market a dry patch wide enough to set down a cup. Learn to fight the pull of the water.",
+      "entries": [
+        {
+          "name": "The Eaves Guard",
+          "kind": "Guard · Line",
+          "story": "Along the ridge stand six figures under one broad sheet of brass. The shortest guard has the longest pike. From down here its hook looks like the handle of the moon someone forgot to hang up.",
+          "play": "Watch the guards lower their pikes. Walk under the eaves on their signal to reach the roof ladder. Rising water sends you back under cover.",
+          "model": "Six 1.5–1.9 m silhouettes in waxed coats, staggered under a bowed brass canopy. Offset the pole rigs by one beat.",
+          "memory": "Six helmets on the roof. How can I miss the seventh guard when there were only ever six?",
+          "reveal": "Count the helmets in the gutter reflection. The seventh ducks into a lit stairwell beneath the roof tiles."
+        },
+        {
+          "name": "Oilskin mantle",
+          "kind": "Kit · Weather",
+          "story": "The mantle has a little gutter sewn into the collar. Water pours off the left elbow in a stream so neat that the sentries take turns filling a kettle from it on their afternoon break.",
+          "play": "Fasten the mantle at the ladder and turn your left shoulder to the wind. Cross the spray to the rail while the collar stays level.",
+          "model": "Cut 1.2 m of ochre oilskin into a half circle. Give the collar a raised edge and attach a stream to the left cuff.",
+          "memory": "A kettle whistles in my sleeve. I want the little kitchen that was never built around it.",
+          "reveal": "Bend your elbow over the downpipe. A miniature kitchen window clears in the steam inside your sleeve."
+        },
+        {
+          "name": "Gutter pike",
+          "kind": "Polearm · Hook",
+          "story": "The iron hook has two teeth, one sharp and one polished to a mirror. A washerwoman taught the patrol to use the smooth tooth first. Half the things caught in the gutter turn out to be somebody’s Sunday best.",
+          "play": "Brace the pike against the rail and catch the laundry loop on the smooth tooth. Pull on slack cloth to free the drain without tearing it.",
+          "model": "2.3 m ash shaft, two uneven iron teeth. Roll the head between grips and stretch a wet cloth loop under load.",
+          "memory": "Your best white shirt is up there on the hook, dry from a summer before you were born.",
+          "reveal": "Lower the smooth tooth into a drain. Pull up a whole dry clothesline that runs from one chimney to the moon."
+        },
+        {
+          "name": "Round of the awning",
+          "kind": "Drill · Deflect",
+          "story": "The round shield over the stall used to hang on a sentry’s back. Now it catches the weight of a roof full of rain. A thin line of old dents shows where to put your hands when it begins to tip.",
+          "play": "Turn the shield until its low edge points into the drain. If the downpour overwhelms it, let the counterweight settle and turn again.",
+          "model": "1.4 m spun brass disc with rolled rim and three deep dents. Rock on a central ball joint beneath a variable water sheet.",
+          "memory": "Under the shield I hear the rain on a caravan roof. We never went camping.",
+          "reveal": "Turn the shield upside down between showers. Two tiny beds and a checked curtain unfold in its hollow."
+        },
+        {
+          "name": "Rim of the cup",
+          "kind": "Watch · Escort",
+          "story": "The last post fits on a saucer. One guard kneels beside a tin cup while the others keep a storm off it. When the first clear drop lands, every helmet in the arcade turns towards the sound.",
+          "play": "Hold the shield steady over the cup, then tip it enough for one clear drip to ring. A splash clears the note and the cup drains for another try.",
+          "model": "Set a 9 cm tin rim below the shield lip. Ring the surface with tight ripples on a clear strike and foam on a miss.",
+          "memory": "You knew the sound of that chipped cup before the shop had opened for the first time.",
+          "reveal": "Tap the cup from below. A round attic hatch lifts in the raincloud directly over the market."
+        }
+      ]
+    },
+    {
+      "name": "The shallow patrol",
+      "lead": "The water starts halfway up the classroom door. The shallow patrol teaches recruits to carry their weight on the surface and to make a line of safety from whatever will float.",
+      "entries": [
+        {
+          "name": "Tile swimmers",
+          "kind": "Guard · Rescue",
+          "story": "Swimmers in squares of cork travel up and down the old pool lanes in perfect columns. Even on the stairs they keep to their lanes. The last one always looks back to count the heads above water.",
+          "play": "Meet the last swimmer on the steps and follow the tiled stripe to the armour rack. Leave the stripe and a rope guides you back to the steps.",
+          "model": "1.65 m swimmer in chalk blue linen. Alternate a low breaststroke rig with a careful high step on the submerged stairs.",
+          "memory": "Somehow I know who always came last in a race they cancelled before the pool opened.",
+          "reveal": "Swim under the last guard’s wake. The tiled lane continues overhead into a gymnasium where nobody casts a shadow."
+        },
+        {
+          "name": "Cork cuirass",
+          "kind": "Kit · Buoyancy",
+          "story": "Every recruit starts with a coat too large. Cork blocks come off one at a time until the wearer can touch the bottom with one toe. Children used to keep the spare blocks for racing across the shallows.",
+          "play": "At the rack, adjust the side blocks until the waterline meets the white stitch. The rack keeps the spare cork if you need to rebalance.",
+          "model": "60 cm vest of stitched canvas with six detachable cork tiles. Couple a subtle vertical bob to the number of tiles.",
+          "memory": "A block comes off the vest. You feel a smaller pair of feet reach the bottom.",
+          "reveal": "Float a spare block beside the steps. Its pores swell into little wells, each with a pair of feet dangling inside."
+        },
+        {
+          "name": "Lane spear",
+          "kind": "Polearm · Sounding",
+          "story": "Red stripes divide the spear into careful lengths. One is a little wider than the rest. It marks the depth at which the captain, aged nine, first had to swim the length of the hall.",
+          "play": "Plant the striped spear before each step across the pool. When the wide band sinks, turn towards the next shallow tile or follow the rope back.",
+          "model": "2 m reed shaft with red lacquer bands and a blunt bronze foot. Stop its downward slide at each marked depth.",
+          "memory": "I grew up to that wide red stripe in the photographs of somebody else’s family.",
+          "reveal": "Lay the striped shaft on the water. The wide red stripe extends across the pool to a doorway the height of a child."
+        },
+        {
+          "name": "Floating buckler",
+          "kind": "Shield · Rescue",
+          "story": "Someone has scratched a picture of the school into the blue paint. When the buckler floats face up, its domed centre becomes a tiny island with the school still high and dry on top.",
+          "play": "Slide the buckler under the loose end of the ferry rope. Guide it between lane floats to lift the rope to the landing. Reel it back on a miss.",
+          "model": "55 cm domed cork shield with blue enamel and a leather loop. Float it on three points and tether it at the rim.",
+          "memory": "On the front step of the school painted on my shield, my father is waiting to take me home.",
+          "reveal": "Roll the buckler onto its side. A warm rectangle falls out of a painted window and lands on the tiles at your feet."
+        },
+        {
+          "name": "Ferry oath",
+          "kind": "Watch · Escort",
+          "story": "A swimmer ties the ferry to the old starting block. The knot can be opened from either side. That is the whole of the patrol’s oath, though they take a full minute to say it before each crossing.",
+          "play": "Call the ferry with the captured rain. Secure its rope to the block and board after the last swimmer. A missed boat returns to the same call.",
+          "model": "35 cm bronze cleat on a white tile block. Blend between loose and taut rope curves as the ferry touches the step.",
+          "memory": "You could tie that knot in the dark. The crossing closed a century before your birth.",
+          "reveal": "Pass your hand through the loose knot. The other side of your wrist comes up through a bollard on the far bank."
+        }
+      ]
+    },
+    {
+      "name": "The quiet company",
+      "lead": "The orchard has an army, though you may pass through it without hearing a footfall. Every knight must bring a blade to the bell and leave the sleeping moths on its lip undisturbed.",
+      "entries": [
+        {
+          "name": "The Pear Knights",
+          "kind": "Guard · Sentinel",
+          "story": "Pear-shaped helmets bob above the low branches. Only when a knight straightens do you see the green velvet below. A little stalk of hammered gold bends over the visor like a question mark.",
+          "play": "Show the slate to the knight with the crooked stalk. She lowers a branch to mark the start of a quiet path. Follow the path at walking pace.",
+          "model": "1.85 m knight in green velvet, gilded pear helm and pierced visor. Hinge the visor and flex one low branch at her touch.",
+          "memory": "Under that warm gold visor I’m the child in the orchard portrait painted before my birth.",
+          "reveal": "Watch a knight lift her visor in the fog. Behind the slit a whole family is sitting down to lunch under a pear tree."
+        },
+        {
+          "name": "Pruning sabre",
+          "kind": "Blade · Hook",
+          "story": "The inside edge of this sabre gleams from years of cutting twine. Its outside edge is thick and round. Run that smooth back along an orchard bough and even the ripest pear will keep its place.",
+          "play": "Hook the dead twine above the path and draw down. Catch a living twig and the blade slips free, leaving the fruit and the puzzle intact.",
+          "model": "72 cm crescent of blued steel with a thick spine and bark grip. Drive a short pull arc and swap the severed twine.",
+          "memory": "Every pear on this branch has the pale scar my little knife would have made.",
+          "reveal": "Hook a fallen pear by the stem. Inside the cut is a narrow staircase curving down around a single black seed."
+        },
+        {
+          "name": "Ribbon guard",
+          "kind": "Kit · Binding",
+          "story": "Young knights tie strips of red silk around their sword guards. Each ribbon ends an inch short of the ground. A ribbon that brushes a leaf tells the whole company where its owner went wrong.",
+          "play": "Tie a ribbon to the sabre and lower its point through the thicket. Keep the silk above the leaves to reach the bell without rousing the moths.",
+          "model": "46 cm forked silk tail on a brass guard. Use a short bone chain for drag and a visible curl where it brushes leaves.",
+          "memory": "Your fingers tie a school bow in one move. That uniform only existed in a catalogue.",
+          "reveal": "Untie the bow in a sunbeam. Its shadow stays tied to a classroom coat hook floating just above the grass."
+        },
+        {
+          "name": "The moth salute",
+          "kind": "Drill · Stillness",
+          "story": "At the foot of the hill every sword goes flat. Moths settle along the cool steel in pairs. The first time I saw this done, I thought the knights had drawn blades with wings instead of edges.",
+          "play": "Turn the blade flat under the bell and wait for both moths to settle. Walk them to the pear tree. If they scatter, lower the blade again.",
+          "model": "Two 9 cm moths with soft cream scales. Fold the wings onto separate blade sockets, then lift off towards a pear.",
+          "memory": "I miss the weight of two sleeping moths on the back of a hand that wasn’t mine.",
+          "reveal": "Stand the sabre on its point after the moths leave. Their pale footprints move on down the steel and into the soil."
+        },
+        {
+          "name": "The bell stroke",
+          "kind": "Watch · Signal",
+          "story": "The knights have spent their lives learning one stroke. It leaves a faint oval on the wooden striker and a wider oval in the fog. Beyond that opening the road turns over in its sleep.",
+          "play": "Match the slate name to a bell. Tap the striker with the back of the sabre to wake the road. A wrong bell answers softly and leaves the path still.",
+          "model": "Hang a 38 cm felted striker in the bell mouth. Swing on one pin and push a widening oval through the fog.",
+          "memory": "My ribs know the note from a steeple they took down before I arrived.",
+          "reveal": "Wait inside the oval of fog after striking. A spiral of belfry steps descends from the sky and stops one step short."
+        }
+      ]
+    },
+    {
+      "name": "Fencing on a curve",
+      "lead": "A sword takes up more space on a train than its owner. In a corridor no wider than a pair of shoulders, the way you stand can protect a whole carriage. Learn to fence in the width of one seat.",
+      "entries": [
+        {
+          "name": "The Rear Guard",
+          "kind": "Guard · Sentinel",
+          "story": "The officer at the rear window counts sleepers by their reflections. Her coat hangs perfectly straight even on the sharpest bend. Only a little silver chain from her cap seems to know the train is moving.",
+          "play": "Stand on the chalk heels beside the officer and watch her chain. When it swings across her collar, brace against the rail to earn a passage forward.",
+          "model": "1.7 m officer with indigo serge tails and a tall cap. Keep the torso upright while a short silver chain swings free.",
+          "memory": "You can feel the train lean on a bend the railway has yet to lay.",
+          "reveal": "Hold the swinging chain against the window. The links open out into tunnels the train has yet to enter."
+        },
+        {
+          "name": "Telegraph foil",
+          "kind": "Blade · Thrust",
+          "story": "A telegraph wire runs the length of the foil and curls into a cage around the hand. Touch the tip to a latch and the officer can hear it in the next car. Two taps mean a door has jammed.",
+          "play": "Set the tip against the carriage latch and tap twice to summon help. A single tap gives a clear test note. The guard waits for the second.",
+          "model": "94 cm spring steel foil with a copper basket hilt. Flex the tip and run a spark along the wire on contact.",
+          "memory": "Two taps, and I nearly say goodnight to the little brother I never had.",
+          "reveal": "Listen through the wire basket after two taps. A bedroom door at the far end of the foil opens onto a night-light."
+        },
+        {
+          "name": "Punch gauntlet",
+          "kind": "Kit · Hand",
+          "story": "Every officer wears a steel glove with a tiny star cut out of the palm. The older the glove, the more stars it has made. Open a veteran’s fist and you may find a whole sky of paper in there.",
+          "play": "Slide a scrap into the open gauntlet and close it on the dotted line. A complete star releases the baggage brake. The scrap tray refills on a miss.",
+          "model": "24 cm articulated steel glove. Link the thumb to a star punch and drop a small paper cutout on a full squeeze.",
+          "memory": "There are paper stars in my shoes from a dance that only took place on the invitation.",
+          "reveal": "Open the glove above a lamp. Its star-shaped shadow becomes a hole in the ceiling with dancers moving overhead."
+        },
+        {
+          "name": "Aisle parry",
+          "kind": "Drill · Deflect",
+          "story": "An overnight bag swings from its hook like a great brown fist. The officer steps to one side and lets it slide along her foil. The passenger underneath sleeps through the whole performance.",
+          "play": "Wait for the bag to swing towards the window. Angle the foil under its strap to guide it into the rack. A miss returns the bag to its arc.",
+          "model": "50 cm leather valise with a long hinged strap. Blend between pendulum motion and a guided slide onto the rack.",
+          "memory": "Your old luggage smells of the sea. Your ticket has been in a drawer for forty years, unused.",
+          "reveal": "Catch the bag on the return swing. Through the loose zip a tide rolls up to the edge of a sandy platform."
+        },
+        {
+          "name": "The vacant post",
+          "kind": "Watch · Restraint",
+          "story": "Only one seat has no ticket tucked into the seam. Every tired guard has been tempted by the deep red velvet. Every morning the officer brushes it clean, taking particular care around the hollow in the cushion.",
+          "play": "Keep the seat empty through the bend. Move stray luggage to the rack before inspection. The officer clears you to collect your ticket at the press.",
+          "model": "52 cm velvet cushion with a shallow hollow. Drive a compression shape under luggage and lift a paper ticket from the armrest.",
+          "memory": "My head fits the dip in the velvet. Nobody has ever sat here.",
+          "reveal": "Kneel in the aisle and look under the vacant seat. Six rows of red cushions descend into a dark, silent cinema."
+        }
+      ]
+    },
+    {
+      "name": "The margin fleet",
+      "lead": "The archers who patrol the margins of charts shoot a line to anyone drifting past the edge. Take a boat out under their instruction and bring a small, stubborn light back through the breakers.",
+      "entries": [
+        {
+          "name": "The Sounder",
+          "kind": "Guard · Scout",
+          "story": "An archer leans out over the bow with one ear pressed to a white curve of bone. She can tell a wave from an island by listening to the string. An island, she says, has a second voice.",
+          "play": "Board the folded ticket boat and follow the archer’s pointing hand. At the fork, choose the double ripple to enter the still water behind an island.",
+          "model": "1.6 m archer in a short sailcloth cape. Pin one foot to the bow, lean from the hips and bring the bow to her ear.",
+          "memory": "That bow hums my first lullaby in a language I had never heard.",
+          "reveal": "Tilt the archer’s bow towards the second echo. Inside its curve a cradle rocks on an island too small for a tree."
+        },
+        {
+          "name": "Salt bow",
+          "kind": "Bow · Line",
+          "story": "Salt grows where the bow curls back on itself. Old archers leave a few crystals in the nocks. When the string pulls true the crystals jump, a tiny white flock taking off in both directions at once.",
+          "play": "Nock a line and draw until both tips shed salt. Release at the large practice hoop. The reel gathers the cord if the shot falls short.",
+          "model": "1.3 m white recurved bow with bone limbs and a brass reel. Bend both tips around a taut string and shed salt chips.",
+          "memory": "When the salt flies, you taste the morning of a regatta that only happens at night.",
+          "reveal": "Follow a falling salt crystal through the glass. A fleet of white sails crosses one bright face before it hits the deck."
+        },
+        {
+          "name": "Crease arrows",
+          "kind": "Missile · Anchor",
+          "story": "A folded paper point looks like poor company for a storm. Watch it go through a sail. On the far side it flowers into four broad petals and holds the cloth more gently than a closed hand could.",
+          "play": "Aim for the slit in the drifting sail. Pull the cord once the arrow opens to draw the cloth alongside. Leave the wet edges alone or it slips out.",
+          "model": "64 cm cane shaft with a fourfold paper head. Open the point on four creases and tension a line back to the boat.",
+          "memory": "My fingers know the folds from winters I spent as someone else’s grandfather.",
+          "reveal": "Let the arrow open in a pool. Between its petals a pair of wrinkled hands is folding a second, smaller boat."
+        },
+        {
+          "name": "Sail shield",
+          "kind": "Shield · Weather",
+          "story": "The rescued sail goes over a frame of paired ribs. Holding it low makes a clean blue shadow across the deck. Within that shadow the sea is calm enough to see the writing on the underside of the boat.",
+          "play": "Turn the frame across the leading wave. Keep its blue shadow on the bow until the spray passes, then lower the shield to search for the lamp.",
+          "model": "1.1 m oval sail over bent cane. Bow the cloth under pressure and tie a soft blue shadow to the shield angle.",
+          "memory": "Under that sail I’m eight again in a garden that was already sea when I was born.",
+          "reveal": "Turn the sail slowly over the bow. In the travelling patch of shade a child’s garden swing skims the waves."
+        },
+        {
+          "name": "The lamp rescue",
+          "kind": "Watch · Rescue",
+          "story": "The lamp rides low in the water, a single bright eye among the reflections of a hundred stars. Look for the one star that throws a shadow. Something with small claws is holding on to the base.",
+          "play": "Shoot a line through the lamp handle and reel it into shelter. Wait for the little crab to step off before lifting. A loose line can be cast again.",
+          "model": "28 cm copper lamp with an upright bail. Add a line socket above the flame and keep the bail vertical during the lift.",
+          "memory": "Your hand expects a second hand to help with the lamp. You came alone both times.",
+          "reveal": "Lift the lamp by one side of the handle. A second arm reaches up from its shadow and takes the other side."
+        }
+      ]
+    },
+    {
+      "name": "An upside-down watch",
+      "lead": "At the edge of winter the rooftops turn upside down. The guard changes boots, trades the bow for an axe and takes a little flame through an avenue of chimneys. Mind which way the ash falls.",
+      "entries": [
+        {
+          "name": "The Chimney Guard",
+          "kind": "Guard · Rescue",
+          "story": "A pair of woollen sleeves emerges from a cold flue. A moment later a face appears between them, smiling upside down through the soot. The chimney patrol has come to meet the boat.",
+          "play": "Hold the lamp high at the quay. When the guard shakes a length of rope clean, follow it to the first roof. Stay on the quay until it goes taut.",
+          "model": "1.76 m guard with pale wool sleeves and a soot hood. Invert the hanging pose around the hips and trail a braided rope.",
+          "memory": "The rope smells of the attic in my grandfather’s house. The house only had a ground floor.",
+          "reveal": "Look up the flue beside the rope. Above the guard’s boots is an attic full of trunks, each leaking a different sky."
+        },
+        {
+          "name": "Snow cleats",
+          "kind": "Kit · Footing",
+          "story": "The teeth of these boots point in opposite directions. On each step one row bites and the other lets go. On a still night you can hear a patrol crossing the roofs by the sound of little doors shutting.",
+          "play": "Fasten both cleats before leaving the chimney. Turn each toe towards the next ridge mark. A slipped foot catches at the last secure print.",
+          "model": "29 cm leather boot with two rows of brass crampons. Pivot the rows against each other and stamp paired tracks in snow.",
+          "memory": "Each step puts your heel exactly where it will be in next winter’s snow.",
+          "reveal": "Stand heel to heel with your last print. The little doors between its teeth open onto a street a year deeper in snow."
+        },
+        {
+          "name": "Ash axe",
+          "kind": "Axe · Rescue",
+          "story": "A black axe hangs by every chimney. Its edge carries a bright stripe the width of a fingernail. Under all that soot it is possible to see how often someone has sharpened it and put it back in reach.",
+          "play": "Wedge the bright edge under the ash crust blocking the flue. Lever it out in one piece. A blow sends loose ash up and briefly clouds the way.",
+          "model": "78 cm ashwood haft and a blackened wedge with a bright bevel. Pivot on the sill and separate the crust into two states.",
+          "memory": "The blade has the nick I put there splitting wood in a cabin we never reached.",
+          "reveal": "Fit the nick in the axe over a spark. A log cabin unfolds from the coal and lights up behind its shutters."
+        },
+        {
+          "name": "Hearth shield",
+          "kind": "Shield · Shelter",
+          "story": "The shield has a bowl beaten into its middle, just deep enough for a lamp. Generation after generation of winter guards have polished the copper inside with their mittens. It holds the colour of a fire.",
+          "play": "Nest the lamp in the shield and turn the rim into the ash fall. If the glass clouds over, stop beneath an eave and wipe it clear to continue.",
+          "model": "62 cm dished copper panel with a felt-lined socket. Mask ash across the front glass and let amber light graze the rim.",
+          "memory": "The bowl of my shield still reflects a red mitten I lost in a storybook.",
+          "reveal": "Breathe on the copper bowl. Wipe a circle clear and a mittened hand wipes a second circle from the other side."
+        },
+        {
+          "name": "Lantern escort",
+          "kind": "Watch · Escort",
+          "story": "The last dark window is so close that the guard could reach out and knock. Instead she holds the shield for you with both hands. A mark in the frost shows where another small hand once rested.",
+          "play": "Approach the dark window behind the shield. Set the lamp in the sill socket when the handprint clears. Wait under the eave if the ash returns.",
+          "model": "90 cm inverted sash with frosted glass and a handprint mask. Blend the warm interior in from the lamp socket.",
+          "memory": "You remember waiting indoors for that knock, though the house has no inside yet.",
+          "reveal": "Knock on the frost beside the handprint. The hollow inside the pane fills with the light of a much larger hallway."
+        }
+      ]
+    },
+    {
+      "name": "In the open doorway",
+      "lead": "Venn has reached the house ahead of you. For the last watch, carry a blade through a canopy that catches every bright edge. What needs guarding is the brief passage of light from one room into another.",
+      "entries": [
+        {
+          "name": "Venn at dawn",
+          "kind": "Guard · Mentor",
+          "story": "Her coat is faded almost to silver on the shoulders. There is room in the hem for one more ring. Venn tips the pocket of her coat inside out to show you the crumbs left over from a very long journey.",
+          "play": "Find Venn beneath the clear roof after lighting the winter window. Follow the glint of her last ring to the shaded side of the canopy.",
+          "model": "Reuse the 1.72 m guard with sun-bleached shoulders. Animate the pocket lining and a final loose ring between two fingers.",
+          "memory": "My first loose tooth is sewn into the hem of a coat I’ve never touched.",
+          "reveal": "Follow the bright ring through the lining of Venn’s pocket. A narrow white stair winds down to a lost tooth."
+        },
+        {
+          "name": "Canopy mail",
+          "kind": "Kit · Reflection",
+          "story": "Each scale of this coat was cut from a broken window. Worn with the dull side out, the scales turn a sharp shaft of sunlight into a pale green wash. My hands looked for a moment as if they were under water.",
+          "play": "Turn the scales dull side out before crossing the bright strip. If glare obscures the far door, step into shade and reverse the clasp.",
+          "model": "82 cm mantle of overlapping glass scales. Use a two-sided finish and rotate the rows in sequence from the clasp.",
+          "memory": "All the windows on your shoulders show a different breakfast on the same Sunday.",
+          "reveal": "Lift one scale of mail at a time. Each opens a different kitchen window onto the same Sunday morning."
+        },
+        {
+          "name": "The flat of the blade",
+          "kind": "Drill · Deflect",
+          "story": "All the way up the tower Venn has asked you to watch the point of the sword. At the last door she turns the blade broadside. In that thin strip of polished metal a whole window comes into view.",
+          "play": "Hold the open sword flat in the sun. Tilt it to cast a bar across the door latch. The patch of light stays visible on the floor if you aim low.",
+          "model": "Reuse the 88 cm hinge sword. Give its broad face a sharp reflection and project a narrow bar onto the opposite wall.",
+          "memory": "In that narrow blade I can see the front step we were going to grow old on.",
+          "reveal": "Point the blade edge-on towards the sill. The reflected doorstep slides out far enough to stand on."
+        },
+        {
+          "name": "A place for the sword",
+          "kind": "Blade · Rest",
+          "story": "There is an empty place in the doorframe the size of a folded sword. The wood on either side has darkened with use. How many years, I wonder, has someone stood here waiting for the next guard to arrive?",
+          "play": "Fold the sword into the recess to brace the door. Pull it free to try again. Once the borrowed light crosses, the door stays open on its own.",
+          "model": "44 cm oak mortise with worn edges. Slide the folded blade into place and stop the door against the brass knuckle.",
+          "memory": "You know the creak that ought to come next. The hinges are still in their little box.",
+          "reveal": "Push the folded blade a little deeper. The recess opens into a box of hinges, each one attached to a different door."
+        },
+        {
+          "name": "Last watch",
+          "kind": "Watch · Release",
+          "story": "A small brass ring lies among the shavings at the workshop. There is no name on it. Thread it onto the cord above the bench and it makes the same little sound as a green coat walking away.",
+          "play": "After returning the light, hang the ring at the bench to end the watch. Keep the viewing glass equipped so the ascent remains open in the Grove.",
+          "model": "32 mm brass loop with a filed seam. Swing it on a linen cord over the desk and damp the motion after a single chime.",
+          "memory": "I hear Venn leaving the way I heard her leave a hundred years before we met.",
+          "reveal": "Swing the ring until it eclipses the arch. Through its centre the workshop floor goes on into a century of green coats."
+        }
+      ]
+    }
+  ],
+  "intro": "When a guard leaves a post, someone has to keep the door. In eight watches you will learn to judge a blade by its reach, a coat by the weather it can turn, and a warrior by what gets safely past."
+}

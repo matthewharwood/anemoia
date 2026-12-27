@@ -1,0 +1,79 @@
+{
+  "tick_seconds": 0.25,
+  "rules": [
+    {
+      "id": "I", "open": 6, "seen": ["112", "614"], "at": "365", "do": "shade the rescued lamp",
+      "ticks": [4, 10], "cue": "Hold until the two rails touch.",
+      "law": ["distance between the two landings in m", 12, 0],
+      "return": ["112", "lift the frond again"],
+      "keepsake": "A flame behind the last turn of the shell. The wet sock on the rail has stopped dripping."
+    },
+    {
+      "id": "II", "open": 5, "seen": ["253", "654"], "at": "654", "do": "line up the punch shadow and station",
+      "ticks": [8, 9], "cue": "Catch the next carriage sway, when the lamp moves but the star holds still.",
+      "law": ["shadow travel per sway in cm", 18, 0],
+      "return": ["275", "knock between the waltz beats"],
+      "keepsake": "A light behind the frost waits for your first step. The floor above creaks under a second pair of shoes."
+    },
+    {
+      "id": "III", "open": 6, "seen": ["625"], "at": "364", "do": "drain the room then turn the wheel back",
+      "ticks": [5, 16], "cue": "Wait for the brass fish to turn. The reflection rises alone.",
+      "law": ["wooden bed height relative to the water in m", 0.1, -2],
+      "return": ["861", "tip the island by the binder"],
+      "keepsake": "A tide mark crosses the wallpaper at pillow height. Its edge moves in time with your breathing."
+    },
+    {
+      "id": "IV", "open": 5, "seen": ["424"], "at": "452", "do": "align the aisles in the glass",
+      "ticks": [6, 12], "cue": "Follow one bead until it carries the chair above the window frame.",
+      "law": ["vertical velocity of reflected rain in cm per second", -8, 8],
+      "return": ["465", "look through the dry flame"],
+      "keepsake": "One chair has a wet back. Beneath the table a shoal waits for the first crumb."
+    },
+    {
+      "id": "V", "open": 7, "seen": ["513", "545"], "at": "673", "do": "crouch beside the warm board",
+      "ticks": [12, 20], "cue": "Hold still until the other end of the board exhales.",
+      "law": ["deflection of the empty end of the board in mm", 0, -12],
+      "return": ["673", "stand clear of the chair"],
+      "keepsake": "A chair draws back without scraping. The second spoon is still wet from the soup."
+    },
+    {
+      "id": "VI", "open": 8, "seen": ["614", "654"], "hours": 3, "at": "682", "do": "superimpose the branch and towel",
+      "ticks": [3, 14], "cue": "Wait for a drop to pass backwards through the towel.",
+      "law": ["change in storm time per spiral step in hours", 0, -1],
+      "return": ["614", "stand below the lit door"],
+      "keepsake": "Rain is tapping at the door. Through the keyhole the first drops are still forming."
+    },
+    {
+      "id": "VII", "open": 3, "seen": ["724"], "at": "733", "do": "lean under the ferry desk and step sideways",
+      "ticks": [4, 12], "cue": "Stop when the empty place in the photograph covers the door.",
+      "law": ["sideways travel of the gap on the print in mm", 0, 9],
+      "return": ["454", "unfold yesterday’s paper"],
+      "keepsake": "Your school coat hangs in the column of small ads. Your face is still missing from the class."
+    },
+    {
+      "id": "VIII", "open": 8, "seen": ["822", "854"], "at": "882", "do": "turn the road upright in the drop",
+      "ticks": [2, 9], "cue": "Let the storm cross the workbench before the drop falls.",
+      "law": ["storm width in m", 3000, 0.15],
+      "return": ["882", "set down the clear glass and turn the postcard"],
+      "keepsake": "The passenger has stepped out of the die. The ink of her return address swims against the current."
+    },
+    {
+      "id": "IX", "name": "The train that came to fetch you", "open": 8,
+      "requires": ["I", "II", "VI", "VII"], "seen": ["614", "654"], "at": "654",
+      "do": "fit the shadow of the coat over the station clock",
+      "ticks": [8, 11], "cue": "Leave a point of the paper star uncovered until the whistle sounds in reverse.",
+      "law": ["distance moved by the platform per carriage length in m", 0, 14],
+      "return": ["112", "look down the stair in the shell"],
+      "keepsake": "The platform rolls into the shell. A child in your school coat waits at the barrier, holding out your dry sock. The label is in your own grown-up handwriting."
+    },
+    {
+      "id": "X", "name": "A plate kept warm", "open": 8,
+      "requires": ["III", "IV", "V", "VIII"], "seen": ["673", "882"], "at": "673",
+      "do": "slide the postcard beneath the short leg of the wet chair",
+      "ticks": [12, 16], "cue": "Keep both feet off the loose board until a ring of soup stops trembling.",
+      "law": ["rise of the waterline per spoonful removed in mm", -2, 2],
+      "return": ["861", "turn the paper island towards the lamp"],
+      "keepsake": "As the bowl empties, the tide lifts a kitchen out of the wallpaper. Someone has cut your toast into soldiers and left the crusts on their own plate."
+    }
+  ]
+}

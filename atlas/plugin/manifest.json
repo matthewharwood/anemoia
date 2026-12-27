@@ -1,0 +1,9 @@
+{
+ "name":"Anemoia • Bind the field guides",
+ "id":"1628829713571634013",
+ "api":"1.0.0",
+ "editorType":["figma"],
+ "main":"code.js",
+ "documentAccess":"dynamic-page",
+ "networkAccess":{"allowedDomains":["none"]}
+}

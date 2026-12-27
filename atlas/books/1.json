@@ -1,0 +1,414 @@
+{
+  "title": "Neighbours in the Mist",
+  "intro": "A track may be a crease in a dry sheet or a little clean patch in the soot. Keep this book close to the ground. Most of the tower’s inhabitants can hear you long before you can see them.",
+  "chapters": [
+    {
+      "name": "What the fern heard",
+      "lead": "The first lesson in tracking comes from a fern. Brush it and watch how long the leaves keep moving. Something smaller than your hand could leave a wake nearly as large as yours.",
+      "entries": [
+        {
+          "name": "The lamp louse",
+          "kind": "Grazer · Workshop",
+          "story": "A speck of light walks up the brass rim of the viewing glass. One pair of wings carries the warm square of the task lamp. The other pair carries the blue of a street it has never seen.",
+          "play": "Take the glass at the desk. Look again at the tracing to find its tiny tracks in the dust leading toward the lit arch.",
+          "model": "A 7 mm amber oval with six pin legs. Hinge two pairs of clear wings and bake a large dust trail into the desk.",
+          "memory": "In its left wing I can see the workshop on the day I was nearly born.",
+          "reveal": "Bring your eye level with the desk. Behind the louse’s folded wings a blue side street runs into the grain of the wood."
+        },
+        {
+          "name": "The fern snail",
+          "kind": "Grazer · Undergrowth",
+          "story": "One frond takes longer to stand up than its neighbours. Under the tip hangs a green snail, its shell plated with little overlapping leaves. It eats the soft part of a sunbeam first.",
+          "play": "Brush the fern, then stand still. The weighted tip dips twice over a bright trail. Another touch sends the snail into hiding until the leaves settle.",
+          "model": "A 6 cm spiral shell with translucent leaf scales. Bend the stalk beneath it and retract both eye stems.",
+          "memory": "You miss the cool weight of the snail you kept in a matchbox in another child’s summer.",
+          "reveal": "Lift the weighted frond. Inside the snail’s spiral a flight of lit stairs winds down to a bowl of fresh leaves."
+        },
+        {
+          "name": "The stick fawn",
+          "kind": "Guide · Undergrowth",
+          "story": "Four twigs interrupt the bright fog between the trunks. One folds at the knee. A young deer has been standing there all morning, waiting for you to look away so it can cross.",
+          "play": "Turn aside at the fork and let the fawn pass. Follow its prints toward the high ring. Without the glass its trail ends in open grass.",
+          "model": "A 75 cm fawn on long bark legs. Rig a tucked neck and high step, with a separate pair of leaf ears.",
+          "memory": "I know the sound those knees make on the stairs of a house we almost rented.",
+          "reveal": "Stand where the fawn planted its fourth foot. Four empty spaces between trunks close into the walls of a nursery."
+        },
+        {
+          "name": "The ringtail",
+          "kind": "Thief · Threshold",
+          "story": "This polecat collects round things. Once I watched it go all the way around a gate, checking for a loose end. A smooth white stripe ran from its forehead to the hoop of its tail.",
+          "play": "Watch from beyond the city ring. When the tail uncurls, step close to use the gate. Chasing it only sends it round again.",
+          "model": "A 48 cm charcoal body and 42 cm striped tail. Curl the tail along a bone chain and animate a tight gallop.",
+          "memory": "My bracelet goes by on its tail, heavy with the seven birthdays my twin never had.",
+          "reveal": "Look through the loop of its tail. The ring behind you sits at the far end of a corridor tiled in white fur."
+        },
+        {
+          "name": "The second finch",
+          "kind": "Herald · Threshold",
+          "story": "There is a pale arc of droppings on the edge of the moon dial. Only on the second visit does the owner appear. Its throat burns orange, and its song sounds like a spoon stirring tea.",
+          "play": "Read the moon, descend, then visit again. Inspect the sun to hear the finch complete its phrase. The door stays usable between calls.",
+          "model": "A 12 cm round finch with a russet bib. Pose on a brass rim, puff the throat and slip a gold glint across the eye.",
+          "memory": "The finch sings the kettle note from a flat you only ever saw from the train.",
+          "reveal": "Get below the finch’s perch. Through the holes in the brass rim you can see the underside of a city full of singing kettles."
+        }
+      ]
+    },
+    {
+      "name": "A bestiary of rain",
+      "lead": "Under the market roof a careful ear can sort rain from all the animals pretending to be rain. Find a clean sound for your cup by listening for the gaps where a creature has to breathe.",
+      "entries": [
+        {
+          "name": "The umbrella toad",
+          "kind": "Mimic · Canopy",
+          "story": "Every awning in the row drips at the corner. The purple one blinks. A broad toad has spread its webbed toes over a broken umbrella and is waiting for flies to shelter beneath it.",
+          "play": "Step under the next awning. When the toad snaps, look for the falling flies to locate a dry route past the deep gutter.",
+          "model": "A 90 cm violet canopy stretched between four jointed toes. Contract a satin throat as the canopy folds.",
+          "memory": "As a child in a sunny country, I wore out three purple umbrellas in this one street.",
+          "reveal": "Crouch under the toad’s chin. The puddle between its feet has a dry ceiling with an umbrella hanging from it."
+        },
+        {
+          "name": "The gutter otter",
+          "kind": "Thief · Channel",
+          "story": "A pale moustache cuts a line through oily water. Behind it comes the small procession of spoons this otter carries tucked against its chest. It tries each one on the iron grille.",
+          "play": "Tap the grille once and back away. The otter drops a spoon beside a loose drain cover. Lift the cover to empty the flooded stall.",
+          "model": "A 68 cm sleek brown swimmer with copper whiskers. Pin three dented spoons to one paw and trail a narrow wake.",
+          "memory": "You know which stolen spoon will taste of porridge from the hotel that never opened.",
+          "reveal": "Turn a spoon bowl down over the drain. A little otter walks across the underside of the market, carrying the real sky."
+        },
+        {
+          "name": "The laundry ghost",
+          "kind": "Mimic · Canopy",
+          "story": "A wet shirt floats down the line, buttoning itself against the cold. When it opens its sleeves you can see the pale ribs of a creature as thin as the film on a soap bubble.",
+          "play": "Wait for the shirt to turn edge on before crossing the alley. A wet sleeve over the glass clears as soon as you reach the dry step.",
+          "model": "A 1.4 m linen span over a ribbed membrane. Twist the shoulder seam on a rail and fade the wet lens film.",
+          "memory": "I could do up those buttons in the dark. That shirt belonged to a brother I never had.",
+          "reveal": "Put your head inside the empty collar. Both sleeves stretch away like tunnels to different ends of the same washing line."
+        },
+        {
+          "name": "The peg mantis",
+          "kind": "Hunter · Canopy",
+          "story": "Two pegs face the wrong way on the line. They are the front feet of a narrow wooden insect. It snaps at the hard drops that bounce high enough to pass for little white moths.",
+          "play": "Lift the loose end of the line to draw a strike. The mantis pins the flapping sheet, leaving the rain spout in plain view.",
+          "model": "A 24 cm olive mantis with beech jaws. Spring each claw around a dark pin and flex the washing line under load.",
+          "memory": "That double snap used to call me in from a yard I know only from an old wallpaper sample.",
+          "reveal": "Follow the mantis up the line with the glass. The knot around the post contains a wooden staircase for insects."
+        },
+        {
+          "name": "The cup beetle",
+          "kind": "Grazer · Vessel",
+          "story": "The last tick inside the tin cup comes after the rain has stopped. A beetle is rolling its hammered brass back against the wall, polishing a bright path it can see itself in.",
+          "play": "Tip the cup over a folded towel. Once the beetle walks free, hold the cup beneath the spout to catch the sound of rain alone.",
+          "model": "A 19 mm brass dome with three shallow dents. Roll from shell to feet and project a moving oval of light.",
+          "memory": "A brass tick on tin, and I am homesick for a whole wet week before my parents met.",
+          "reveal": "Roll the empty cup onto its side. A whole brass running track opens out behind the little path the beetle polished."
+        }
+      ]
+    },
+    {
+      "name": "The absent class",
+      "lead": "Water has risen to the tops of the desks. Five new pupils attend regularly. Learn their habits from the dry edge of the room, then call the ferry and look for a name still legible below the tide.",
+      "entries": [
+        {
+          "name": "The pencil shoal",
+          "kind": "Guide · Channel",
+          "story": "A handful of yellow pencils point at the window, each with a blunt pink tail. The current changes. All turn together and the tips of their noses write a fine grey line across the plaster.",
+          "play": "Follow the shoal from the dry aisle to the ferry stop. Wait through a turn if the fish are pointing back toward the desks.",
+          "model": "A 16 cm hexagonal fish with rubbery fins. Instance twelve on a turning arc and draw a fading graphite line.",
+          "memory": "In the grey line I recognise my handwriting from the year this school was under water.",
+          "reveal": "Stand at the blunt end of the shoal. Its graphite marks line up into a classroom door that opens onto open water."
+        },
+        {
+          "name": "The inkwell octopus",
+          "kind": "Warder · Vessel",
+          "story": "Eight small wrists work at the same knot in a school satchel. The octopus keeps a bottle of blue ink tucked under its chin. A fright can turn a whole corridor the colour of evening.",
+          "play": "Close the desk lid gently to shade the satchel. The arms loosen their hold on the ferry rope. Wait at the window if the water clouds.",
+          "model": "A 38 cm indigo octopus with a glass bottle. Curl eight tapered arms and billow a local plume on alarm.",
+          "memory": "You know the knot. Your hands tied it every morning in a classroom demolished before your birth.",
+          "reveal": "Slip the glass into the unknotted satchel. A blue cloakroom hangs inside, with eight wet coats on a single hook."
+        },
+        {
+          "name": "The chalk heron",
+          "kind": "Hunter · Shallows",
+          "story": "This white bird measures the depth of the hall in rings of chalk on its legs. It stands so still that the children in an old class photograph seem about to step around it.",
+          "play": "Play the captured rain from the cup at the landing. The heron lifts one foot off the mooring bell as the last ferry approaches.",
+          "model": "A 1.2 m white heron with striped shins and a blunt bill. Lift one knee and shed a few flecks of chalk.",
+          "memory": "The chalk on its knees smells of the swimming lesson I watched from inside a photograph.",
+          "reveal": "Look between the heron’s legs. Every white band marks a different surface of the pool, each with its own diving board."
+        },
+        {
+          "name": "The tiled swimmer",
+          "kind": "Hunter · Shallows",
+          "story": "At the far end of the swimming hall a row of blue tiles slides past a row of white ones. The dark grout opens into an eye. The crocodile has learned the pattern of the pool by heart.",
+          "play": "Stay aboard while the tiles move. Step onto the dock when the tail clears its striped edge. A late step leaves you on the ferry.",
+          "model": "A 3.8 m crocodile with glazed square scutes. Ripple the spine just under the water and hinge the upper eyelid.",
+          "memory": "You flinch at the blue tiles where you chipped a tooth in somebody else’s schooldays.",
+          "reveal": "Find the crocodile’s eye in the grout. Inside the pupil another swimmer is watching you from the dry side of the wall."
+        },
+        {
+          "name": "The slate turtle",
+          "kind": "Keeper · Shallows",
+          "story": "The grooves on the turtle’s back are full of tiny white letters. A scrap of blackboard rests on its shell like a saddle. Every afternoon it brings the scrap to the surface to dry.",
+          "play": "Lean over the low rail at the far end of the dock. Find the desk sketched on the slate through the glass. The turtle circles back if you miss it.",
+          "model": "A 65 cm turtle with a clipped slate saddle. Raise the rigid shell on a swim loop and drain a film from the writing.",
+          "memory": "My thumb knows the dip worn in the turtle’s slate by the pupil I might have been.",
+          "reveal": "Look beneath the turtle as it turns. The desk on its back casts the shadow of an entire school on the bottom of the hall."
+        }
+      ]
+    },
+    {
+      "name": "Fruit with a pulse",
+      "lead": "The bell orchard has its own weather. Wings stir the mist, silk trails on the wind and something large turns over beneath the grass. Carry the name from the slate where the dew cannot reach it.",
+      "entries": [
+        {
+          "name": "The pear wasp",
+          "kind": "Warder · Canopy",
+          "story": "A wasp cuts a little round door in the skin of a pear. The family inside sings in a high electric key. Even from the ground you can tell which of the low branches are occupied.",
+          "play": "Check the fruit for round doors before moving a branch. If a swarm rises, retreat to the stone wall until the high note fades.",
+          "model": "A 4 cm wasp with a pear-green abdomen. Vibrate clear wings beside a hinged flap of freckled fruit skin.",
+          "memory": "I can taste the pear from a lunch packed for me a century ago, right down to the wasp sting.",
+          "reveal": "Peer through a wasp door in the fruit. Beyond a wall of pale flesh is a sunny little street paved with pear seeds."
+        },
+        {
+          "name": "The ribbon hare",
+          "kind": "Guide · Undergrowth",
+          "story": "The hares wear loose lengths of red ribbon where their ears ought to be. You can see a pair of them rising and falling half a field away, like two small boats in a green sea.",
+          "play": "Stay a few paces behind a hare to find the orchard stair. Running scatters the pair, but the ribbons catch on the first stone.",
+          "model": "A 36 cm cream hare with long red satin ears. Let both streamers lag behind a low bounding gait.",
+          "memory": "You taught that hare to tie a bow one July, on the far side of the glass in a museum.",
+          "reveal": "Lay both ribbons across a gap in the wall. A narrow red path unrolls between them to a burrow high above the orchard."
+        },
+        {
+          "name": "The bell moth",
+          "kind": "Herald · Canopy",
+          "story": "A bell moth spends the day folded against cold metal. At dusk it opens a pair of brown wings. The dark marks under them repeat the first letter cut into the rim of its bell.",
+          "play": "Compare the letter with the name from the slate. Shade the rim with the glass to make the moth open its wings again.",
+          "model": "A 32 cm moth with a velvet collar. Unfold two broad wings from a bronze surface, exposing a crisp inlaid letter.",
+          "memory": "The dust on my cuff spells the first letter of a name no one ever called me.",
+          "reveal": "Catch both wings in the lens. Between the two letters a stair climbs into a tower hidden in the bell’s handle."
+        },
+        {
+          "name": "The fleece wolf",
+          "kind": "Hunter · Undergrowth",
+          "story": "A bank of fog parts around the trunk of a pear tree. Two yellow eyes come through on the same side. Loose wool hangs in wet ropes from a wolf whose feet make no sound in grass.",
+          "play": "Move between stone markers while the eyes are low. If it catches your scent, stand by the bell rope and let the chime drive it back.",
+          "model": "A 1.1 m wolf under long clumps of grey fleece. Give the shoulders a stalking roll and displace fog near the paws.",
+          "memory": "I know the wet wool smell of the wolf that slept under my bed in a tale my mother forgot.",
+          "reveal": "Part the wool caught on a thorn. Deep in the tuft the wolf is crossing a field the size of a handkerchief."
+        },
+        {
+          "name": "The road mole",
+          "kind": "Herald · Earth",
+          "story": "Small heaps of road gravel appear in a line up the hill. At the sound of the right bell a pink nose pushes through the last heap and takes a long, astonished breath of daylight.",
+          "play": "Ring the bell bearing the full name. Follow the molehills to firm ground as the road wakes. A wrong note sends the mole back underground.",
+          "model": "A 21 cm soot mole with paddle claws. Raise three gravel caps in sequence and animate the blunt pink muzzle.",
+          "memory": "Through your soles comes the tap of a mole in the village buried before the road was built.",
+          "reveal": "Press your ear to the last molehill. A tiny train goes by and lights the tunnel beneath the sleeping road."
+        }
+      ]
+    },
+    {
+      "name": "Things awake at night",
+      "lead": "The carriage goes dark in the tunnels. By the third one you can place each passenger by ear. There is a click, a scrape and a soft whine where a pair of shoes should be.",
+      "entries": [
+        {
+          "name": "The salt cricket",
+          "kind": "Herald · Carriage",
+          "story": "A cricket sits in the brass channel of the sliding door. Each passing lamp shines through the cubes of salt along its spine. One chirp means a bend. The long scrape means a tunnel.",
+          "play": "Watch the spines turn dark or listen for the scrape. Cross to the next carriage while the animal folds itself into the channel.",
+          "model": "A 9 cm black cricket with faceted salt studs. Scrape the wing covers and compress the legs into a narrow seam.",
+          "memory": "I set my watch by that cricket on a night train cancelled forty years before I was born.",
+          "reveal": "Put the glass against the door channel. Past the cricket a second sleeper slides along the brass groove in the opposite direction."
+        },
+        {
+          "name": "The ticket rail",
+          "kind": "Hunter · Carriage",
+          "story": "Most rails live in reeds. This one hunts in the soft pile of the corridor carpet, punching neat holes through scraps of paper. A brass disc rises in its throat each time it swallows.",
+          "play": "Offer a blank scrap at the luggage rack. While the bill is busy, slide the bolt to the sleeper open. Another scrap hangs by the latch.",
+          "model": "A 29 cm rust bird with a punch-shaped bill. Snap the mandibles and feed a brass bead down a flexible neck.",
+          "memory": "You still tuck your thumbs away from the bill. You learnt that trick on a model railway.",
+          "reveal": "Line up three holes left by the bill. Through them the carpet drops away into reeds, with a little station built on stilts."
+        },
+        {
+          "name": "The berth bat",
+          "kind": "Guide · Carriage",
+          "story": "Its wings have the same blue stripes as the mattress ticking. In the dark you can find a bat by the tiny crescent of teeth it leaves in the paper sleeve around a clean pillow.",
+          "play": "Follow the torn sleeves to the quiet compartment. Drawing a curtain too quickly wakes the bat and sends it back to the first berth.",
+          "model": "A 31 cm striped wingspan around a soft grey head. Wrap the feet around a rail and fan a pleated membrane.",
+          "memory": "The little teeth marks fit the pillow I used to sleep on in the shop window.",
+          "reveal": "Turn the bitten pillow sleeve inside out. A whole row of bunks hangs upside down in the seam, each occupied by a bat."
+        },
+        {
+          "name": "The coat hound",
+          "kind": "Warder · Carriage",
+          "story": "An empty raincoat has curled up under the last seat. A wet nose sticks out of one cuff. Every time someone puts a bag on the cushion, the coat gives a low, unmistakable growl.",
+          "play": "Leave the cushion bare and hang the bag on its hook. The hound settles under the seat with its nose against a loose strip of trim.",
+          "model": "A 92 cm curled hound in waxed cotton folds. Lift one cuff with each breath and pull the collar forward on alert.",
+          "memory": "I still buy biscuits for the dog that slept in the sleeve of a coat I never owned.",
+          "reveal": "Lift the empty cuff when the dog settles. A muddy lane leads inside the sleeve to the back door of the dining car."
+        },
+        {
+          "name": "The stamp mouse",
+          "kind": "Keeper · Carriage",
+          "story": "The soft sound behind the trim is a mouse licking the gum on an old stamp. Its nest is lined with tickets. Through a gap in the wall comes the familiar clack of a ticket press.",
+          "play": "Inspect the loose trim once the seat is clear. Leave the nesting paper in place and follow the clacking to the press for a ticket home.",
+          "model": "A 10 cm buff mouse with stamp-paper ears. Loop a slow nose twitch and ease a stiff ticket out from under the nest.",
+          "memory": "You miss licking stamps beside a mouse in the post office drawn on your first map.",
+          "reveal": "Follow the stamp’s perforated edge. Each hole is a lit round window looking into the same mouse kitchen at a different hour."
+        }
+      ]
+    },
+    {
+      "name": "Between the folds",
+      "lead": "At sea there is an animal for every part of the page. Some prefer a margin, others the dark pool in the middle of a letter. The one you need lives where a match might still strike.",
+      "entries": [
+        {
+          "name": "The compass shrimp",
+          "kind": "Guide · Shallows",
+          "story": "A shrimp turns on the point of its tail in a clear pool. Its long red feeler points steadily at a gap between two islands. The short one waves after every floating crumb of land.",
+          "play": "Fold the ticket into a boat at the pool’s edge. Line the bow up with the long feeler to catch the current through the gap.",
+          "model": "An 8 cm translucent shrimp with a scarlet antenna. Pivot on its tail and maintain the long feeler’s world bearing.",
+          "memory": "I used to set my course by that red feeler, on a sea my father drew to quiet me.",
+          "reveal": "Trace a circle around the shrimp’s tail. Its pool empties into a compass rose with eight stairways down through the island."
+        },
+        {
+          "name": "The crease shark",
+          "kind": "Hunter · Channel",
+          "story": "A fold comes racing against the tide. It has a black tip and a white belly and makes a ripping sound as it passes under the hull. The shark takes its colour from the paper overhead.",
+          "play": "Keep to the printed side of the channel where its white belly shows. A glancing strike spins the boat back to the last reed marker.",
+          "model": "A 2.6 m angular shark in folded white stock. Tuck the fin on a turn and leave a raised crease on the surface.",
+          "memory": "Your fingers ache along the fold where the shark bit your boat in an unopened book.",
+          "reveal": "Sight along the crease behind the fin. There is a bright sand beach between the two thicknesses of paper."
+        },
+        {
+          "name": "The envelope ray",
+          "kind": "Keeper · Channel",
+          "story": "The ray carries a small, square pouch under its left wing. Inside lie all the small things that pass through a drain in a storm. Today a market spoon is making a lump in the corner.",
+          "play": "Drift beside the open flap and touch the spoon to ring it. The ray rolls, revealing a sheltered passage beneath the chart shelf.",
+          "model": "A 1.7 m cream diamond with a red wax spot. Hinge the pouch flap separately from the rolling wing motion.",
+          "memory": "I know the spoon by its nick. It fell down the drain on a Sunday our family skipped.",
+          "reveal": "Look into the ray’s pouch as it rolls. The slot at the bottom opens directly beneath the spoon stall in the arcade."
+        },
+        {
+          "name": "The ink squid",
+          "kind": "Mimic · Channel",
+          "story": "The island ahead has eight identical capes. One draws back, leaving a violet smudge in the water. An ink squid spreads itself across the chart whenever it needs a long sleep.",
+          "play": "Inspect the moving shoreline through the glass. Set a course for the fixed lighthouse mark while the false capes curl away.",
+          "model": "A 4 m flat squid with eight splayed tips. Blend an ink outline into the sea and curl each arm on a slight delay.",
+          "memory": "You can name each cape in the old blue ink. The island was a blot on your mother’s exam.",
+          "reveal": "Hide the nearest cape behind your thumb. The other seven draw together to make a dark arch over a sea of ink."
+        },
+        {
+          "name": "The match crab",
+          "kind": "Warder · Shallows",
+          "story": "A crab has built a fence of spent matches around the lamp under the lighthouse diving bell. Each wave brings it a fresh supply. Its one enormous claw is blackened on the inside from cupping the flame.",
+          "play": "After raising the diving bell, push a match into the gap facing the sea. When the crab lets go of the handle, lower the lamp into the boat on its pulley.",
+          "model": "A 23 cm crab with charred wood legs and one deep cupped pincer. Open the claw around the lamp without clipping.",
+          "memory": "A spent match takes me back to my years tending the lighthouse inside a snow globe.",
+          "reveal": "Stand behind the match fence and lower the glass. A row of glowing flats has been built inside the charred match heads."
+        }
+      ]
+    },
+    {
+      "name": "Animals above the roof",
+      "lead": "Upturned houses have made the sky a difficult place to walk. Begin at the tracks below your feet. A small bird, a thief and three creatures with very different ideas about warmth will lead you up.",
+      "entries": [
+        {
+          "name": "The ash robin",
+          "kind": "Herald · Rooftop",
+          "story": "A black bird shakes itself above a white chimney. A shower of grey dust falls away, showing the bright red feathers underneath. Across the street a dark window stays stubbornly cold.",
+          "play": "Follow the falling ash to a sheltered eave. Hold the lamp there until the bird shakes again, marking the direction of the cold house.",
+          "model": "A 14 cm round robin under a matte ash coat. Flick both wings, release grey flakes and reveal a red chest patch.",
+          "memory": "You brush ash off your sleeve the way you did every winter in a town that never saw snow.",
+          "reveal": "Shake loose ash from the eave. In the clear patch the robin’s nest is hanging from the underside of the snow."
+        },
+        {
+          "name": "The snowshoe rat",
+          "kind": "Thief · Rooftop",
+          "story": "There are four stars in each footprint. A rat has strapped little wicker baskets to its feet and is hauling a sugar cube up the icy slope of a roof. It knows every patch of loose snow.",
+          "play": "Step inside the trail of stars to reach the ridge. A slide carries you to the eave where the rat begins another trip.",
+          "model": "A 26 cm brindled rat with four woven snowshoes. Flatten the baskets on contact and stamp star prints into snow.",
+          "memory": "I wore wicker shoes like those in the footprints on the ceiling above my cot.",
+          "reveal": "Inspect the deepest star print through the glass. Warm pantry steps descend from one point to a cellar full of sugar."
+        },
+        {
+          "name": "The porcelain fox",
+          "kind": "Mimic · Yard",
+          "story": "Nine little foxes sit along a wall, each with one paw raised. Only the eighth has a soft patch of snow beneath its tail. Its body holds the heat of the kiln that gave it shape.",
+          "play": "Pass the lamp along the row and watch for a patch of steam. Turn the warm fox toward the garden to reveal the path between the drifts.",
+          "model": "A 44 cm seated fox in crackled ivory glaze. Repeat the rigid mesh and rig one swivelling head with a steam puff.",
+          "memory": "That warm glaze was on the cheek of a toy fox I only ever held in a catalogue.",
+          "reveal": "Look through the gap beneath the raised paw. Behind the wall nine identical hearths share a single blue flame."
+        },
+        {
+          "name": "The chimney seal",
+          "kind": "Warder · Rooftop",
+          "story": "Something sneezes into the kitchen flue. A grey seal has wedged itself in the last warm chimney on the street. Venn lost a glove here once and still gets it back every spring.",
+          "play": "Warm the spare chimney pot with the lamp. When the seal changes chimneys, look down the clear flue to see the room’s wallpaper.",
+          "model": "A 1.3 m plump seal with sooty whiskers. Squeeze the torso through a clay ring and shake soot from its muzzle.",
+          "memory": "I reach for the glove this seal brought me every spring on the coast in a picture book.",
+          "reveal": "Face the cold flue when the seal sneezes. A round hatch blows open in the soot over a bright stretch of winter sea."
+        },
+        {
+          "name": "The window cat",
+          "kind": "Guide · Threshold",
+          "story": "Two yellow rectangles float in a dark parlour. When the cat blinks you see curtains swinging in each of its eyes. The wallpaper behind it is the colour of the inside of a pear.",
+          "play": "Set the rescued lamp on the dark sill. Match the lit wallpaper to the view down the flue and follow the cat to the remembered room.",
+          "model": "A 39 cm charcoal cat with rectangular amber irises. Animate a tiny curtain mask beneath each blinking lid.",
+          "memory": "In its left eye I see the curtains I chose for a room the builders forgot.",
+          "reveal": "Wait for the cat to blink one eye. The curtains in the other part onto a second parlour hanging just below this one."
+        }
+      ]
+    },
+    {
+      "name": "A farewell census",
+      "lead": "Above the last houses there is hardly any shade. Look for the ways an animal can disappear in full sunlight. One of the smallest travellers from the workshop has been with you all along.",
+      "entries": [
+        {
+          "name": "The prism cicada",
+          "kind": "Herald · Canopy",
+          "story": "The cicadas are singing in colours now. A tremor runs along a high branch and a stripe of green crosses your sleeve. Then comes a blue so deep it seems to make the air cool.",
+          "play": "Stand beneath a branch and watch the colours separate. Move when the blue band crosses the path to find the shaded side of the canopy.",
+          "model": "A 13 cm clear cicada with ridged wing panels. Pulse its abdomen and project three offset strips of coloured light.",
+          "memory": "You know the exact green of the cicadas in a silent film shot in black and white.",
+          "reveal": "Step between the red and blue stripes. A glass branch opens lengthwise onto a green summer street humming with cicadas."
+        },
+        {
+          "name": "The curtain owl",
+          "kind": "Hunter · Canopy",
+          "story": "An old lace curtain hangs in the fork of a glass tree. It turns its face almost all the way around. Two tiny feet close on the branch and the holes in the lace fill with gold.",
+          "play": "Walk under the branch while the owl faces the sun. If its shadow catches you, stay still until the lace pattern opens onto the path.",
+          "model": "A 78 cm owl with scalloped white wings. Rotate the head on a neck chain and cast a pierced shadow from the feathers.",
+          "memory": "A lace shadow crosses my face. For a moment I am asleep in the linen drawer of a doll’s house.",
+          "reveal": "Match the holes in the owl’s shadow with its wings. A moonlit orchard appears on the ceiling of the sky."
+        },
+        {
+          "name": "The shadow bear",
+          "kind": "Warder · Threshold",
+          "story": "The bear is easiest to see on the pale boards of the porch. Its shadow has broad shoulders and one torn ear. Above the boards there is only a soft distortion in the morning air.",
+          "play": "Wait for the long shadow to touch the door. Approach from the torn ear to slip past the bear. A growl sends you back to the porch step.",
+          "model": "A 2.1 m bear with a torn ear and refractive hide. Pair a slow rocking gait with a sharply readable shadow mesh.",
+          "memory": "My hand reaches for the torn ear of the bear that only lived on the nursery wall.",
+          "reveal": "Sit on the porch step inside the torn ear. Beneath the boards a little bear sits on the same step waiting for you."
+        },
+        {
+          "name": "The glasswing flight",
+          "kind": "Guide · Threshold",
+          "story": "A flock of small clear wings gathers inside the last window. Each carries a scrap of a different room. In one I can see the corner of a desk and the round stain left by a cup.",
+          "play": "Return the borrowed light at the open pane. Track the flock through the canopy to the passage home. A few wings linger if you lose the way.",
+          "model": "A 2.4 m loose spiral of 3 cm glass insects. Offset wing beats and flash tiny room textures as they turn.",
+          "memory": "On one passing wing you see your cup go cold on a desk a hundred summers from now.",
+          "reveal": "Follow a single wing through the open pane. It stops in midair and unfolds into the tiled floor of the workshop."
+        },
+        {
+          "name": "The house guest",
+          "kind": "Keeper · Workshop",
+          "story": "Back at the desk, Nella has left a saucer beneath the lamp. The louse climbs down from your glass and walks straight into it. The saucer holds a single drop of light from a house neither of you owns.",
+          "play": "Look through the glass at the saucer on your return. The louse folds its wings, the desk goes quiet and the old route remains open.",
+          "model": "Reuse the 7 mm louse on an 11 cm glazed saucer. Close both wings and dim the small amber reflection beneath it.",
+          "memory": "I have washed that saucer a thousand times in a kitchen where I was never tall enough.",
+          "reveal": "Watch the louse cross the drop in the saucer. A table rises under the surface with two chairs and the waiting glass."
+        }
+      ]
+    }
+  ]
+}

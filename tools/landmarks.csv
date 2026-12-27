@@ -1,0 +1,9 @@
+frame,feature,source_x,source_y,render_x,render_y
+0,left trunk inner edge at y 220,126,220,130,220
+0,rear trunk center at y 220,269,220,270,220
+0,lower edge of suspended moss body,506,350,502,360
+96,rear trunk center at y 200,108,200,90,200
+96,right trunk inner edge at y 170,530,170,531,170
+96,leftmost point of suspended moss,294,218,273,265
+180,front fern tip,174,1028,159,1032
+180,leftmost point of suspended moss,76,116,60,55

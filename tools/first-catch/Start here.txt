@@ -1,0 +1,19 @@
+ANEMOIA
+The Grove     •     First Catch
+
+Open Anemoia.html in Chrome on your computer. Play from the extracted folder,
+with hardware acceleration enabled. The grove and its sounds work offline.
+
+Click the path to walk. Drag to look around. Look down at the clover.
+The copper butterfly knows a shortcut. Click her to follow it.
+
+When Nella offers her jar, click the glass to take it. Select the jar
+in your pocket, then click the butterfly. You can take as long as you like.
+Bring her back to Venn. The second jar is yours to keep.
+
+R      Follow the whole path in 94 seconds
+H      Start again
+V      Toggle subtitles
+?      See all controls
+
+This is a standalone visit. Closing the page resets the visit.

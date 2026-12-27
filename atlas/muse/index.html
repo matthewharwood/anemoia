@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anemoia · Motion studies</title>
+<style>
+@font-face{font-family:wood;src:local('PPWoodland-Regular'),local('PP Woodland Regular')}
+@font-face{font-family:text;src:local('PPEiko-Regular'),local('PP Eiko Regular')}
+@font-face{font-family:note;src:local('PPEditorialNew-Italic'),local('PP Editorial New Italic')}
+@font-face{font-family:sans;src:local('PPNeueMontreal-Regular'),local('PP Neue Montreal Regular')}
+@font-face{font-family:mono;src:local('PPFraktionMono-Regular'),local('PP Fraktion Mono Regular')}
+*{box-sizing:border-box}
+body{margin:0;background:#102f2c;color:#fbf8ee;font:17px/1.4 sans,Arial,sans-serif}
+body>header{display:flex;gap:2.1vw;padding:15px 4vw;align-items:center;background:#0a211f}
+h1,h2,p{font-weight:400;margin:0}a,button,select{color:inherit;cursor:pointer;font:inherit;text-decoration:none}
+button,select{background:none;border:0;border-radius:0;padding:7px}
+header>a:first-child{margin-right:auto;font:28px wood,Georgia;color:#ebc789}
+select{font-size:16px;width:clamp(210px,24vw,365px);border-bottom:1px solid #81a398}option,optgroup{background:#102f2c}
+a:hover,button:hover{color:#eac890}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid #cf9966}
+main{display:grid;grid-template-columns:1fr 1.12fr;max-width:1640px;margin:auto;align-items:center;min-height:calc(100vh - 72px)}
+aside{padding:3.2vw 4vw}
+small,figure a,footer a{font:14px/1.5 mono,monospace;color:#ebc789;text-transform:uppercase}
+h1{font:clamp(40px,4.3vw,75px)/1.07 wood,Georgia;margin:13px 0 24px}
+figure{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:0}
+figure img{width:100%;aspect-ratio:1;background:#fffdfa;display:block;object-fit:cover;margin-bottom:10px}
+figure a:first-child img{object-fit:contain}
+figure a:hover{text-decoration:underline}
+#play{font:clamp(19px,1.55vw,26px)/1.36 note,Georgia;margin:28px 0 0;max-width:38em}
+article{background:#fbf8ee;color:#112f2b;margin-right:4vw;padding:clamp(27px,3vw,54px)}
+article small,article footer a{color:#82532a}
+article header{display:flex;gap:20px;border-bottom:1px solid #d5c9b7;margin-top:14px}
+article button{padding:9px 0}
+article button:hover,article a:hover{color:#83532b}
+article button[aria-pressed=true]{box-shadow:0 2px #123e39}
+#copy{margin-left:auto;color:#80552c;font-size:15px}
+#prompt{font:clamp(18px,1.5vw,23px)/1.42 text,Georgia;margin:27px 0;min-height:9em;user-select:all}
+#keep{margin:6px 0 23px}
+footer{border-top:1px solid #d5c9b7;padding-top:19px;display:flex;justify-content:space-between;gap:18px}
+@media(max-width:930px){main{display:block}body>header{flex-wrap:wrap}header>a:first-child{font-size:22px}article{margin:2vw 4vw}aside{padding-top:6vw}aside figure{max-width:690px}article header{gap:11px}#prompt{min-height:0}body{font-size:16px}select{max-width:60vw}small,figure a,footer a{font-size:12px}}
+</style>
+<header><a href="../reader/index.html">Anemoia</a><a id="book">← Field guide</a><button id="prev" aria-label="Previous subject">←</button><select aria-label="Choose a subject"></select><button id="next" aria-label="Next subject">→</button></header>
+<main>
+<aside>
+<small id="code"></small><h1></h1>
+<figure><a id="study" download><img alt="">Study ↓</a><a id="context" download><img alt="">Setting ↓</a></figure>
+<p id="play"></p>
+</aside>
+<article>
+<small>Muse Video &nbsp; / &nbsp; Shot brief</small>
+<header><button id="pose">01 &nbsp; Form</button><button id="reveal">02 &nbsp; Discovery</button><button id="copy">Copy prompt</button></header>
+<p id="prompt"></p>
+<small>Preserve across takes</small><p id="keep"></p>
+<footer><a href="shots.csv" download>Shot list ↓</a><a id="reference">Read the entry ↗</a></footer>
+</article>
+</main>
+<script src="shots.js"></script>
+<script>
+const find=s=>document.querySelector(s),picker=find('select'),copy=find('#copy')
+let index,mode='pose',group,reset
+for(const s of shots){
+ if(!group||group.label!==s.volume){group=document.createElement('optgroup');group.label=s.volume;picker.append(group)}
+ group.append(new Option(s.key+'  /  '+s.name,s.key))
+}
+function render(){
+ index=shots.findIndex(s=>s.key===location.hash.slice(1))
+ if(index<0)index=1
+ const s=shots[index]
+ picker.value=s.key
+ find('#code').textContent=s.take+'    /    '+s.stage
+ find('h1').textContent=s.name;document.title=s.name+' · Motion studies'
+ for(const k of ['study','context']){
+   const a=find('#'+k);a.href='../'+s[k];a.download=s.take+'-'+k+'.jpg'
+   a.firstChild.src=a.href;a.firstChild.alt=s.name+' · '+k
+ }
+ for(const k of ['keep','play'])find('#'+k).textContent=s[k]
+ find('#book').href=find('#reference').href='../reader/index.html#'+s.frame
+ for(const k of ['pose','reveal'])find('#'+k).setAttribute('aria-pressed',String(k===mode))
+ find('#prompt').textContent=mode==='pose'?s.pose.slice(0,-s.keep.length).trim():s.reveal
+ clearTimeout(reset);copy.textContent='Copy prompt'
+}
+picker.onchange=()=>location.hash=picker.value
+for(const k of ['pose','reveal'])find('#'+k).onclick=()=>{mode=k;render()}
+find('#prev').onclick=()=>location.hash=shots[(index+319)%320].key
+find('#next').onclick=()=>location.hash=shots[(index+1)%320].key
+copy.onclick=async()=>{
+ try{await navigator.clipboard.writeText(shots[index][mode]);copy.textContent='Copied'}
+ catch{
+  const sel=getSelection(),r=document.createRange()
+  r.selectNodeContents(find('#prompt'));if(mode==='pose')r.setEndAfter(find('#keep'));sel.removeAllRanges();sel.addRange(r)
+  copy.textContent='Press ⌘C'
+ }
+ clearTimeout(reset);reset=setTimeout(()=>copy.textContent='Copy prompt',2300)
+}
+addEventListener('hashchange',render);render()
+</script>
+</html>

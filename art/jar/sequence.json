@@ -1,0 +1,102 @@
+{
+  "shots": [
+    {
+      "key": "elf",
+      "from": "elf",
+      "to": null,
+      "prompt": "A 5 second reference turntable of this adult high elf woman in her sleeveless linen dress on a warm grey seamless background. Her A pose and full body stay exactly still. The camera arcs around the figure 95 degrees from front view to profile. Her hands, feet, fingertips and hemline remain visible in frame and body proportions are constant. Diffuse studio illumination, realistic anatomy. Preserve the original silhouette, feet on flat ground. No added objects. Preserve the exact starting photograph, details, palettes and scale. One single physical camera move with believable inertia, no cuts, fades, morphs, words, UI, music or dialogue."
+    },
+    {
+      "key": "hand",
+      "from": "hand",
+      "to": null,
+      "prompt": "A 5 second hand animation study. Keep the same bare right female hand and forearm and gold fine vein on the wrist in the entire frame, identical soft background. For the first second hold the neutral position. Then the wrist slowly rolls outward 75 degrees so the thumb faces us, while her separated fingers curl at the knuckles as if gripping an invisible cylindrical jar. No objects or bracelets. This is an anatomical live action reference of a single hand. Exactly five digits, four fingertips plus one thumb. Preserve the exact starting photograph, details, palettes and scale. One single physical camera move with believable inertia, no cuts, fades, morphs, words, UI, music or dialogue."
+    },
+    {
+      "key": "vessel",
+      "from": "vessel",
+      "to": null,
+      "prompt": "5-second product video for a 3D modeler. Camera slowly moves 60 degrees from front to the left side of this empty transparent jam jar. Keep its precise form, rose bow, rolled lip, circular elliptical opening and brass band identical. No lid, no contents, no extra props. Softbox reflections travel across the glass as the perspective changes. The framing remains centered on the entire jar with space around it. Preserve the exact starting photograph, details, palettes and scale. One single physical camera move with believable inertia, no cuts, fades, morphs, words, UI, music or dialogue."
+    },
+    {
+      "key": "step",
+      "from": "step",
+      "to": null,
+      "prompt": "First-person photoreal 5 seconds. Looking down through an adult elf woman’s eyes, her own EXACT two hands at sides and two bare feet below the hem of her opaque cream knee length tunic. [0 to 2 seconds] Keep looking down. She slowly transfers weight to the planted left leg. Her right bare foot swings forwards and plants onto the moss ahead, the clover bows. [2 to 5 seconds] A single copper butterfly rises from the moss and flutters forwards down the path, the same glance lifts with it. Hands swing naturally in opposition, knees flex. Keep both bare arms elegant. No shoes, no sleeves. Keep the clothing opaque. Soft leaves, quiet foot contacts. Preserve the exact starting photograph, details, palettes and scale. One single physical camera move with believable inertia, no cuts, fades, morphs, words, UI, music or dialogue."
+    },
+    {
+      "key": "offer",
+      "from": "offer",
+      "to": null,
+      "prompt": "5 seconds. First-person live action shot. Two friendly adult green orc collectors stand calmly before their giant stationary snail. The one on our right supports the glass jar with the rose ribbon on her palm. Our bare adult female right hand with a gold sprig on our wrist reaches in from the bottom right and slowly takes it from her, curling around its base. Keep ONE jar. Only after our grip is secure she gently lets go. We lower the glass below the bottom of frame so we can see the path. Human-scale subtle movement, relaxed eyelids, brief small nod, no theatrical expressions. Sound of the glass touching our hand. Preserve the exact starting photograph, details, palettes and scale. One single physical camera move with believable inertia, no cuts, fades, morphs, words, UI, music or dialogue."
+    },
+    {
+      "key": "capture",
+      "from": "wait",
+      "to": "caught",
+      "prompt": "5 seconds, one uninterrupted movement, camera awake but steady, continue from exact given image to exact given end frame. Do not cut or dissolve. [0 to 1 second] One copper eyespot butterfly lifts gently off the fern into open air. The screen is clear, nothing in our hands is visible yet. [1 to 2.4 seconds] An already-held OPEN glass jar with a pink bow rises smoothly and briskly into frame from below in our bare, slender, adult female right hand. Scoop UP so the mouth goes around the same butterfly, passing under and then above her all in one fluid arc. [2.4 to 5 seconds] Let wrist settle, showing this one amber butterfly fluttering ALIVE behind the clear glass. Refract light onto the palm. Preserve hand anatomy, ribbon, fern, same butterfly, same tree. A soft beat of wings and a light glass tap. No change of location, no substitutions, no sudden edits. Preserve the exact starting photograph, details, palettes and scale. One single physical camera move with believable inertia, no cuts, fades, morphs, words, UI, music or dialogue."
+    },
+    {
+      "key": "finish",
+      "from": "finish",
+      "to": null,
+      "prompt": "One 5-second continuous first-person live action ending. There are two clear jars, distinct objects. The taller green woman at left holds her pink bow jar with one tiny amber butterfly fluttering inside. The player’s own slender right hand in front gently turns her new empty jar with a pale green bow a few degrees and lifts it up to admire, refraction from the forest moving over the hand. Keep this foreground jar completely empty. The goggled friend on the right gives one tiny contented nod. Eyes stay in the same place, looking gently at the viewer. Small natural blinks. The same live butterfly stays in the left jar. No change of objects, no magic effects, no inserts. Calm forest. Preserve the exact starting photograph, details, palettes and scale. One single physical camera move with believable inertia, no cuts, fades, morphs, words, UI, music or dialogue."
+    },
+    {
+      "key": "stride",
+      "from": "stride",
+      "to": null,
+      "prompt": "An anatomical game animation turntable of this one adult lower leg from knee down and planted bare foot. Neutral flat studio. Keep still first second. Then camera arcs slowly 65 degrees from the original camera toward side view for heel and arch reference, and heel lifts slightly to show toe rollover as for the start of a quiet forward step. Foot maintains constant size and form with exactly five toes on a flat floor. Soft even clinical lighting. No new objects, no zoom, no cut, no text or audio."
+    }
+  ],
+  "lines": [
+    {
+      "key": "line1",
+      "who": "Venn",
+      "prompt": "[amused] Oh, there she is. [short pause] One of our butterflies got out.",
+      "voice_id": "pFZP5JQG7iQjIQuC4Bku"
+    },
+    {
+      "key": "line2",
+      "who": "Nella",
+      "prompt": "[warmly] Want to try? Click the jar to take it.",
+      "voice_id": "7RqpbvBSv7Qq0Lfu0Vm3"
+    },
+    {
+      "key": "line3",
+      "who": "Nella",
+      "prompt": "[gently] Select the jar in your pocket. [short pause] Then click the butterfly.",
+      "voice_id": "7RqpbvBSv7Qq0Lfu0Vm3"
+    },
+    {
+      "key": "line4",
+      "who": "Venn",
+      "prompt": "[reassuring] Take your time. She likes that fern.",
+      "voice_id": "pFZP5JQG7iQjIQuC4Bku"
+    },
+    {
+      "key": "line5",
+      "who": "Nella",
+      "prompt": "[pleased] You caught her! [gently] Bring her back to me.",
+      "voice_id": "7RqpbvBSv7Qq0Lfu0Vm3"
+    },
+    {
+      "key": "line6",
+      "who": "Venn",
+      "prompt": "[relieved] There. Back with the others.",
+      "voice_id": "pFZP5JQG7iQjIQuC4Bku"
+    },
+    {
+      "key": "line7",
+      "who": "Nella",
+      "prompt": "[warmly] And this empty one’s yours. [softly] For your next catch.",
+      "voice_id": "7RqpbvBSv7Qq0Lfu0Vm3"
+    },
+    {
+      "key": "line5b",
+      "who": "Nella",
+      "prompt": "[pleased] You caught her! [gently] Come back and click Venn to give her the jar.",
+      "voice_id": "7RqpbvBSv7Qq0Lfu0Vm3"
+    }
+  ]
+}

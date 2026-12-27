@@ -1,0 +1,7 @@
+{
+  "prompt": "Create a photorealistic clean modeling reference image for the actor's RIGHT hand of this adult high elf in the two reference images, for use as the neutral rest pose in 3D. One single hand from about halfway along her forearm, extending vertically upward in the portrait image, fingers up, elbow and body outside bottom edge. Directly see BACK of her right hand and all five natural nails facing us. As we face the BACK of her upright RIGHT hand, the THUMB is the outermost digit on the LEFT of the image, the pinky far RIGHT. Soft natural relaxed slight fan with daylight between fingers. No foreshortening, nearly straight fingers, separated thumb, no object. Accurate anatomical detail, natural peach-ivory skin with faint soft freckles, subtle veins, slim graceful adult artist's fingers, fingertip-length naturally rounded healthy pale pink nails with thin ivory tips, subtle wrinkles at knuckles. A fine, single subtle, small gold-leaf vine tracing from the outside of the wrist to the base of the thumb as in the first image. Should look like a real hand photographed in a studio. No jewelry or costume. Tip of middle finger at the top 8 percent of the frame. Studio warm pale gray background, neutral atmosphere, flat soft lighting, no shadow on the background, orthographic view. Exactly 1 hand and continuous forearm coming from bottom of frame, no diagrams, no other views, no lettering, fully formed widely separated thumb and four fingers.",
+  "refs": [
+    "art/jar/boards/step.png",
+    "art/jar/boards/elf.png"
+  ]
+}

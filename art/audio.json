@@ -1,0 +1,32 @@
+{
+  "canopy": [
+    5,
+    true,
+    "Peaceful continuous gentle airy wind in a lush evergreen forest canopy. Delicate broad diffuse leaf rustle, warm stereo outdoor field recording. No birds, no music."
+  ],
+  "leaves": [
+    4.3,
+    true,
+    "Soft steady rustling of distant leaves in an ancient forest, diffuse breezy canopy swaying almost imperceptibly, natural field recording, no music"
+  ],
+  "step": [
+    3,
+    false,
+    "Four separate light slow soft barefoot footsteps on lush damp thick mossy grass, soft muted impacts with subtle grass crunch. Isolated dry foley, no reverb or music."
+  ],
+  "fern": [
+    1.5,
+    false,
+    "Very delicate close brush of a single wet fern frond, leaves gently cascading across one another. Detailed soft forest foley."
+  ],
+  "bird": [
+    3,
+    false,
+    "One solitary distant woodland bird gives two airy, mellow authentic whistles in the tree canopy, then silence. Quiet forest ambience."
+  ],
+  "drop": [
+    1,
+    false,
+    "A single tiny dewdrop falling onto a wet broad leaf, delicate close up, soft and clear, isolated foley."
+  ]
+}

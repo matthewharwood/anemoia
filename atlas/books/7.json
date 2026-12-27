@@ -1,0 +1,414 @@
+{
+  "title": "A Way Back by Water",
+  "intro": "My first map of the tower was a line that went out of a workshop and curled back on itself. I kept the line. Even on the far shore of the paper sea it told me something useful about the way home.",
+  "chapters": [
+    {
+      "name": "The first three addresses",
+      "lead": "On your first walk, count the places where you can turn back. The desk, the green path and the open sky above the dial will each look different when you approach from the other side.",
+      "entries": [
+        {
+          "name": "The Lensmaker",
+          "kind": "Haven · Workshop",
+          "story": "The street sounds close enough to touch. Through the windows you can see lights at every height, as though the city were a bookcase and somebody had put a lamp on every shelf. The brass glass waits on the desk.",
+          "play": "Approach the glass and press E to equip it. Press M to inspect your starting room in the city. Close the atlas to walk again.",
+          "model": "A 9.1 m square of walkable rosewood, oak desk and green ceiling. Mix a warm task lamp with blue light at the windows.",
+          "memory": "I can pick out our kitchen light from here. We spent our whole lives in a different city.",
+          "reveal": "Line up the far kitchen light with the desk lamp. For a moment a tea towel hangs between the two cities."
+        },
+        {
+          "name": "The garden arch",
+          "kind": "Passage · Walk",
+          "story": "To the right of the desk an oval of pale green light is stitched into a door. There are two little pots by the jambs. The leaves look as if they have grown towards a patch of sky behind the wood.",
+          "play": "Walk through the lit arch to reach the Grove. You can pass without the glass and come back for it through the ring behind your arrival.",
+          "model": "Set a 1.92 m tiled door in nested timber and gold arches. Light the vertical filaments and centre a pearl on the crossbar.",
+          "memory": "My hand slips under the pot for the spare key. I can still hear it turn in a door made of light.",
+          "reveal": "Lift the pot and put an eye to its drain hole. A full flight of stairs curls down around the teeth of a brass key."
+        },
+        {
+          "name": "The Grove",
+          "kind": "Crossroads · Return",
+          "story": "At ground level the ferns have the colour of water in a white basin. The trunks go up and up into a kind of warm milk. A few paces behind the place where you came in, a little piece of city light is waiting.",
+          "play": "Turn around at your first landing. Approach the city ring and press E to return beside the workshop arch. The way back needs no glass.",
+          "model": "A 30 m forest floor with fern fans, broad roots and depth fog. Set the city ring 4 m behind arrival, facing down the path.",
+          "memory": "The ferns smell the way my hands did on the day we planted this forest in a washbasin.",
+          "reveal": "Push aside the lowest fern. The roots run through a white plughole into an upside-down forest washed in soap bubbles."
+        },
+        {
+          "name": "The high ring",
+          "kind": "Passage · Concealed",
+          "story": "Walk away from the city light and a second oval comes into focus. A little blue eye hangs from a fine thread at the top. On my first map I left the space beyond that eye quite blank.",
+          "play": "With the viewing glass equipped, face the ring within 2.05 m and press E. Once you have crossed, the atlas can show where this exit leads.",
+          "model": "Rise 2.9 m in a long gold ellipse with a pendant iris and blue pinpoints. Reveal the assembly only with the viewing glass.",
+          "memory": "As a child I could swing from that tiny blue bead. It took both hands just to hold the thread.",
+          "reveal": "Sight through the little ring around the bead. A blue swing seat sweeps past on a thread that runs up beyond the canopy."
+        },
+        {
+          "name": "The Orrery",
+          "kind": "Crossroads · Return",
+          "story": "A ring of columns holds up the lower edge of the night. At its centre the moon turns just above a circle of pale stone. Remember the door at your back. It opens onto the other end of the path in the trees.",
+          "play": "Read the dial with E. Use the door behind you, turn back in the Grove and ascend again to read the sun. Descend and take the far ring to the city.",
+          "model": "A 10.6 m walkable square with a round marble pavement. Swap the blue moon and its light for a gold sun on arrival two.",
+          "memory": "Once a month my mother let me stay up here to wind the moon. I can still hear the little ratchet.",
+          "reveal": "Walk a tight circle around the dial. A winding key comes out through the stars and turns once for every lap you make."
+        }
+      ]
+    },
+    {
+      "name": "A city under one roof",
+      "lead": "After you have seen the sun, look for a stair in the next shower. It leads to a district where every road doubles as a drain. Learn which way the roof tilts before you follow the first floating leaf.",
+      "entries": [
+        {
+          "name": "The rain stair",
+          "kind": "Passage · Concealed",
+          "story": "On the garden side of the workshop the rain has drawn a spiral in the air. A drop splits on each invisible tread. Watch from the side and you can count the steps by the little silver crowns.",
+          "play": "After reading the sun, use the reflection in the workshop window to enter the stair. Take the low landing to get back to the desk at any time.",
+          "model": "A 3.6 m spiral of wet glass around a copper downpipe. Scatter crown splashes in ascending order and keep the handrail solid.",
+          "memory": "I know our landing by the smell of Sunday toast. The last six flights disappear when the rain stops.",
+          "reveal": "Wait under the top landing for a gap in the rain. A strip of hot buttered toast still floats where the kitchen used to be."
+        },
+        {
+          "name": "Market at the eaves",
+          "kind": "Haven · Market",
+          "story": "The stallholders measure roof space in umbrellas. Two buy room for a table and an elbow. Three give you a place by the gutter where you can wash a pear without having to stand up.",
+          "play": "Head for the awning with three brass points. Lift the drain cover by the lost spoon to open a dry shortcut between the stair and the ferry.",
+          "model": "Build a 12 m arcade of sloping zinc stalls and waxed canvas. Pool runoff at one grate and lower the water after release.",
+          "memory": "The pear seller owes me change from the market day in an old print above my bed.",
+          "reveal": "Tip the lost spoon towards the pear stall. In the bowl a coin rolls out of the framed print above your bed."
+        },
+        {
+          "name": "The gutter ferry",
+          "kind": "Crossing · Ferry",
+          "story": "A washbasin goes from one side of the market to the other on a chain. Every time it comes in, the lady at the counter takes out a button and puts it away in a biscuit tin. The tin is almost full.",
+          "play": "Pull the chain from the dry step to call the basin. Ride it to the linen doors or take the longer covered walk around the gutter.",
+          "model": "A dented 1.75 m copper tub on two runners. Turn a chain wheel at each landing and trail a small wedge of white water.",
+          "memory": "The button rattling into the tin came off my best coat the year I lived in the doll’s house.",
+          "reveal": "Slide the tin lid open by the width of a button. A doll’s hallway runs along the rim with a very small coat on the peg."
+        },
+        {
+          "name": "Two doors of linen",
+          "kind": "Passage · Choice",
+          "story": "The shirts are so thoroughly pressed that a sleeve makes a serviceable handle. Pull the one with the pearl cuff and the air smells of steam. The other has ordinary wooden buttons and smells of the street.",
+          "play": "Take the pearl cuff into the buried laundry to catch rain in a tin cup. The wooden cuff leads back to market. Either door works from both sides.",
+          "model": "Hang two 2.3 m cotton screens from brass rails. Pin the cuffs at hand height and bunch the selected screen to one side.",
+          "memory": "Steam on my face and I’m back inside the white shirt my father wore in his school portrait.",
+          "reveal": "Step between the two shirts and look through a buttonhole. A school photographer waves you to the front row."
+        },
+        {
+          "name": "Spout to the school",
+          "kind": "Passage · Keyed",
+          "story": "The lip of the gutter ends in a wide stone grin. Between the teeth I saw a painted white line and a pair of trainers with their laces tied together. The rain went in a drop at a time and came out a whole schoolyard.",
+          "play": "Show the spout a cup full of rain sound. Walk between the teeth to the yard. The cup stays full for the ferry and the lower jaw stays open.",
+          "model": "Carve a 2.8 m limestone face into the eave. Lower the chin into a step and cast a white court stripe across the tongue.",
+          "memory": "My trainers are still tied together in the mouth of the school I watched them pull down.",
+          "reveal": "Pull one lace through the gap in the teeth. The stones of a demolished school climb back into place along its length."
+        }
+      ]
+    },
+    {
+      "name": "A school at high tide",
+      "lead": "The tide has taken several classrooms and made one long harbour of them. Keep to the chalk lines until you reach the swimming hall. On the far shore there is still one name on the register.",
+      "entries": [
+        {
+          "name": "The floating yard",
+          "kind": "Crossroads · Tide",
+          "story": "The squares of a hopscotch court drift apart and come together again. Eight and nine are badly scuffed. Through the gap before ten you can see a much older game drawn in yellow chalk on the bed of the pool.",
+          "play": "Follow the white numbers to the gym drain. When the squares drift apart, use the yellow line along the wall to reach the same dry step.",
+          "model": "Ten 1.1 m cork squares with scuffed paint on a shallow basin. Offset their bob and leave a continuous ledge on the wall.",
+          "memory": "I miss the yellow eight. We played on it at low tide for years before anyone painted the pool.",
+          "reveal": "Float the white eight over its yellow twin. Where the loops meet, two tunnels lead down to a sunlit playground."
+        },
+        {
+          "name": "The swimming hall",
+          "kind": "Haven · Landing",
+          "story": "The swimming ropes have been let out through the windows. One goes to a row of coat hooks on the far bank. Another runs straight down into the blue, where a school of little yellow fish noses the tiles.",
+          "play": "After opening the gym drain, take the exposed stairs to the deep end. Follow the floating rope to the bell. The submerged rope marks a dead end.",
+          "model": "A 24 m tiled pool with cork floats on red cord. Bend the ropes under tension and project pale moving bands on the walls.",
+          "memory": "Through the chlorine comes the smell of my first swimming lesson in the sea we drew on a wall.",
+          "reveal": "Lift the floating rope to the tiled wall. A whale bites down on it from the painted sea and the whole wall starts to breathe."
+        },
+        {
+          "name": "Last ferry",
+          "kind": "Crossing · Ferry",
+          "story": "The ferryman has fitted four desk lids together and painted a white stripe round the edge. At every landing he turns one lid up, checks the name underneath and calls it out across the hall.",
+          "play": "Play the cup of rain at the upturned bell. Board when the stripe meets the pier. If you miss the boat, ring again from either bank.",
+          "model": "A 2.4 m varnished raft on oil drums. Hinge the forward lid, follow a taut cable and ease to a stop beside each striped dock.",
+          "memory": "The ferryman calls the name I went by in a class photo that has no room for me.",
+          "reveal": "Crouch beneath the raised desk lid. The class in the photograph shuffles sideways until a patch of deck opens at your feet."
+        },
+        {
+          "name": "Class above the tide",
+          "kind": "Haven · Classroom",
+          "story": "The teacher has drawn a little steamer in the corner of the board. Its chimney is still above water. Past the cloakroom, in a patch of afternoon sun, the last dry desk stands close enough to the window to fish from.",
+          "play": "Watch the turtle by the rail for a clue. From the pier, take the cloakroom and slate passage to the desk with a chipped foot. Copy the name inside.",
+          "model": "A 6 m classroom with bolted oak benches and a blackboard low on the wall. Hold one sharp bar of sunlight above the tide.",
+          "memory": "We used to fish for stars out of this window. I still have the burn on the end of my finger.",
+          "reveal": "Rest the bent pin on the windowsill. A line of light drops from its tip into a sky full of stars under the school."
+        },
+        {
+          "name": "Stile of chalk",
+          "kind": "Passage · Keyed",
+          "story": "There is a fence drawn along the bottom of the blackboard. On the last day of term somebody rubbed out three rails and put in a step. A small, very real pear lies in the chalk tray beneath it.",
+          "play": "Trace the name from the desk over the step to open a way to the orchard. Walk back through the white fence to visit the school again.",
+          "model": "A 1.4 m gap in a drawn fence. Lift white strokes into solid timber rails and scatter a thin fan of chalk at the sill.",
+          "memory": "A bit of chalk between my teeth, just like the first time I bit into a drawing of a pear.",
+          "reveal": "Roll the pear into the corner of the chalk tray. A bite opens in the drawing large enough to see the kitchen inside."
+        }
+      ]
+    },
+    {
+      "name": "Where the paths ripen",
+      "lead": "A wall of pears divides the school from a hill where the mist never lifts. The way through changes with the wind. Two things hold still, the knots on the ribbons and the letters cut into bronze.",
+      "entries": [
+        {
+          "name": "The lower espalier",
+          "kind": "Haven · Garden",
+          "story": "A tree trained flat to a wall looks remarkably like a map. This one has a long straight road, two generous bends and a small green town at the end of every twig. There is even a gap where the school gate belongs.",
+          "play": "Lift the branch over the gap to reach the orchard rows. Check for wasp doors first. The path along the stone wall leads back to the stile.",
+          "model": "Train a 5 m pear tree along iron staples on a brick wall. Give the lowest fork a bend joint and a few swinging fruits.",
+          "memory": "I can still find our old house at the bend in that branch. We put a tyre swing on the roof.",
+          "reveal": "Trace the branch back to the brickwork. A rubber tyre swings out of an upstairs window the size of a pear pip."
+        },
+        {
+          "name": "The ribbon stile",
+          "kind": "Crossroads · Fork",
+          "story": "In the fog a red ribbon is visible long after the tree has gone. Several have little teeth marks at the loose end. Near the root stair I found two hares engaged in a spirited effort to untie a bow.",
+          "play": "Read the tilt of each knot to reach the stair down to the wind crypt. A hare track beside the stile leads back to the last sure turn.",
+          "model": "A 1.2 m split rail with frayed red bows at three heights. Fade the trees into fog before the cloth loses its colour.",
+          "memory": "You feel the tug of a bow coming loose in the long hair you wore only in dreams.",
+          "reveal": "Stand behind the stile and loosen one bow. A dark braid falls from the fog and unravels all the way down the stair."
+        },
+        {
+          "name": "The moth bridge",
+          "kind": "Crossing · Wind",
+          "story": "When the wind comes out of the hill, the bridge opens its wings. Thousands of white moths turn their backs to the draught at once. In the thin strip between them you can see the handrail all the way across.",
+          "play": "Unstop the grey pipe in the crypt, then follow the rail through the moths to the bell hill. A row of low posts marks the return path.",
+          "model": "Span a 7 m cleft with woven hazel. Tip clusters of pearl wings in waves along a fixed rail. Leave the centre clear.",
+          "memory": "We used to cup a warm moth in each mitten to get across the bridge the winter it was gone.",
+          "reveal": "Reach below the handrail. Two warm mitten shapes cross the empty air under your feet, carrying the bridge in pieces."
+        },
+        {
+          "name": "A hill with no shadow",
+          "kind": "Landmark · Bell",
+          "story": "The tower here is only a roof on four posts. Under it, rows of bells run downhill until their mouths touch the grass. If you lean over the lowest one you can hear a train coming up through the roots.",
+          "play": "Compare the slate name with the bell rims. Ring its match to wake the buried road. The wrong rope drops fruit and leaves the bridge clear.",
+          "model": "A 4.5 m open belfry over descending rows of bronze. Sink the last lip into grass and ripple the turf toward the road.",
+          "memory": "Those bells used to wake me at my aunt’s. Her hill is under a reservoir older than she is.",
+          "reveal": "Kneel in the grass and lift the lowest bell a finger’s width. A drowned hillside drains and a light comes on at your aunt’s."
+        },
+        {
+          "name": "Platform in the grass",
+          "kind": "Passage · Timetable",
+          "story": "The stripe in the road turns up the face of the last stone and becomes the edge of a platform. There is a bench here just long enough for two. Somebody has left a bag on it, still warm from the sun.",
+          "play": "Follow the awakened road to the bench. Take the bag and signal with the low brass lever. The train waits until you step through the lit door.",
+          "model": "A 9 m grass platform with a 1.3 m bench and canvas bag. Raise the white signal arm and sweep a headlamp over the steps.",
+          "memory": "My bag has kept a warm place for me through all the years I took the other train.",
+          "reveal": "Slide the bag along the bench. A second set of rails unrolls beneath it, still warm from a train going the other way."
+        }
+      ]
+    },
+    {
+      "name": "A railway without land",
+      "lead": "I drew a straight line for the railway and found I had used up all my paper by the second bend. Try drawing the inside of the train instead. The important distance is from one seat to the next.",
+      "entries": [
+        {
+          "name": "The grass express",
+          "kind": "Haven · Train",
+          "story": "A little of the orchard comes aboard on the soles of your shoes. It takes root between the boards and grows in the direction of the dining car. In the sleeper a woman is trimming the grass with nail scissors.",
+          "play": "Enter the lit sleeper and follow the grass to the tea cart. A bell by the outer door calls a stop at the orchard if you need to go back.",
+          "model": "A 14 m timber sleeper lined with indigo bunks. Sway the curtains around a level floor and bend tufts toward the front.",
+          "memory": "The cut grass smells of a garden we had between carriages when I was small enough to crawl.",
+          "reveal": "Crawl under the last bunk. A path between flower beds stretches the length of the train and ends at your old garden gate."
+        },
+        {
+          "name": "The crooked vestibule",
+          "kind": "Crossroads · Fork",
+          "story": "The passage between the cars runs straight until the line bends. Then a third door appears in the folds of the leather. Through it comes a soft clicking sound like a toy being wound up for the first time.",
+          "play": "Take the side door on a bend for the toy railway and the salt bride’s berth. If the train straightens, wait by the rail for the next curve.",
+          "model": "A 2.2 m accordion gangway with a narrow brass door in one pleat. Pin the floor and open the side bay on a repeating curve.",
+          "memory": "I know the click of a toy winding up in the room my parents left out of the plans.",
+          "reveal": "Pin back one fold of leather on a bend. A toy key turns in the skirting of a room too wide to fit between the cars."
+        },
+        {
+          "name": "Salt country",
+          "kind": "Landmark · Horizon",
+          "story": "For a long time the only lights outside are the windows of our own train reflected in the salt. Then two white knees go by at the height of the roof. An enormous bird is walking with us in the dark.",
+          "play": "Watch from the wide window after repairing the toy train. When the tower of white salt lines up with its model, pull the blind for a path to dinner.",
+          "model": "A 2 m picture window over layered salt planes. Scroll a near crust faster than the horizon and slide the blind on cords.",
+          "memory": "At night I count our lit windows in the salt, including the nursery that was never built.",
+          "reveal": "Pull the blind halfway down. A cradle rocks between the reflected windows, keeping pace with the great bird’s stride."
+        },
+        {
+          "name": "The waiting saloon",
+          "kind": "Haven · Train",
+          "story": "The seats in this car are numbered in pairs. Someone has unpicked one number so carefully that you can still read it in the stitch holes. On the rack overhead a hook the shape of a question mark hangs free.",
+          "play": "Leave the unnumbered place clear and hang the bag on the rack. Follow the clicking behind the loose trim to the press for a ticket home.",
+          "model": "An 8 m saloon with paired velvet seats and a bentwood rack. Light the empty cushion and hinge one strip of walnut trim.",
+          "memory": "You know the prickle of that velvet against bare knees. The seat has been empty since it was sewn.",
+          "reveal": "Hook a finger through the luggage rack and look down. The car floor is now far below your dangling feet."
+        },
+        {
+          "name": "Pier at the end of night",
+          "kind": "Passage · Keyed",
+          "story": "A feather rests on the wet boards beside the train. There is no station building, just a bollard and a gull busy trying to swallow a length of string. After so many hours on the rails, the boards feel oddly still.",
+          "play": "Hold the ticket up to the signal lamp. Cross the long feather to the pier when the great bird kneels. A rope runs back to the train.",
+          "model": "An 11 m jetty of silver boards with dark wet ends. Cast an enlarging rectangle from the ticket hole onto the deck.",
+          "memory": "One foot on the feather and my legs are learning to walk again on a pier from an old home movie.",
+          "reveal": "Step onto the pier backwards. Bright frames of film rise between the boards, each showing a step you have yet to take."
+        }
+      ]
+    },
+    {
+      "name": "A sea with margins",
+      "lead": "Beyond the pier the islands are thin enough to let the sun through. Learn to read the direction of the fibres. There are folds you can walk across and others you can only reach by boat.",
+      "entries": [
+        {
+          "name": "Ticket harbour",
+          "kind": "Haven · Harbour",
+          "story": "A harbour can fit on a table if the ships are small enough. Lean close to the crease in your ticket and the salt smell from the train comes back. A tiny sail in the distance is turning towards you.",
+          "play": "Fold the ticket at the sloping table. Look through the glass at its bow to see the crossing from the boat. Touch the mooring to step back ashore.",
+          "model": "A 1.6 m map table with a silver cleat. Match the folded bow to a full-size prow across the cut and trail a loose thread.",
+          "memory": "In childhood I sailed that little bay so often I could find the cleat under the tablecloth.",
+          "reveal": "Lift a corner of the tablecloth. Under the harbour, a child’s hand is untying the boat from the leg of a kitchen chair."
+        },
+        {
+          "name": "The folded strait",
+          "kind": "Crossroads · Current",
+          "story": "A great blank cliff goes up on either side of the boat. On the left bank somebody has written a shopping list in blue pencil. A misspelt word has been rubbed so thin you can see the next bay through it.",
+          "play": "Steer along the printed bank. Turn at the erasure for a calm side pool or follow the dark crease to the shallows. Both routes meet at a red buoy.",
+          "model": "Raise two 8 m fibrous paper walls from the water. Thin one patch to a veil and drive the surface creases toward the buoy.",
+          "memory": "I know what she rubbed out. It was the milk I’d been sent for before I could walk.",
+          "reveal": "Lean into the rubbed patch of paper. Behind the fibres a milk float rounds the bend with the whole bay in a bottle."
+        },
+        {
+          "name": "The shallows in ink",
+          "kind": "Landmark · Tide",
+          "story": "Here the ink has come away from the chart in long black ribbons. It can draw you quite a convincing harbour in the time it takes to blink. One tiny building on the horizon never changes shape.",
+          "play": "Sight the fixed lighthouse through the glass before leaving the buoy. If a false cape closes around you, trail the thread back to the red marker.",
+          "model": "A 4 m ring of shallow rock under clear water. Curl dark shorelines on the surface and keep a distant white tower fixed.",
+          "memory": "You miss the smell of hot oil from the chip shop the tide drew once and never drew again.",
+          "reveal": "Trail your fingertip across the false harbour. A hatch opens in the ink and a paper cone of chips steams on the counter."
+        },
+        {
+          "name": "Island of torn maps",
+          "kind": "Haven · Harbour",
+          "story": "Every house on this island has a coastline down the middle of its front door. The lighthouse stands in the only place where the two halves of the sea meet. Its lamp has slipped down inside the hill.",
+          "play": "Moor under the red jetty sign. Take the well path through the wrecks to the tide lock. Bring the little lamp back to the boat to open the north channel.",
+          "model": "A 13 m folded headland with a split paper beacon. Sink a warm point of light below the cliff and raise it on return.",
+          "memory": "Each time I came home late I had to lift the coast a little to get the door to close.",
+          "reveal": "Lift the curled lower corner of the door. Far out to sea an entire headland rises just enough for a ship to slip under."
+        },
+        {
+          "name": "The white crossing",
+          "kind": "Passage · Keyed",
+          "story": "The surf stops making a noise halfway along the crossing. What looked like white water on the rail has settled there in flakes. Beyond the bow the first snowdrift rises in the shape of a front step.",
+          "play": "Follow the lamp flame north. When the bow touches the white step, use the rail to go ashore. The folded boat stays tied there for your return.",
+          "model": "A 5 m paper causeway with a low rope rail. Dissolve foam into snow along the edge, then still the wake beside the step.",
+          "memory": "My boots are still drying on the step from the day it snowed inside our beach umbrella.",
+          "reveal": "Open the beach umbrella half buried in the drift. A warm circle of sand appears beneath it, with two dry socks on the rail."
+        }
+      ]
+    },
+    {
+      "name": "Windows underfoot",
+      "lead": "I landed in a street that had tipped all its houses into the sky. Here is the trick to walking it. Keep your eyes on the small things that fall, even when they seem to be falling up.",
+      "entries": [
+        {
+          "name": "Snow at the landing",
+          "kind": "Haven · Landing",
+          "story": "A welcome mat shows through the snow at the water’s edge. On the underside somebody has written directions to the nearest tram in stove black. The last arrow is smudged into the shape of a bird.",
+          "play": "Turn up the mat with the lamp in hand. Follow the falling ash to the first sheltered eave. If the tracks fill in, the mat keeps the directions.",
+          "model": "Three 1.5 m stone steps under packed snow. Peel back a corner of coir matting and send dark flecks toward the eave.",
+          "memory": "My feet wipe twice on the mat, a habit from ten good years in a house we passed up.",
+          "reveal": "Wipe your boots twice and turn round. A decade of muddy little tracks leads away across the water to the same mat."
+        },
+        {
+          "name": "The street overhead",
+          "kind": "Crossroads · Roof",
+          "story": "Chimneys point straight down, close enough to hang a coat on. Far above, the road winds across the sky in a pair of branching curves like the antlers of a deer. Snow collects in the undersides of cars.",
+          "play": "Keep to the star tracks on the low roof. Turn at the porcelain fox to find the tram stop. A slide down either slope ends on the wide landing.",
+          "model": "Suspend four 7 m houses over joined slate roofs. Bank snow at the seams and mark the safe ridge with five-point prints.",
+          "memory": "I used to lie in the grass and wait for our car to come home across the sky.",
+          "reveal": "Lie back on the snow under the fork in the street. Headlights pass through the clouds and park in a garage among the stars."
+        },
+        {
+          "name": "The ash tram",
+          "kind": "Crossing · Tram",
+          "story": "The tram runs on a pair of laundry lines. Passengers wipe little circles in the soot on the windows and put their eyes to them. As the great stag lowers its head, each circle frames a different house.",
+          "play": "Pull the cord when the dark window fills the clear circle. A missed stop costs one circuit. The tram returns along the same two wires.",
+          "model": "A 3 m enamel cabin on four brass pulleys. Ease between fixed stops and mask the soot with circular patches at eye height.",
+          "memory": "Wipe the soot with your thumb. There’s your old street, down to the house they only staked out.",
+          "reveal": "Watch the clear circle after the tram pulls away. Your street stays still while the rest of the town slides round it."
+        },
+        {
+          "name": "The house without a star",
+          "kind": "Passage · Keyed",
+          "story": "All through the street a small amber star hangs in each front window. At the last house there is only a bent hook and the mark of a square lamp on the paint. A cat sits below it, watching the glass.",
+          "play": "Cross the swept gutter and enter the attic. From the pantry set the lamp on the dark sill. Follow the cat to the door with the pencil marks.",
+          "model": "A 7 m inverted house with a single black sash. Warm the papered room behind it on placement and light the inner doorway.",
+          "memory": "I miss the weight of that cat in my lap. We lived behind this window in a snow globe.",
+          "reveal": "Follow the cat to the curve in the pane. Outside, a pair of enormous hands gently turns your street right side up."
+        },
+        {
+          "name": "Ladder into spring",
+          "kind": "Passage · Concealed",
+          "story": "There is a room behind the door that I can cross in the dark without touching a chair. From a hatch above it hangs the bottom rung of a ladder. A drop of green water is gathering on the end of the wood.",
+          "play": "Align the old height mark to release the hatch. Take the ladder into the canopy. The first rung stays down so you can come back to this room.",
+          "model": "A 3.2 m folding ash ladder on brass scissors. Swing the sections down from a square hatch and let one green drop fall.",
+          "memory": "My bare feet know the cold brass rung from the spring I spent in a house on a postcard.",
+          "reveal": "Step onto the cold rung and look below your heel. The whole room lies inside the white border of a card addressed to you."
+        }
+      ]
+    },
+    {
+      "name": "The last walk home",
+      "lead": "The last address in the tower is a house I can draw from memory. I have checked every one of my old maps. None of them shows a road to it. Leave enough paper for one more line.",
+      "entries": [
+        {
+          "name": "The orchard in the sky",
+          "kind": "Landmark · Canopy",
+          "story": "From below, each leaf is a little window onto a different hour of the morning. Some still have stars in them. In one I caught a glimpse of a hand taking a brass instrument from a desk.",
+          "play": "Step into the blue band beneath the leaves and take the gap between the two trunk shadows. A loop under the low bough leads back to the ladder.",
+          "model": "A grove of 6 m crystal crowns with a dark branch lattice. Sweep a blue light band over the path and hold two trunk shadows.",
+          "memory": "In one leaf I’m still asleep upstairs. I miss the sound of myself making tea below.",
+          "reveal": "Tilt one glass leaf until the sun touches its stem. A kettle boils downstairs and the steam tucks you in upstairs."
+        },
+        {
+          "name": "Front garden at dawn",
+          "kind": "Crossroads · Garden",
+          "story": "The path has the same awkward bend as the one in my first drawing of the Grove. A stone too big to move lies at the elbow. Someone has planted a ring of tiny blue flowers around it by way of apology.",
+          "play": "At the big stone take the side walk to the timekeeper’s tomb. Free the hand there, then follow the long shadow across the flowers to the porch.",
+          "model": "Set a 1.6 m split boulder in a crescent of low flowers. Stretch a single shadow to meet the porch as the hand turns.",
+          "memory": "You step round the stone as you did every dawn in the garden your father only sketched.",
+          "reveal": "Walk the wrong way round the stone. The garden lifts like a page and shows a second path rubbed out beneath it."
+        },
+        {
+          "name": "The door you know",
+          "kind": "Passage · Return",
+          "story": "I reached for the latch before I saw it. Even the chip in the blue paint was in the place I expected, just above the keyhole where a person used to miss in the dark. No key was needed.",
+          "play": "Press the worn patch after freeing the clock hand. Enter the room with the mirror. The same door opens back onto the porch from inside.",
+          "model": "A blue 2.1 m door with exposed oak at the lock. Pivot a thumb latch, then swing the leaf inward on offset iron straps.",
+          "memory": "That blue chip came away on my key. I still keep it in a drawer in the house I nearly lived in.",
+          "reveal": "Cup the keyhole with both hands. Across a long blue hall a drawer opens and the missing flake of paint spins in the light."
+        },
+        {
+          "name": "A window facing east",
+          "kind": "Passage · Release",
+          "story": "The view from the window is a little hard to account for. I can see the wet roofs, the yard of the school, the bright strip of rail and, almost within reach, the two pots by the workshop arch.",
+          "play": "Join the mirror lights and set the glass on the sill. Give back the light, take the glass and follow the bright wings through the opening to the city.",
+          "model": "A 1.3 m oak sash over layered silhouettes of the journey. Carry bright wing pairs toward a matched view of the workshop arch.",
+          "memory": "Here’s the view from the house we almost bought. Every morning of my life is happening at once.",
+          "reveal": "Slide the sash up one finger at a time. Each strip of sky has its own sunrise and its own open kitchen window."
+        },
+        {
+          "name": "Garden side",
+          "kind": "Haven · Workshop",
+          "story": "The arch is at my back now. On the desk the drawing has curled a little in the heat of the lamp. There is just room along the bottom for the line that goes out into the trees and comes home again.",
+          "play": "Check the chart, then open M to inspect the places you crossed. Close it and walk through the arch to revisit the Grove with the glass still equipped.",
+          "model": "Use the workshop’s garden arrival at 1.36 m eye height. Retain the lamp and add a narrow gold line at the foot of the chart.",
+          "memory": "I reach to smooth the corner of the chart. I’ve been home for years in the time it took to turn.",
+          "reveal": "Lower your cheek to the curling chart. Beneath the paper a small version of the workshop has grown old waiting for you."
+        }
+      ]
+    }
+  ]
+}

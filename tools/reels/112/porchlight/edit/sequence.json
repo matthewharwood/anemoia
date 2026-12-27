@@ -1,0 +1,117 @@
+[
+  {
+    "title": "A favour",
+    "action": "The guide lifts from Nella’s collar. Venn asks us to bring her back. Nella offers a jar on her open palm.",
+    "camera": "Start on the last frame of Through the Grove. Step in once. Hold both eyes and the porch lamp above the offered rim.",
+    "rule": "Accept only when the palm is still. The player can step away and come back to the same offer.",
+    "sound": "Venn asks from the left. Nella answers on the right. A papery wingbeat crosses the gap between them.",
+    "tech": [
+      "Hand IK",
+      "PBR glass and leather",
+      "Ribbon cloth",
+      "Volumetric light"
+    ],
+    "prompt": "A 5-second unbroken shot in a live action first person fantasy film. The supplied first and last frames are exact moments of one camera move.\nBegin on the exact supplied view of the two adult olive-green orc women at their stationary giant snail. One calm continuous step forward. [0 to 3.05 seconds] ONLY the taller woman at left speaks very naturally, looking into our eyes. Her lips quietly say “That butterfly led you here. Bring her back to us?” The shorter woman's mouth stays still. One little glowing yellow butterfly with copper eyespots lifts beside the pink glass neck ring and flutters into the air between them. [3.05 to 5 seconds] Now ONLY the woman with goggles on the right says “Here. Take my jar.” She reaches up from below with a small empty glass jar already balanced on her open green palm. Her elbow straightens toward the viewer. Our tan human right hand reaches up from the bottom right to meet her offering, still short of it as we land on the end frame. Keep the snail's shell, stable lamp and its long eye stalks visible behind them. A breeze lifts just the ends of her rose ribbon. Natural understated acting, olive-green skin with pores and small tusks. Preserve both faces and wardrobe. No other dialogue.\nHandheld at a human adult's eye level, calm physical inertia. Real lens parallax, believable anatomy, no exaggerated acting. Preserve the same handblown jar, tiny faded rose bow and aged brass lip. Keep lilac-pink forest mist, soft radiant skin and deep green moss, natural backlight and detailed lens texture. Natural sound of a quiet forest. No music. No cuts, transitions, montage, morphs, fades, extra hands, new objects, insects, titles, captions or game overlays.",
+    "number": 1,
+    "start": 0,
+    "end": 5,
+    "from": "00-last-stop",
+    "to": "01-loan"
+  },
+  {
+    "title": "The loan",
+    "action": "Our right hand closes around the glass. The rose bow moves with us as we turn after the guide. The jar settles in our hand.",
+    "camera": "Follow the butterfly left. Let both women and the snail leave at the right edge. Finish looking along the moss path.",
+    "rule": "One borrowed jar takes the middle pocket. Select its outline to equip it. The viewing glass remains in the first pocket.",
+    "sound": "One hollow glass tick at contact, cloth at the wrist and a soft brass click as the pocket settles.",
+    "tech": [
+      "Grip IK",
+      "PBR refraction",
+      "Ribbon cloth",
+      "Instanced ferns"
+    ],
+    "prompt": "A 5-second unbroken shot in a live action first person fantasy film. The supplied first and last frames are exact moments of one camera move.\nThe jar changes hands ONCE. [0 to 1.5 seconds] The human right hand already in the foreground closes naturally around the bottom third of the ONE small empty upright jam jar, thumb across the foot. Only after contact does the olive-green palm release and retreat. [1.5 to 4 seconds] The one golden butterfly beats its wings and darts to our left. The viewer turns LEFT after it, a smooth physical head turn around a fixed point. The two women and the entire snail slide naturally out of frame to the RIGHT, revealing the adjacent fern and path, with the foreground jar held all the time. No dissolve or change of location. [4 to 5 seconds] Our sage sleeve comes up with the empty open jar in the right hand as the butterfly hovers ahead of us over the dew fern. Swing the rose ribbon with the momentum, retain the little brass band around the lip. Everything seen through curved glass refracts naturally. No one speaks.\nHandheld at a human adult's eye level, calm physical inertia. Real lens parallax, believable anatomy, no exaggerated acting. Preserve the same handblown jar, tiny faded rose bow and aged brass lip. Keep lilac-pink forest mist, soft radiant skin and deep green moss, natural backlight and detailed lens texture. Natural sound of a quiet forest. No music. No cuts, transitions, montage, morphs, fades, extra hands, new objects, insects, titles, captions or game overlays.",
+    "number": 2,
+    "start": 5,
+    "end": 10,
+    "from": "01-loan",
+    "to": "02-in-hand"
+  },
+  {
+    "title": "Folded wings",
+    "action": "Follow the gold eyespot. The butterfly alights on a dew fern. The leaf dips and her wings fold upright.",
+    "camera": "Walk three soft steps into a close view. Lower the rim beneath the tip. Pull focus from the bow to the insect.",
+    "rule": "Wait for the perching pose. The cue traces the path from the open mouth toward the folded wing.",
+    "sound": "Nella’s voice recedes behind us. A dew bead falls, then even the wing noise stops.",
+    "tech": [
+      "Instanced ground cover",
+      "Wing joints",
+      "PBR dew",
+      "Volumetric shafts"
+    ],
+    "prompt": "A 5-second unbroken shot in a live action first person fantasy film. The supplied first and last frames are exact moments of one camera move.\n[0 to 3 seconds] Move forward through the same space with three very soft walking steps following this ONE tiny amber butterfly. Let it beat its wings several times, bob in a small half-loop, descend and touch down lightly on the tip of the fern. Each coupled set of wings moves like a real butterfly's. Naturally irregular motion. The jar moves with the walking rhythm and the little rose bow nods. [3 to 5 seconds] Draw near, lowering the empty jar just below the tip. The fern gives under the weight and one dew bead drops straight down. The butterfly gently brings its wings upright together on the leaf, revealing the ringed marking in silhouette. Focus breathes from the brass band to the sparkling dew. Pause poised to scoop. No capture yet. The open jar stays empty in one tan human right hand. Keep the levitating turf far away in the haze. No one speaks.\nHandheld at a human adult's eye level, calm physical inertia. Real lens parallax, believable anatomy, no exaggerated acting. Preserve the same handblown jar, tiny faded rose bow and aged brass lip. Keep lilac-pink forest mist, soft radiant skin and deep green moss, natural backlight and detailed lens texture. Natural sound of a quiet forest. No music. No cuts, transitions, montage, morphs, fades, extra hands, new objects, insects, titles, captions or game overlays.",
+    "number": 3,
+    "start": 10,
+    "end": 15,
+    "from": "02-in-hand",
+    "to": "03-wait"
+  },
+  {
+    "title": "A skin of dew",
+    "action": "Sweep upwards just as the guide lifts off. The rim passes over her. A drop of dew spreads into a trembling seal.",
+    "camera": "Track one brisk arc. Let the glass overshoot, then settle near eye level. The bow falls a beat behind the wrist.",
+    "rule": "Only a pass through the opening counts. The same slot lights up. A miss leaves the jar open and the guide returns to the tip.",
+    "sound": "Venn calls the cue. Air rushes past the mouth, a water drop pops, then two muffled wings beat inside.",
+    "tech": [
+      "Wrist IK",
+      "Ribbon cloth",
+      "Ripple shader",
+      "GPU droplets",
+      "PBR glass"
+    ],
+    "prompt": "A 5-second unbroken shot in a live action first person fantasy film. The supplied first and last frames are exact moments of one camera move.\nThis is a real, physically legible butterfly catch with an OPEN JAR. [0 to 0.85 seconds] Wait. A tiny flutter at the tip of the leaf. [0.85 to 1.8 seconds] The butterfly lifts slightly off the leaf into clear air immediately in front of it. In a quick, single decisive upward scoop, the existing right wrist swings the glass jar UP beneath the hovering butterfly and the wide open mouth PASSES AROUND AND ABOVE the butterfly. The insect crosses the opening once and is now INSIDE, entirely below the moving rim. Follow the upward arm motion, so the fern falls to the bottom of frame. Never put the leaf into the glass. [1.8 to 3 seconds] A bead of dew hits the lip and spreads a thin translucent soap-film seal with a single circular ripple, a few tiny droplets sparkle. The rose bow swings then settles. [3 to 5 seconds] Raise that same jar near our eyes for a closer look. The ONE butterfly flutters alive INSIDE the empty air behind the curved glass, slowly opening its amber eyespotted wings. Warm caustic reflection across the thumb. Keep it visible, no duplicate, no solid lid, no splash of water into the jar. No voices.\nHandheld at a human adult's eye level, calm physical inertia. Real lens parallax, believable anatomy, no exaggerated acting. Preserve the same handblown jar, tiny faded rose bow and aged brass lip. Keep lilac-pink forest mist, soft radiant skin and deep green moss, natural backlight and detailed lens texture. Natural sound of a quiet forest. No music. No cuts, transitions, montage, morphs, fades, extra hands, new objects, insects, titles, captions or game overlays.",
+    "number": 4,
+    "start": 15,
+    "end": 20,
+    "from": "03-wait",
+    "to": "04-caught"
+  },
+  {
+    "title": "Follow the lamp",
+    "action": "The living guide stays visible behind the glass. Turn back toward the real porch lamp and carry her to the waiting pair.",
+    "camera": "Turn right around the mossy trunk. Lower the jar to see the path. Walk three paces. Offer the sealed jar at arm’s length.",
+    "rule": "Nella’s open palm replaces the route hint. Confirm the return within reach. Walking past keeps the occupied jar.",
+    "sound": "Retrace three footfalls. Nella recognizes the butterfly. Her voice comes forward as the clearing opens.",
+    "tech": [
+      "Grip IK",
+      "Glass refraction",
+      "Volumetric fog",
+      "Instanced grass"
+    ],
+    "prompt": "A 5-second unbroken shot in a live action first person fantasy film. The supplied first and last frames are exact moments of one camera move.\n[0 to 2 seconds] Keep the same occupied jam jar in our tan right hand continuously on screen. We lower it smoothly from our face to chest height and turn RIGHT around the mossy tree to retrace our path. A stationary giant snail with a warm lamp in its shell and two waiting green orc women come into view from the RIGHT side of the frame as our head turns. Keep the FOREGROUND JAR in view during the turn, its contents stable. [2 to 4 seconds] Walk three gentle paces toward them and reach forward with our jar. The one yellow butterfly remains alive and visibly beating its wings INSIDE under the shimmering membrane. The right sleeve and bow sway. [4 to 5 seconds] Both women look down and lean in, the shorter woman with brass goggles on the right smiles and quietly says “There you are” to the butterfly. Her olive palm reaches under the jar. End just before the transfer. Same actors, tusks, green skin, glasses, enormous stationary snail and lamp as final frame. The jar stays in our grip. No other words.\nHandheld at a human adult's eye level, calm physical inertia. Real lens parallax, believable anatomy, no exaggerated acting. Preserve the same handblown jar, tiny faded rose bow and aged brass lip. Keep lilac-pink forest mist, soft radiant skin and deep green moss, natural backlight and detailed lens texture. Natural sound of a quiet forest. No music. No cuts, transitions, montage, morphs, fades, extra hands, new objects, insects, titles, captions or game overlays.",
+    "number": 5,
+    "start": 20,
+    "end": 25,
+    "from": "04-caught",
+    "to": "05-return"
+  },
+  {
+    "title": "The kitchen",
+    "action": "Nella takes the weight. The seal opens and the butterfly perches on the lip. Two empty chairs appear under a familiar lamp.",
+    "camera": "Push in slowly with Nella’s hands. Hold their faces and the little window together long enough to notice the curtains.",
+    "rule": "The jar leaves our pocket when Nella takes it. A lit window enters the journal once. The previous tool returns to hand.",
+    "sound": "A tiny cup meets a saucer. One chair creaks in an empty room. Nella recognizes the kitchen. Venn has never lived there.",
+    "tech": [
+      "Two-hand IK",
+      "PBR glass",
+      "Ripple shader",
+      "Emissive window"
+    ],
+    "prompt": "A 5-second unbroken shot in a live action first person fantasy film. The supplied first and last frames are exact moments of one camera move.\n[0 to 1.35 seconds] The goggled olive-green woman on the RIGHT cups both hands under the jar then lifts the same jar towards her face. The human hand releases its grip and retreats down and out of frame. Come physically closer as they lean in to look, both with their eyes on the jar. [1.35 to 2.55 seconds] The liquid membrane recedes into the brass rim, the ONE butterfly flaps up out of the opening and rests on the left lip. Amber light reveals a real miniature four-pane kitchen window with two tiny wooden chairs INSIDE the same transparent jar. It casts a warm moving reflection on their fingertips. Only the woman at right says very softly, in wonder, “That's our kitchen.” [2.55 to 4 seconds] The taller woman at LEFT quietly replies, almost under her breath, “We never lived there.” [4 to 5 seconds] The woman on the right answers “I know.” Restrain their lip movements. Their brows soften. Hold on the glowing window and the butterfly still alive on the lip. Gently breathing live actors, same faces and green skin, tiny tusks and ears, their hair and natural loose ribbon. Keep the giant snail behind them. No other dialogue or text.\nHandheld at a human adult's eye level, calm physical inertia. Real lens parallax, believable anatomy, no exaggerated acting. Preserve the same handblown jar, tiny faded rose bow and aged brass lip. Keep lilac-pink forest mist, soft radiant skin and deep green moss, natural backlight and detailed lens texture. Natural sound of a quiet forest. No music. No cuts, transitions, montage, morphs, fades, extra hands, new objects, insects, titles, captions or game overlays.",
+    "number": 6,
+    "start": 25,
+    "end": 30,
+    "from": "05-return",
+    "to": "06-porchlight"
+  }
+]

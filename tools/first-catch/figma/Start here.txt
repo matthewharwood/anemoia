@@ -1,0 +1,19 @@
+ANEMOIA     •     FIRST CATCH
+The Grove    /    112
+
+Unzip the folder. Open a design in Figma desktop and select the page where
+you want the 14 frames. In the Plugins menu choose Development, Import plugin
+from manifest. Select manifest.json and run Anemoia • First Catch. It will
+append the frames together and select the cover. Run it a second time to
+find the existing frames on that page.
+
+Press Present to view the flow, or use the linked type inside a frame.
+The index is on page 2. Page 14 links to the Drive films and playable game.
+Access to the files on Drive depends on your account.
+
+The book uses locally installed PP Woodland, PP Eiko, PP Editorial New
+Italic, PP Neue Montreal and PP Fraktion Mono. No fonts are bundled.
+The plugin contains the pictures. It needs no network access.
+
+This package also includes layout.json for inspection and import.js for
+the editable assembly code. Figma runs code.js.

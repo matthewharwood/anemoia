@@ -1,0 +1,15 @@
+{
+  "name": "Anemoia • First Catch",
+  "id": "1630806186047728129",
+  "api": "1.0.0",
+  "editorType": [
+    "figma"
+  ],
+  "main": "code.js",
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}

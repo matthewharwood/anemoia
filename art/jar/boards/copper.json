@@ -1,0 +1,6 @@
+{
+  "prompt": "Create a single art asset for the game Anemoia. Use the real copper butterfly inside this reference jar as your design guide. A perfectly centered top-down photoreal, highly detailed scientific specimen of the one tiny copper forest butterfly, wings spread completely flat and horizontally outstretched, seen directly from its back. Upright body straight up and down, head at top, slightly scalloped wings with a light amber backlit translucent honey colour, forewings with exactly one distinctive large ivory circular spot ringed in dark umber on each side, fine gold and copper scales, irregular black-brown veins and fine pale fringe. See the butterfly ID in the photo. A real natural butterfly. Shape of a free flying butterfly, sharp upper wing tips like the reference, small rounded lower wings. Balanced bilateral symmetry, one pair of delicate antennae. No items beyond the insect itself, no ground, no words, no jar, no shadow, no glow. One insect isolated completely cleanly on transparent alpha for a game wing albedo+opacity texture. Wide 3:2 output. The butterfly fills nearly the whole canvas left to right.",
+  "refs": [
+    "art/jar/boards/caught.png"
+  ]
+}

@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anemoia · The field guides</title>
+<style>
+@font-face{font-family:wood;src:local('PPWoodland-Regular'),local('PP Woodland Regular')}
+@font-face{font-family:text;src:local('PPEiko-Regular'),local('PP Eiko Regular')}
+@font-face{font-family:note;src:local('PPEditorialNew-Italic'),local('PP Editorial New Italic')}
+@font-face{font-family:sans;src:local('PPNeueMontreal-Regular'),local('PP Neue Montreal Regular')}
+@font-face{font-family:mono;src:local('PPFraktionMono-Regular'),local('PP Fraktion Mono Regular')}
+*{box-sizing:border-box}body{margin:0;background:#081d19;color:#fff9ec;font:15px sans,system-ui;overflow:hidden}a,button{color:inherit;cursor:pointer}nav{display:flex;align-items:center;gap:1rem;height:49px;padding:0 2vw;border-bottom:1px solid #ffdca122;color:#dce6d6}nav button,nav a{font:inherit;background:none;border:none;text-decoration:none;padding:.4rem}nav a:hover,button:hover{color:#efc686}nav span{flex:1}#name{font:20px wood,Georgia;color:#f2d79f}main{position:relative;width:1440px;height:900px;transform-origin:top left;box-shadow:0 15px 50px #0004}#glass{position:absolute;left:50%;top:calc(50% + 24px);transform:translate(-50%,-50%)}main>*{position:absolute;white-space:pre}main a:hover,main a:focus-visible{outline:2px solid #dcac60;outline-offset:-1px;background:#ffdd821c}img{object-fit:cover}#sound[aria-pressed=true]{color:#efc686}dialog{background:#fbf8ee;color:#102f2c;border:1px solid #c3924a;width:min(640px,95vw);height:min(700px,86vh);padding:22px}dialog::backdrop{background:#061410cc}dialog input{width:84%;background:none;border:0;border-bottom:1px solid #99794e;padding:8px;font:21px wood,serif}dialog button{float:right;margin-top:10px;border:0;background:none}#items a{display:block;text-decoration:none;padding:12px;border-bottom:1px solid #c6c7a9;font:19px wood,serif}#items a:hover,#items a:focus{background:#f2ebdd}#items small{display:block;text-transform:uppercase;font:12px mono,monospace;margin-top:4px;color:#77532a}#lens{position:absolute;z-index:1;text-align:left;border:1px solid #bfb99c;color:#795824;background:#f2ebdd;font:16px mono,monospace;letter-spacing:.02em;padding:20px}#lens:hover{background:#e4decb}#echo{color:#efc686}#echo:empty{display:none}
+@media(max-width:920px){nav{gap:5px;font-size:13px}nav span,#name{display:none}}
+@media print{body{background:white}nav,dialog{display:none}#glass{top:0;left:0;transform:none}main{box-shadow:none}}
+#echo{font:17px note,Georgia,serif;color:#f2d79f;max-width:36vw;line-height:1.08;touch-action:manipulation}
+#echo[data-waiting]{background:linear-gradient(to right,#285644,#285644) no-repeat left bottom;background-size:0 2px;animation:wait var(--time) linear forwards}
+@keyframes wait{to{background-size:100% 2px}}
+#return{padding:0;width:min(1220px,95vw,151vh);height:auto;background:#102f2c;color:#fbf8ee;border:none}
+#return[open]{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+#return img{width:100%;height:100%;object-fit:cover}
+#return article{padding:7% 9%;font:clamp(16px,1.48vw,22px)/1.44 text,Georgia,serif}
+#return h1{font:normal clamp(34px,3.4vw,52px)/1.05 wood,Georgia,serif;margin:.45em 0}
+#return blockquote{margin:1.25em 0 0;border-top:1px solid #eac89077;padding:.9em 0 0;font:1.12em/1.3 note,Georgia,serif}
+#return small,#return button{font:13px mono,monospace;color:#ebc789;letter-spacing:.055em}
+#return button{float:none;padding:.75em .4em .75em 0;margin:1em 0 0}
+#return button:hover{color:#fff}
+@media(max-width:800px){#return[open]{display:block}#return img{height:auto}nav{overflow:auto}#echo{font-size:14px;min-width:120px}#echo:empty{display:none}}
+@media(prefers-reduced-motion:reduce){#echo[data-waiting]{animation:none}}
+</style>
+<nav aria-label="Reader"><a id="name" href="#01-01">Anemoia</a><a id="shelf">Library</a><button id="search">Find a subject</button><button id="lensToggle" aria-pressed="false">Hide discoveries</button><button id="sound" aria-pressed="false">Sound off</button><span></span><a id="echo"></a><a data-studio id="muse" href="../muse/index.html">Muse</a><a data-studio href="../model/compare.html">3D study</a><a data-studio href="../../output/pdf/Anemoia.pdf">PDF</a></nav>
+<div id="glass"><main aria-label="Field guide"></main></div>
+<dialog><form method="dialog"><button>Close</button></form><input type="search" placeholder="Name, behaviour, material or memory" aria-label="Search all books"><div id="items"></div></dialog>
+<dialog id="return" aria-labelledby="lostTitle"><img alt=""><article>
+<small></small><h1 id="lostTitle"></h1><p></p><blockquote></blockquote>
+<form method="dialog"><button>BACK TO THE BOOK &nbsp; ×</button></form>
+</article></dialog>
+<script src="catalog.js"></script>
+<script src="return.js"></script>
+<script>
+// Only the production workstation has the optional shot list, study and PDFs.
+if(!new URLSearchParams(location.search).has('studio')){
+ document.querySelectorAll('[data-studio]').forEach(link=>link.hidden=true)
+}
+const q=s=>document.querySelector(s), main=q('main'),gl=q('#glass'), frames=atlas.frames,byID=new Map(frames.map(f=>[f.id,f])),dialog=q('dialog'),input=q('input'),sound=q('#sound'),veil=q('#lensToggle')
+const audio=new Audio();audio.loop=true;audio.volume=.28
+let on=false,current,track=0,hide=false;
+function resize(){
+ const scale=Math.min(innerWidth/1440,(innerHeight-50)/900);
+ main.style.transform='scale('+scale+')';gl.style.width=1440*scale+'px';gl.style.height=900*scale+'px'
+}
+function ambient(){
+ const t=current.chapter||1
+ if(track!==t){audio.src='../sound/'+t+'.mp3';track=t}
+ if(on)audio.play().catch(()=>{on=false; sound.textContent='Sound unavailable'});else audio.pause()
+ sound.setAttribute('aria-pressed',String(on));sound.textContent=on?'Sound on':'Sound off'
+}
+function box(e,n){
+ Object.assign(e.style,{left:n.x+'px',top:n.y+'px',width:n.w+'px',height:n.h+'px'});return e
+}
+function draw(){
+ current=byID.get(location.hash.slice(1))||frames[0];
+ document.title=current.title+' · Anemoia';q('#shelf').href='#'+current.id.slice(0,3)+'01'
+ main.setAttribute('aria-label',current.title);main.style.background='#'+current.bg;main.replaceChildren();
+ for(const n of current.nodes){
+  const el=box(document.createElement(n.t==='i'?'img':'div'),n)
+  if(n.t==='i'){el.src='img/'+n.k+'.jpg';el.alt=n.name;el.style.objectFit=n.k.startsWith('S')?'contain':'cover'}
+  else if(n.t==='r')el.style.background='#'+n.c
+  else {
+   const [family,size,line]=atlas.styles[n.style];const fallback={mono:'monospace',sans:'Arial',wood:'Georgia',text:'Georgia',note:'Georgia'}
+   Object.assign(el.style,{fontFamily:family+','+fallback[family],fontSize:size+'px',lineHeight:line+'px',color:'#'+n.c,textAlign:n.align});el.textContent=n.s
+  }
+  main.append(el)
+ }
+ for(const n of current.links){
+  const a=box(document.createElement('a'),n);a.setAttribute('aria-label',n.name);a.href='#'+n.to;a.title=n.name;main.append(a)
+ }
+ if(hide&&current.nodes.some(n=>n.name==='Spatial discovery')){
+  const cover=box(document.createElement('button'),{x:677,y:601,w:521,h:117})
+  cover.id='lens';cover.textContent='Look closer    +';cover.onclick=()=>cover.remove();main.append(cover)
+ }
+ const study=current.nodes.find(n=>n.t==='i'&&/^S[1-8][1-8][1-5]$/.test(n.k))
+ const ref=study?study.k.slice(1):current.b+''+(current.chapter||1)+'1'
+ q('#muse').href='../muse/index.html#'+ref
+ trace(current)
+ ambient()
+}
+function results(){
+ const terms=input.value.trim().toLowerCase().split(/\s+/)
+ q('#items').replaceChildren()
+ const found=frames.filter(f=>f.p>1&&terms.every(t=>f.nodes.some(n=>n.s&&n.s.replace(/\n/g,' ').toLowerCase().includes(t))))
+ for(const f of found){
+  const a=document.createElement('a');a.href='#'+f.id;a.textContent=f.title
+  const s=document.createElement('small');s.textContent=atlas.volumes[f.b-1]+'   /   '+f.p;s.style.whiteSpace='pre';a.append(s)
+  a.onclick=()=>dialog.close();q('#items').append(a)
+ }
+ if(!found.length)q('#items').textContent='No matching pages. Try a different memory.'
+}
+q('#search').onclick=()=>{dialog.showModal();input.value='';results();input.focus()}
+input.oninput=results
+sound.onclick=()=>{on=!on;ambient()}
+veil.onclick=()=>{hide=!hide;veil.textContent=hide?'Show discoveries':'Hide discoveries';veil.setAttribute('aria-pressed',String(hide));draw()}
+addEventListener('keydown',e=>{
+ if(document.querySelector('dialog[open]')||e.metaKey||e.altKey||e.ctrlKey)return
+ const i=frames.indexOf(current)
+ if(e.key==='ArrowRight')location.hash=frames[(i+1)%frames.length].id
+ if(e.key==='ArrowLeft')location.hash=frames[(i+frames.length-1)%frames.length].id
+ if(e.key==='Home')location.hash=current.id.slice(0,3)+'01'
+ if(e.key==='/'){e.preventDefault();q('#search').click()}
+})
+addEventListener('hashchange',draw);addEventListener('resize',resize);resize();draw()
+</script></html>

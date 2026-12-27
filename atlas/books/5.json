@@ -1,0 +1,414 @@
+{
+  "title": "The Weight of Weather",
+  "intro": "A large enough animal becomes part of the map. You may have walked on one already. Here are eight encounters told at five distances, from the first disturbance to the small change a giant leaves behind.",
+  "chapters": [
+    {
+      "name": "A hill at the gate",
+      "lead": "On the way back from the sun dial, look along the ground at the height of the fern tips. A hill has tucked its nose beneath its feet. There is a safe place to stand between one breath and the next.",
+      "entries": [
+        {
+          "name": "The sleeping bristleback",
+          "kind": "Giant · Burrower",
+          "story": "The lump beyond the clearing is covered in moss and broken branches. It swells as you watch. A giant hedgehog is asleep with its face toward the city, and most of the forest is asleep with it.",
+          "play": "After reading the solar dial, descend to the Grove. Look past the city ring for a slow swell in the moss. The return passage stays clear.",
+          "model": "An 18 m curled hedgehog beyond the walkable edge. Lift a moss mantle over its ribs while the real tree roots stay fixed.",
+          "memory": "I know the hollow beside its cheek. On rainy days my whole street used to nap there.",
+          "reveal": "Back up until the sleeping hill fills the city ring. A tiny door in the moss opens to the sound of a kettle boiling."
+        },
+        {
+          "name": "A forest of needles",
+          "kind": "Anatomy · Armour",
+          "story": "The broken branches come to remarkably tidy points. Each has a brown ring where a year of growth ended. Under the bark the shaft is hollow, just big enough for a small bird to shelter in.",
+          "play": "Inspect the pale ring on a fallen quill. Follow the matching bands on the hill to find the gap where its shoulder meets its cheek.",
+          "model": "A 2.8 m tapered quill with split bark and a hollow core. Scatter three lengths across a rotating shoulder plate.",
+          "memory": "Your first height mark is three rings down a quill shed long before you were born.",
+          "reveal": "Blow across the end of the broken quill. A light comes on, one window at a time, all the way up the hollow shaft."
+        },
+        {
+          "name": "The inward wind",
+          "kind": "Warning · Breath",
+          "story": "First the loose leaves stand on edge. Then they rush up the slope in a bright stream, taking the dust and the little white seed heads with them. The next breath will come the other way.",
+          "play": "Duck behind a trunk when the seeds lift. A gust in the open clouds the glass for a moment. The ring is still visible through the dust.",
+          "model": "A 6 m fan of leaf cards with two opposing wind paths. Curl fern tips inward before releasing the outward burst.",
+          "memory": "The seeds pull at my hair like the wind on the bus ride home from a school I never attended.",
+          "reveal": "Catch a seed on the glass as the wind draws in. It shows the whole Grove growing inside the animal’s next breath."
+        },
+        {
+          "name": "A star on the nose",
+          "kind": "Contact · Reflection",
+          "story": "Something has caught on the animal’s wet nose. A six-pointed speck of light trembles there, brighter each time the eyelids try to open. Perhaps this is what has been troubling its sleep.",
+          "play": "Stand at the shoulder gap and catch the speck in the glass between breaths. Missing the glint brings another gust and another try.",
+          "model": "A 1.6 m velvet muzzle with a wet dark tip. Pin a six-ray glint to the moving surface and ease the eyelids shut.",
+          "memory": "I closed my eyes under that star each night in the little bedroom painted on a biscuit tin.",
+          "reveal": "Move the star across the wet muzzle. The nearest nostril becomes a round skylight over a dark field of stars."
+        },
+        {
+          "name": "A bed of daylight",
+          "kind": "Aftermath · Shelter",
+          "story": "The big animal rolls onto one side and lets out a sigh that goes on for a very long time. All along its belly, flattened ferns uncurl into a strip of warm light. The finch arrives first.",
+          "play": "Return to the city through its ring, then walk back through the arch. Find the patch of upright ferns marking the giant’s new sleeping place.",
+          "model": "A 4 m crescent of flattened fronds. Swap the distant sleeping pose and raise three ranks of foliage on arrival.",
+          "memory": "You have the ache of a long afternoon spent lying in ferns on a floor you just discovered.",
+          "reveal": "Lie down among the uncurled ferns. Through the spaces between leaves you can see a whole street napping on the giant’s back."
+        }
+      ]
+    },
+    {
+      "name": "The roof that drinks",
+      "lead": "When the rain runs uphill in the market, the roof is about to take a drink. Work from the dry side of the stalls. One stubborn clasp on a copper shell is keeping the water from reaching the right spout.",
+      "entries": [
+        {
+          "name": "The cistern tortoise",
+          "kind": "Giant · Carrier",
+          "story": "The market has four stone piers. At closing time the front pair take a step forward and the rear pair catch up. On a good wet day the whole arcade travels the length of a boot.",
+          "play": "Sight along the colonnade from the upper landing. Match the moving piers to the feet under the copper roof to find the head end.",
+          "model": "A 42 m low tortoise with square stone legs and a copper roof. Shift the distant feet in sequence behind fixed stalls.",
+          "memory": "The shop bells used to ring with each footfall. I miss my Saturday job in the old postcard.",
+          "reveal": "Watch a foot come out of the rainwater. In the dry print beneath it a market opens and shuts before the next step."
+        },
+        {
+          "name": "A row of little chimneys",
+          "kind": "Anatomy · Armour",
+          "story": "Every plate on the shell ends in a chimney. The baker hangs clean towels over the mouths to test the pressure. Today the third towel is hanging limp while all the rest fly straight up.",
+          "play": "Inspect the slack towel from the gutter walk. Trace its row of rivets down to a shell clasp stuck behind the baker’s sign.",
+          "model": "A 3.5 m shell tile with a square brass vent. Repeat it in rows and give each towel a slack and a billowing pose.",
+          "memory": "My towel is still up there. The initials are mine in the alphabet of a country I never knew.",
+          "reveal": "Drop a thread down the silent chimney. It dangles from the ceiling above you, wet at both ends."
+        },
+        {
+          "name": "The wash along the spine",
+          "kind": "Warning · Surge",
+          "story": "The tortoise tips its head back and every fish on the weather vane points downhill. A sheet of water takes the shortcut across the roof. The chimneys stand in it like islands.",
+          "play": "Shelter behind a vent when the vane turns. A wave can wash you to the dry laundry ledge, where a short stair leads up again.",
+          "model": "A 12 m strip of moving water across copper seams. Rotate a fish vane before a shallow foam edge crosses the path.",
+          "memory": "You lift your feet for the wash that swept the shoes off your grandfather as a boy.",
+          "reveal": "Catch the weather vane’s shadow in a puddle. A school of brass fish leads it under the roof to an upside-down river."
+        },
+        {
+          "name": "The baker’s clasp",
+          "kind": "Contact · Repair",
+          "story": "A corner of the sign has slipped under a brass catch. Someone has painted a loaf on the board so round and brown it could almost be a little tortoise itself. The real one is holding its breath.",
+          "play": "Between two washes, swing the sign clear and lift the catch. If the next wave comes early, the sign stays clear for the second attempt.",
+          "model": "A 90 cm painted oak sign on a single hinge. Lift a spring catch and trigger a short jet from the freed vent.",
+          "memory": "I feel the burn on my wrist from taking that loaf out of the painted oven.",
+          "reveal": "Push the sign past its usual stop. Behind the painted loaf, a warm bakery stretches the entire length of the shell."
+        },
+        {
+          "name": "The long swallow",
+          "kind": "Aftermath · Supply",
+          "story": "You can hear the swallow travel from one end of the street to the other. The third towel rises, the baker takes it in, and water begins to fall in slow even drops at the edge of the stall.",
+          "play": "Carry the tin cup to the restored spout. Catch the sound between two swallows, or wait beneath the awning for the flow to settle again.",
+          "model": "A 1.2 m copper lip with a steady drip loop. Advance a ripple under the shell plates and turn the wet rim pale gold.",
+          "memory": "That swallow was the sound in the walls of your first flat, forty years before you moved in.",
+          "reveal": "Hold the cup against a stone pier while the animal drinks. A staircase of ripples spirals down into its water tank."
+        }
+      ]
+    },
+    {
+      "name": "A school of one",
+      "lead": "There are two ways to count the windows in the swimming hall. Count from the shallow end and there are twelve. Count on the way back and there are thirteen. A visitor has come to listen to the lesson.",
+      "entries": [
+        {
+          "name": "The blue absentee",
+          "kind": "Giant · Swimmer",
+          "story": "A hill of pale blue skin passes the pool windows. A row of smaller windows shines along its flank, each the size of a classroom. The whale is keeping pace with the last ferry.",
+          "play": "Play the rain call at the landing. From aboard the ferry, watch for the window that moves against the tiled wall to locate the whale.",
+          "model": "A 64 m chalk-blue whale behind the hall glazing. Bend a broad tail on a slow arc and inset twelve warm rectangles.",
+          "memory": "There’s my old seat in the whale, still empty after all those years of perfect attendance.",
+          "reveal": "Press both palms to the pool glass. For one slow breath the nearest whale window opens into the back row of a class."
+        },
+        {
+          "name": "The listening rooms",
+          "kind": "Anatomy · Sense",
+          "story": "The small windows are membranes stretched over hollows in the bone. A tap on the handrail lights the nearest one. Through its amber skin you can make out what looks like a row of empty desks.",
+          "play": "Tap the rail at two marked joints and compare the lit hollows. The room that stays dark points to a knot of old swimming ropes.",
+          "model": "A 3 m arched membrane with fine bone ribs. Pulse an amber light behind a silhouette of desks for each rail strike.",
+          "memory": "Your elbows fit the grooves on a desk you can only see through six metres of blue skin.",
+          "reveal": "Knock on the underside of the handrail. Desks turn upside down in the whale and a passage opens between their feet."
+        },
+        {
+          "name": "Recess at high water",
+          "kind": "Warning · Surge",
+          "story": "The skin draws tight. A whistle builds behind the windows until the tiles sing along. Then the whale turns and the wave from its tail runs all the way up the steps to the head teacher’s door.",
+          "play": "Watch the membranes flatten. Take shelter in the ferry cabin before the turn. A missed cue costs a circuit of the swimming hall.",
+          "model": "An 8 m fluke in pale rubbery skin. Offset the wake behind the tail and lift a stripe of foam up six tiled steps.",
+          "memory": "I still count the steps the wave climbed on a day the head teacher swore the pool was dry.",
+          "reveal": "Follow the line of foam up the last dry step. A schoolyard full of skipping ropes floats just above the head teacher’s door."
+        },
+        {
+          "name": "The lane rope",
+          "kind": "Contact · Release",
+          "story": "A necklace of red and white floats has tangled round the dark window. Each turn of the whale draws it tighter. One end of the rope still leads to a little wheel on the dry side of the pool.",
+          "play": "At the next dock, turn the wheel toward the water to pay out slack. Stop when the floats separate. The wheel locks before the rope can catch.",
+          "model": "A 5 m loop of cork floats on wet blue cord. Unwind a steel reel and move the loop off the membrane along a spline.",
+          "memory": "You know the wet rope burn from a sports day that was rained off before the first race.",
+          "reveal": "Pass the lens through a loop of slack rope. The coloured floats mark a swimming lane running straight up into the clouds."
+        },
+        {
+          "name": "The thirteenth window",
+          "kind": "Aftermath · Passage",
+          "story": "The freed hollow lights from within. For a moment the glass of the pool and the skin of the whale are exactly aligned. A school desk with a white slate on it stands just beyond both.",
+          "play": "Look through the lit arch to identify the desk by its chipped foot. Find the matching desk above the tide for the name on the slate.",
+          "model": "A 2.5 m patch of amber light crossing two panes. Align a chipped desk silhouette and let it drift out of register.",
+          "memory": "You used to sit beside me in the thirteenth window of a hall that only had twelve.",
+          "reveal": "Cover the thirteenth window with your hand. Its light pours out from under the far desk and sketches a door on the floor."
+        }
+      ]
+    },
+    {
+      "name": "A mile of sleep",
+      "lead": "A long animal sleeps beside the road through the orchard. Start at its tail among the fallen pears and work uphill to the two bells on its head. A name learned at school will matter here.",
+      "entries": [
+        {
+          "name": "The mileworm",
+          "kind": "Giant · Burrower",
+          "story": "The road has gone to sleep halfway over the hill. A row of green folds bulges along the verge. Between the folds, hundreds of tiny boots stand in tidy pairs on the grass.",
+          "play": "Follow the pairs of feet up the verge. Their toes all point toward the head, even where the roadway disappears under pear blossom.",
+          "model": "A 90 m caterpillar with moss-green ribs and warm portholes. Offset adjacent segments along the road in a sleep loop.",
+          "memory": "I know which boot squeaks. It used to give away the road when it came in after bedtime.",
+          "reveal": "Stand between matching boot prints on the verge. Deep below the grass, hundreds of tiny feet cross a wooden bridge."
+        },
+        {
+          "name": "The two feelers",
+          "kind": "Anatomy · Sense",
+          "story": "Each feeler wears a small brass bell for a cap. One is dull with pollen. The other has been polished by the wings of a thousand moths, and a narrow line of writing runs round its edge.",
+          "play": "Use the glass from the stone stile to read the polished rim. Compare the letters with the slate before choosing a rope on the hill.",
+          "model": "Two 4 m flexible green feelers with brass caps. Sway them out of phase and carve the name into a close view of the rim.",
+          "memory": "The sound of both bells puts you back in the pram of a child in a faded orchard photograph.",
+          "reveal": "Shade one brass cap at a time. The shadow of the other opens like a trapdoor onto a belfry under the earth."
+        },
+        {
+          "name": "A shiver of cobbles",
+          "kind": "Warning · Tremor",
+          "story": "A pear falls on the road. The first two rows of cobbles rise, settle and lift the next two rows in turn. The shiver moves uphill faster than a person can walk and slower than a hare can run.",
+          "play": "Step into the grass when the first row lifts. If the shiver reaches you, it bumps you to the nearest verge without losing the name.",
+          "model": "A 1.6 m row of striped sleepers beside green ribs. Pass a raised band up the road and shake loose three pears.",
+          "memory": "The shiver under my heel is the first loose stone on the way to a home I never had.",
+          "reveal": "Roll a fallen pear into the advancing ripple. The road folds neatly around it to make a tunnel lined with blossoms."
+        },
+        {
+          "name": "The call uphill",
+          "kind": "Contact · Resonance",
+          "story": "The bell rope is braided from the same red ribbons that hang on the trees. Under your fingers a little pulse runs along the braid. The animal seems to be asking a question with its whole body.",
+          "play": "Pull the rope matching the name, then let the note decay. A wrong bell shakes down fruit and starts another shiver. Try again from the grass.",
+          "model": "A 3 m ribbon braid with a polished handhold. Tension the rope and send a travelling crease toward the matching bell.",
+          "memory": "My palms remember the braid from the year I rang in spring before anyone planted pears.",
+          "reveal": "Wind the slack braid around the glass. Inside the knot an orchard road winds round and round a hill no larger than a seed."
+        },
+        {
+          "name": "The first stride",
+          "kind": "Aftermath · Passage",
+          "story": "The little boots begin to move. A strip of grass at the crest rolls back like a quilt, uncovering a flight of steps and the brass edge of a railway platform. The road has remembered its job.",
+          "play": "Wait at the crest for the last pair of feet to plant. Take the uncovered steps to the platform. The stair remains open on return.",
+          "model": "A 6 m turf flap above a fixed stone stair. Roll the turf around a hidden axle and settle the feet in a planted pose.",
+          "memory": "You can find the steps with your eyes shut. They came up under your bed every school morning.",
+          "reveal": "Turn back from the first platform step. The rolled turf has become a little station with roots growing out of its ceiling."
+        }
+      ]
+    },
+    {
+      "name": "A train on stilts",
+      "lead": "Something is carrying the train across a plain without rails. You can measure its pace in swings of a reading lamp. When the pace falters, the smallest adjustment in the dining car can put it right.",
+      "entries": [
+        {
+          "name": "The salt walker",
+          "kind": "Giant · Carrier",
+          "story": "There is a black leg on either side of the carriage. Far overhead a heron has picked up the train in a sling and is carrying it over the salt flats with the care of a bird moving an egg.",
+          "play": "From the crooked vestibule, look up as the train leans. Follow the taut cables to the breast of the bird and find the loose strand.",
+          "model": "A 110 m black heron with a long leather sling. Offset the exterior stride against the train’s fixed interior floor.",
+          "memory": "You miss the sway of the compartment your mother had to herself before she knew about you.",
+          "reveal": "Place your cheek against the sloping window. Below the heron’s feet a second train runs through the clear salt."
+        },
+        {
+          "name": "Knots of salt",
+          "kind": "Anatomy · Joint",
+          "story": "Salt has gathered in white knots around the knees. Each time a leg bends, a little avalanche rattles down the side of the carriage. Between the crystals you can see a thin yellow tendon working.",
+          "play": "Look through the low window and count the bends between showers. The stiff knee skips a beat just before the carriage rolls.",
+          "model": "A 7 m knuckle of dark horn with a taut yellow cord. Hinge it in two beats and shed a cascade of salt on the second.",
+          "memory": "I still taste the salt that fell from a knee into my tea on a line that was never laid.",
+          "reveal": "Catch one falling crystal on the sill. Its six faces show the same joint from six different carriages."
+        },
+        {
+          "name": "When the lamps lean",
+          "kind": "Warning · Tilt",
+          "story": "A reading lamp swings out into the aisle. The lamps behind it follow one after another, like a row of heads turning to see who came in. At the far end the baggage starts to slide.",
+          "play": "Cross one bay as each lamp swings back toward the wall. If a suitcase blocks the aisle, wait for the return swing to clear it.",
+          "model": "A 2.2 m repeating berth bay with a pendulum lamp. Slide a leather case on a short rail and stop it at the brass trim.",
+          "memory": "The lamps lean. I reach for a suitcase that went missing two generations before I packed it.",
+          "reveal": "Hold a lamp still as the carriage tilts. Its circle of light stays level and opens onto a corridor beneath the carpet."
+        },
+        {
+          "name": "The lightest passenger",
+          "kind": "Contact · Balance",
+          "story": "The loose strand ends at a hook above the empty place in the dining car. The napkin there rises and falls. Anything heavier than a folded breath pulls the whole sling out of true.",
+          "play": "Hang your bag on the hook and sit opposite the empty seat. If a parcel weighs down the cushion, lift it to bring the lamps upright.",
+          "model": "A 14 cm brass hook set into walnut with a cable through the roof. Tension the strand and level the hanging lamps.",
+          "memory": "You make room by habit for the sister whose name your parents folded back into a drawer.",
+          "reveal": "Lift the corner of the breathing napkin. There is a place set for you high above the train, between the bird’s wings."
+        },
+        {
+          "name": "A feather at the pier",
+          "kind": "Aftermath · Passage",
+          "story": "At the end of the salt the heron kneels. A feather slides down between two carriages and comes to rest on the pier. Its black vanes part around the footprints of the first passengers.",
+          "play": "Collect the ticket home at the press before leaving the carriage. Walk the length of the feather to the water once the bird kneels.",
+          "model": "A 9 m flight feather with an ivory shaft. Settle it against a fixed pier and fan soft black barbs away from footsteps.",
+          "memory": "My first trip to the sea ended on that feather. The sea was still a pencil line then.",
+          "reveal": "Walk to the hollow end of the fallen feather. A brass luggage lift descends inside the shaft all the way to the pier."
+        }
+      ]
+    },
+    {
+      "name": "When the sea turns over",
+      "lead": "The chart marks an island on either side of the strait. Both are riding on the back of the same animal. Before setting out for the lamp, learn how a sheet of paper tells you it is going to turn.",
+      "entries": [
+        {
+          "name": "The broad atlas",
+          "kind": "Giant · Swimmer",
+          "story": "A white line lifts from the horizon, high enough for blue water to show underneath. The two islands rise with it. A manta the size of a harbour has decided to turn over in its sleep.",
+          "play": "From the ticket boat, watch the islands rise together. Steer toward the crease between them where the water barely moves.",
+          "model": "A 150 m white manta folded into wide pleats. Mirror two wing rigs with island silhouettes anchored to their outer ridges.",
+          "memory": "I spent whole summers crossing from one wing to the other in the atlas under my pillow.",
+          "reveal": "Turn the bow across the crease between islands. For a moment the sea hangs on either side of a dry road."
+        },
+        {
+          "name": "Ink on the underside",
+          "kind": "Anatomy · Marking",
+          "story": "Below the white folds lies a deep blue belly. Cartographers have drawn tiny stars across it. When the sea lies still, those stars hang under the boat and show the sailor a second sky.",
+          "play": "Look down through the punched window in the bow. Align the brightest star with the mast of the drowned lighthouse to find the channel.",
+          "model": "A 20 m patch of blue paper with pinhole stars. Scroll its reflected image beneath a fixed opening in the boat.",
+          "memory": "You know which star the ferryman used on the nights before the sea had a surface.",
+          "reveal": "Block out a star with the tip of your finger. A lighthouse beam shoots up through the belly to fill the missing point."
+        },
+        {
+          "name": "The lifted corner",
+          "kind": "Warning · Tilt",
+          "story": "Before the turn, one white corner curls up like the edge of a letter held over a flame. Water drains off in thin ropes. A boat caught on the wrong fold can travel a very long way backward.",
+          "play": "When the corner curls, slip behind the nearest paper rib. Missing shelter returns the boat to the last red jetty with its folds intact.",
+          "model": "A 14 m curling sheet on four hinged folds. Trail tapered water ribbons and set a broad moving shadow over the hull.",
+          "memory": "That lifted corner smells of the letter I read every day until the day it was written.",
+          "reveal": "Slide the boat into the curl before it falls. Inside is a still lagoon with the horizon rolled up like a scroll."
+        },
+        {
+          "name": "An anchor of thread",
+          "kind": "Contact · Balance",
+          "story": "A red thread runs from the lighthouse steps to a puncture in the wing. At every turn the puncture lengthens by the width of a hair. The thread would sit just as well around a stone.",
+          "play": "Take the tension on the jetty cleat before easing the loop out of the wing. A loose line slips back to the step for another attempt.",
+          "model": "A 6 m red thread on a smooth path between paper and stone. Slide a loop to the cleat and close a narrow slit in the wing.",
+          "memory": "Your thumb fits the groove in the cleat where an older version of you tied up for winter.",
+          "reveal": "Pull gently on the red line from the cleat. A loose stitch opens in the jetty and shows the far side of the world."
+        },
+        {
+          "name": "The harbour in a palm",
+          "kind": "Aftermath · Shelter",
+          "story": "The animal cups its wing beneath the lighthouse. Waves break on the outer fold, but inside the little harbour even the reflection of the lamp stands straight. There is time to work now.",
+          "play": "Lower the rescued lamp into the ticket boat in sheltered water. Sail out through the gap by the tail when the wing opens again.",
+          "model": "A 12 m concave paper bay. Flatten the water inside its rim and hinge the tail away from a narrow exit.",
+          "memory": "I can hear spoons in the lighthouse kitchen. It was only ever a sketch on a chart.",
+          "reveal": "Dip the boat’s prow into the lamp’s reflection. The little harbour tips upright into an arch you can sail under."
+        }
+      ]
+    },
+    {
+      "name": "Winter walks home",
+      "lead": "An entire street is travelling through the snowfall. To deliver a lamp to one dark window you must persuade a stag to lower its head. Begin with the snow that falls upward from its coat.",
+      "entries": [
+        {
+          "name": "The eaves stag",
+          "kind": "Giant · Carrier",
+          "story": "At first there are only the roofs hanging down and the white trunks rising between them. Then the trunks turn together. A stag is walking past with a whole neighbourhood caught in its antlers.",
+          "play": "Stand near the ash tram stop and watch the roofs sway. Find the branch carrying the only house without a light in its window.",
+          "model": "A 76 m ivory stag with a broad crown of antlers. Attach inverted house shells to fork joints above the tram line.",
+          "memory": "I know the route the stag took before the houses came. I waited at one of their windows.",
+          "reveal": "Take three steps backward along the tram line. The stag’s tracks meet overhead, enclosing a tunnel of warm windows."
+        },
+        {
+          "name": "A street in the tines",
+          "kind": "Anatomy · Shelter",
+          "story": "The antlers grow around the houses in smooth ivory hooks. Under each hook is a soft patch of velvet where a doorbell would sit. Even through the snow you can feel the warmth coming off it.",
+          "play": "Hold the lamp near a velvet pad on the low tine. Look for the matching patch of thaw on the branch that carries the dark house.",
+          "model": "A 2 m ivory hook padded with russet velvet. Blend a wet patch across a paired branch as the lamp draws near.",
+          "memory": "You rub the velvet for luck as you did on the front step of your grandmother’s dream.",
+          "reveal": "Trace the thaw around the hook with a fingertip. A staircase grows through the velvet to a house inside the antler."
+        },
+        {
+          "name": "The upward storm",
+          "kind": "Warning · Breath",
+          "story": "The stag exhales. Snow lifts off its back, runs uphill along the neck and disappears into the gardens overhead. A moment later the loose objects from those gardens begin to come down.",
+          "play": "Move beneath the tram canopy when the snow rises. Wait for the last flowerpot to land before crossing the open yard to the muzzle.",
+          "model": "A 10 m rising plume of white flakes. Time three falling clay pots to the end of the breath and break them into snow.",
+          "memory": "I catch a whiff of geraniums from a flowerpot I broke in next winter’s storm.",
+          "reveal": "Catch the last flowerpot before it breaks. A snowy garden falls upward out of the soil and settles under the tram roof."
+        },
+        {
+          "name": "A breath on the wick",
+          "kind": "Contact · Resonance",
+          "story": "A tiny flame leans one way and then the other against the lamp glass. The stag bends to smell the warm brass. A cold ring of condensation creeps up the handle toward your fingers.",
+          "play": "Raise the lamp as the flame leans toward the stag. Hold still until the antlers settle against the landing. A flinch restarts the bow.",
+          "model": "A 4 m soft muzzle with damp nostrils. Lower the neck on a broad arc and freeze the houses in their landing pose.",
+          "memory": "Your hand still carries a warm ring from the day the stag mistook you for a lamp.",
+          "reveal": "Breathe on the cold ring of the lamp handle. Through the mist a white road runs down the stag’s nose to its heart."
+        },
+        {
+          "name": "The house within reach",
+          "kind": "Aftermath · Passage",
+          "story": "In the silence after the bow a knocker touches its door three times. The dark window stands level with the pantry. Inside, a line of pencil marks climbs the frame of an ordinary doorway.",
+          "play": "Seat the lamp in the cold socket and look for the height marks. The stag stays at the landing until you have entered the warm room.",
+          "model": "A 0.9 m square sash set in a snowy façade. Match the static landing frame to the swaying shell and warm the interior light.",
+          "memory": "My height is there in pencil, measured every autumn while the house was empty.",
+          "reveal": "Trace the highest pencil mark onto the glass. A second landing slides out of the frame at the height of a child."
+        }
+      ]
+    },
+    {
+      "name": "The keeper of morning",
+      "lead": "At the top of the tower there is a creature that could darken a whole street by closing one eye. It has been keeping the last window warm. Approach as you would a cat asleep on a borrowed coat.",
+      "entries": [
+        {
+          "name": "The morning cat",
+          "kind": "Giant · Watcher",
+          "story": "A tortoiseshell cat walks across the glass ceiling. Through the clear patches of its coat you can see the sky getting ready for dawn. Each dark patch takes a little of the night along with it.",
+          "play": "From the garden path, follow the gaps of sky between the dark patches. One clear stripe runs all the way to the porch of the house.",
+          "model": "A 48 m cat with mottled smoke and amber glass fur. Walk it across a canopy grid and sweep patchy light over the garden.",
+          "memory": "The cat steps over you and suddenly you miss the old city beneath its left paw.",
+          "reveal": "Let a dark patch pass over the gap between two trees. The garden drops away beneath a city carried in the cat’s coat."
+        },
+        {
+          "name": "Pads of honey",
+          "kind": "Anatomy · Sense",
+          "story": "Every paw has a small sunrise pressed into the largest pad. When the cat puts its weight on the roof, the sunrise flattens into a pool of honey. The whole garden can see itself in it.",
+          "play": "Inspect a gold pool through the glass before the paw lifts. The reflection shows which side of the house catches the first light.",
+          "model": "A 5 m cluster of translucent paw pads. Flatten the centre pad on contact and spread a gold reflection across the pane.",
+          "memory": "I have eaten toast in that pool of gold at a kitchen table sold before I was born.",
+          "reveal": "Touch your reflection under the pad. It pulls up a square of sunlight to show you the kitchen underneath."
+        },
+        {
+          "name": "The long blink",
+          "kind": "Warning · Eclipse",
+          "story": "One enormous eye comes down to the roof. The pupil widens until the last window turns black. You can still hear the familiar tap of the latch and the soft rattling of cups in the kitchen.",
+          "play": "Stay by the tapping latch through the blink. If you wander into the dark, a line of warm prints leads you back when the eye opens.",
+          "model": "A 6 m green iris with a widening slit. Lower a curved lid over the roof and fade the garden to a trail of prints.",
+          "memory": "You listen for the cups in the dark. It was your turn to wash up the year nobody lived here.",
+          "reveal": "Close one eye as the cat closes its own. The bright paw prints become a spiral stair through the dark above the house."
+        },
+        {
+          "name": "Permission to pass",
+          "kind": "Contact · Reflection",
+          "story": "A scratched patch of glass catches a bright spot from the viewing lens. The cat pins it down with one paw. For a moment you and this enormous animal are playing the oldest game in the house.",
+          "play": "Draw the spot from the window to the empty garden bench. When the cat follows it, approach the pane. If it looks away, catch the sun again.",
+          "model": "A 24 cm moving caustic on wood and glass. Track it with both eyes and plant the paw clear of the window frame.",
+          "memory": "I still know the game the cat and I invented on opposite sides of the sky.",
+          "reveal": "Keep the bright spot on the bench a moment longer. Between two slats the whole garden is playing out in miniature."
+        },
+        {
+          "name": "A place left warm",
+          "kind": "Aftermath · Shelter",
+          "story": "You give the light back. Far above the house the cat makes one turn and lies down in a patch of morning exactly its own size. For the first time you can hear a purr through the floor of the city.",
+          "play": "Return through the garden passage to the workshop. Look at the sun on the desk to hear the last low purr. The glass still shows the way up.",
+          "model": "A 30 m curled sleeping pose with a slow tail tip. Pair its breathing with a 40 cm pool of gold on the workshop desk.",
+          "memory": "The purr under my feet is the sound I grew up with in the city on the other side of sleep.",
+          "reveal": "Rest the lens flat on the desk as the purr fades. The ceiling rises until the sleeping cat is a constellation."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c2522">
+<title>Porchlight · Play the film</title>
+<style>
+@font-face{font-family:Wood;src:local("PP Woodland Regular"),local("PPWoodland-Regular")}
+@font-face{font-family:Note;src:local("PP Fraktion Mono Regular"),local("PPFraktionMono-Regular")}
+@font-face{font-family:Sans;src:local("PP Neue Montreal Regular"),local("PPNeueMontreal-Regular")}
+*{box-sizing:border-box}
+:root{--paper:#fff7df;--gold:#ffda99;--ink:#0e2924}
+body{margin:0;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#275039,#0b211f 74%);display:grid;place-items:center;height:100dvh;color:var(--paper);font:16px Sans,system-ui,sans-serif}
+button,a{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;text-decoration:none}
+button{border:0;padding:0;background:transparent}
+button:focus-visible,a:focus-visible{outline:3px solid #f8cddd;outline-offset:3px}
+[hidden]{display:none!important}
+#scene{position:relative;width:min(100vw,56.25dvh);aspect-ratio:9/16;overflow:hidden;isolation:isolate;container-type:inline-size;box-shadow:0 0 12vh #001a16a1;user-select:none;-webkit-user-select:none;background:#0b211f}
+video,svg,#playfield{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+video{display:block;pointer-events:none}
+#playfield{cursor:default;-webkit-tap-highlight-color:transparent}
+#playfield[data-ready="true"]{cursor:pointer}
+#playfield[data-ready="true"][data-beat="2"]{cursor:grab}
+#playfield:active[data-ready="true"][data-beat="2"]{cursor:grabbing}
+svg{pointer-events:none;overflow:visible}
+header{position:absolute;top:max(3.6cqw,calc(env(safe-area-inset-top) + 3px));left:4cqw;right:4cqw;display:flex;justify-content:space-between;align-items:center;gap:10px}
+header button,header a{background:#08211cdf;border:1px solid #f5e9ba40;border-radius:100px;min-height:38px;min-width:44px;padding:0 14px;display:grid;place-content:center;font-size:clamp(13px,3.3cqw,17px);letter-spacing:.01em}
+header a{margin-right:auto}
+header button[aria-pressed="true"]{background:var(--paper);color:var(--ink)}
+header a:hover, header button:hover{border-color:var(--gold)}
+#intro{position:absolute;inset:0;display:flex;justify-content:end;flex-direction:column;align-items:start;padding:0 7cqw max(7cqw,env(safe-area-inset-bottom));background:linear-gradient(transparent 38%,rgba(5,20,12,.15) 46%,rgba(7,31,26,.85) 66%,#061e1c 97%)}
+h1{font:normal 15cqw/1 Wood,Georgia,serif;letter-spacing:-.045em;margin:4cqw 0 2cqw}
+small{font:clamp(11px,2.9cqw,17px) Note,ui-monospace,monospace;color:var(--gold);letter-spacing:.10em}
+p{font-size:clamp(15px,4.4cqw,25px);line-height:1.32;margin:0 0 5cqw;max-width:25em}
+#enter,#resume{background:var(--gold);color:var(--ink);padding:3.3cqw 6.2cqw;border-radius:99px;font-size:clamp(16px,4.5cqw,27px);min-height:45px}
+#enter:hover,#resume:hover{background:var(--paper)}
+#paused{position:absolute;inset:0;display:grid;place-items:center;background:#05191655}
+#caption,#response{position:absolute;left:5%;right:5%;bottom:max(6cqw,env(safe-area-inset-bottom));background:#0b211ee8;line-height:1.3;font-size:clamp(14px,3.8cqw,24px);padding:2.1cqw 3.5cqw;width:fit-content;margin:auto;max-width:88%;text-align:center;border-radius:4px;pointer-events:none}
+#response{background:#0b211eee;color:var(--gold);border:1px solid #edcf824a}
+#response:empty,#caption:empty{display:none}
+#suggest{position:absolute;left:0;right:0;bottom:max(6cqw,env(safe-area-inset-bottom));text-align:center;pointer-events:none}
+#assist,#again{display:inline-flex;align-items:center;justify-content:center;min-height:42px;color:var(--paper);font-size:clamp(15px,3.9cqw,23px);padding:2cqw 4.9cqw;border-radius:90px;border:1px solid #ffe9baac;background:#08211eea;pointer-events:auto}
+#assist:hover,#again:hover{color:var(--gold);border-color:var(--gold)}
+#halo{transform-box:fill-box;transform-origin:50% 50%;animation:glint 1.8s ease-in-out infinite}
+#halo circle{vector-effect:non-scaling-stroke}
+@keyframes glint{0%,100%{opacity:.7;transform:scale(.96)}50%{opacity:1;transform:scale(1.11)}}
+@media(prefers-reduced-motion:reduce){#halo{animation:none}}
+#support{display:none;position:absolute;bottom:3.2vh;left:3vw;max-width:20vw;font-size:15px;line-height:1.5;color:#b7cec0}
+#support span{font-family:Wood,Georgia,serif;display:block;font-size:27px;line-height:1.4;color:var(--paper);margin-bottom:6px}
+@media(min-width:1000px) and (min-aspect-ratio:5/4){#support{display:block}}
+</style></head>
+<body>
+<main id="scene" aria-label="Porchlight, interactive film">
+ <video id="film" playsinline preload="auto" src="Anemoia-Porchlight.mp4" poster="references/film/000-arrival.png" aria-label="Venn and Nella wait by the giant snail."></video>
+ <div id="playfield" aria-hidden="true" hidden>
+  <svg viewBox="0 0 1080 1920" role="presentation">
+   <g id="halo" visibility="hidden" fill="none" stroke="#fff5cd">
+     <circle id="glow" cx="136" cy="1526" r="76" stroke="#10221ed1" stroke-width="3"/>
+     <circle id="ring" cx="136" cy="1526" r="76" stroke-width="1.5"/>
+   </g>
+   <path id="trail" fill="none" stroke="#fff7d0" stroke-width="7" stroke-dasharray="1 21" stroke-linecap="round"/>
+   <circle id="tip" cx="0" cy="0" r="23" fill="#ffe2a18c" stroke="#fff6d1" stroke-width="4" visibility="hidden"/>
+  </svg>
+ </div>
+ <div id="intro"><small>ANEMOIA &nbsp; / &nbsp; THE GROVE</small><h1>Porchlight</h1>
+  <p>Follow the butterfly. The film waits for you to take the jar, equip it, sweep up and give it back.</p>
+  <button id="enter">Play the film &nbsp; →</button>
+ </div>
+ <div id="paused" hidden><button id="resume">Resume</button></div>
+ <div id="caption"></div>
+ <div id="response" role="status"></div>
+ <div id="suggest"><button id="assist" hidden></button> <button id="again" hidden>Play again</button></div>
+ <header><a href="review.html" aria-label="Back to film review">‹ &nbsp; Review</a><button id="cc" aria-label="English captions" aria-pressed="false">CC</button><button id="pause" hidden>Pause</button></header>
+</main>
+<aside id="support"><span>Play the film</span>Use a mouse or touch. Press Enter to perform the next action when the film waits. Space pauses playback.</aside>
+<script>
+const subs=[{"who":"Venn","words":"That butterfly led you here.","a":0.19,"b":1.92},{"who":"Venn","words":"Bring her back to us?","a":1.96,"b":3.15},{"who":"Nella","words":"Here. Take my jar.","a":3.21,"b":5.15},{"who":"Nella","words":"There, on the fern.","a":9.62,"b":11.67},{"who":"Nella","words":"Wait for her wings to close.","a":12.25,"b":14.53},{"who":"Venn","words":"Now. Sweep up!","a":15.5,"b":17.37},{"who":"Nella","words":"There you are.","a":23.7,"b":24.98},{"who":"Nella","words":"That’s our kitchen.","a":26.28,"b":27.6},{"who":"Venn","words":"We never lived there.","a":27.66,"b":29.1},{"who":"Nella","words":"I know.","a":29.17,"b":30}]
+</script>
+<script src="edit/try.js"></script>
+</body></html>

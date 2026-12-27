@@ -1,0 +1,21 @@
+* text=auto eol=lf
+# Match the line endings written by the field-guide CSV exporter.
+atlas/features.csv text eol=crlf
+
+# Preserve the exact binary payloads used by Bevy, WebGL and the art tools.
+*.bin binary
+*.blend binary
+*.glb binary
+*.ktx2 binary
+*.rgba binary
+*.wasm binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.mp3 binary
+*.mp4 binary
+*.ogg binary
+*.wav binary
+*.pdf binary
+*.zip binary

@@ -1,0 +1,60 @@
+{
+  "card": "472cc1c8-0421-4f03-b42e-8e68721d9b01",
+  "key": "last-stop",
+  "origin": [12.4, 0.14, -5.75],
+  "yawDegrees": -90,
+  "width": 7.2,
+  "approach": {
+    "id": "last-stop.arrive",
+    "shape": "cylinder",
+    "center": [0, 1.35, 4.95],
+    "radius": 4.22,
+    "halfHeight": 1.55,
+    "margin": 0.32,
+    "policy": "once"
+  },
+  "wayfinder": {
+    "id": "last-stop.bell",
+    "shape": "box",
+    "center": [1.08,1.305,12.12],
+    "half": [0.95,1.45,1.85],
+    "yawDegrees": 0,
+    "margin": 0.26,
+    "policy": "once"
+  },
+  "aisle": {
+    "id": "last-stop.aisle",
+    "shape": "cylinder",
+    "center": [0,1.35,0],
+    "radius": 0.976,
+    "halfHeight": 1.28,
+    "margin": 0.16,
+    "policy": "once"
+  },
+  "shell": {
+    "radius": 1.47,
+    "centerY": 1.865,
+    "thresholdZ": 2.48,
+    "landingY": 0.655,
+    "tread": 0.415,
+    "steps": 3
+  },
+  "beats": {
+    "listen": 0,
+    "spark": 0.46,
+    "open": 2.04,
+    "clear": 3.33,
+    "rise": 2.62,
+    "stride": 3.78,
+    "arrive": 10.34,
+    "settled": 11.32
+  },
+  "relocateTrees": [
+    [5, 7.4, -1.77],
+    [22, 17.3, -6.65]
+  ],
+  "plusFerns": [
+    [3.92,-4.71,0.83],[4.31,-6.96,0.87],[5.46,-7.45,0.75],[6.38,-4.15,0.98],
+    [8.96,-8.49,1.14],[9.3,-3.2,0.82],[10.9,-2.02,0.79],[12.2,-9.4,1.08]
+  ]
+}
