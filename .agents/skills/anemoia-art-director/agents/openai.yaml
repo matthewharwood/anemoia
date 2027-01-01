@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Art Director"
+  short_description: "Direct visual identity across changing emotional beats"
+  default_prompt: "Use $anemoia-art-director to judge whether a quiet visit and a defeat report feel like the same world."

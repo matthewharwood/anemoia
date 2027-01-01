@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Narrative Designer"
+  short_description: "Audit what each speaker and the player can know"
+  default_prompt: "Use $anemoia-narrative-designer to trace what a visitor can know before a choice is remembered."

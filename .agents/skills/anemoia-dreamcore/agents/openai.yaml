@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia Dreamcore Grade"
+  short_description: "Match and verify Anemoia’s Dreamcore grade in Bevy and WebGL"
+  default_prompt: "Use $anemoia-dreamcore to compare this Anemoia shot against the reference and check the existing grade."

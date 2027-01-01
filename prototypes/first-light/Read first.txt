@@ -1,0 +1,118 @@
+ANEMOIA     /     FIRST LIGHT
+Windows desktop playtest
+
+Extract the whole folder somewhere writable. Open FirstLight.exe.
+Keep assets and content beside the game. No sign-in or server is needed.
+Maximize the window to use the full width. F1 shows the controls.
+
+Begin or continue
+New Game (N) opens a separate journey. If you have a readable save,
+Continue (E) opens the displayed one. Z and X or LB and RB turn pages.
+Choose Quit (Q) to close without starting a journey.
+
+Walk to the water
+WASD walks. Shift runs. Right-drag to look. Press E or click the glint
+to follow the lights. Move off the path to cancel an automatic walk.
+
+Controller
+Move with the left stick. Hold RT to run. Look with the right stick.
+A interacts.
+In town press the right stick or use the D-pad to bring up the hand.
+In menus, steer with the left stick or step between choices with the
+D-pad. The right stick and mouse wheel scroll paged lists.
+A chooses. Hold A to drag. Press the left stick for fine movement.
+B backs out one step. LT and RT change sections. LB and RB turn pages.
+Y opens the city once you have a house. Start brings up controls.
+
+Lantern Wood
+Auto keeps climbing. Three victories take you up one floor. A fork
+stays open for 4.5 seconds. Choose with 1 / 2 / 3, arrows or D-pad
+left / up / right. Auto takes the marked turn if you wait.
+Press Space or Start to pause at any fork. Choose a direction to keep
+walking, or press Space or Start again to resume the countdown.
+Ore and mint are gathered for you. Act on up to three gold beats for
+extra chances. Jump a fallen branch for one brass, or walk past it.
+Your party attacks and spends MP on special moves on its own.
+Light the lantern on gold. Each standing fighter gains up to 8 Guard.
+Guard absorbs damage before HP and caps at 60. The bar stays on the
+encounter pip during combat. Each opponent has its own HP. Each hit
+lands on one enemy. A pack pays once. Catch the last when weak.
+
+Window roads
+Come home from floor 2 or higher. On the next climb, choices at forks
+bring the town in the pond back to life. Each path offers a benefit
+for one fight. Clear it to keep your answer. Falling before the clear
+lets you try again. Read earlier answers in
+Field guide, Journal, Window roads. LT and RT turn the pages there.
+
+The sun or moon follows your local clock. Day runs from 6 AM to 6 PM.
+Changing the battle speed does not change the time.
+
+Optional actions                            Keyboard     Controller
+Jump a fallen branch                       E            A
+Follow the light, gather, lift wax          E            LT
+Strike the seam or continue after a win     E            RB
+Parry when the gold rings meet              D            RT
+Catch a vulnerable creature                 C            X
+Change speed                                V            Y
+Pause or resume                             Space        Start
+Open the field guide                        J            View
+Review a retreat                            R            B
+
+Read a victory by pressing its panel with the mouse or A. It stays open
+after release. Choose Resume to continue. When reviewing a retreat,
+open Bag to check each find. Back returns to the same decision.
+A confirmed retreat keeps everything collected. If a reward choice is
+still open, Auto adds one offer before you leave.
+If the party dies, everyone revives at home. You keep half
+of each stack rounded down. New catches can escape.
+
+The expedition report
+K and D or LT and RT change between Kept and Lost. M shows the tower,
+L opens the battle log and P shows party performance. Select a party
+member to inspect their current build. Controller B or keyboard Esc
+reviews returning. Keyboard B toggles Repeat. Confirming Return ends
+Repeat. At home choose Last battle log (H) to
+read the fight again. The bag at the top shows your banked brass.
+
+The house and the rescue
+Come back with 3 wood and 2 stone. Step into the gold light by the pond
+or follow the prompt to review the plan. Build the house, then take
+another trip to Lantern Wood and win a fight to free the travellers.
+Come home. Find Nella inside and Venn outside. N and V walk to them.
+Controller A or Enter finishes a line. Press again to advance.
+At 2 trust, recruit one companion. Listen to the other traveller. Clear a floor with your
+first companion. Show Nella the flame or Venn the missing turn.
+Each needs her own trust. Buying lunch or firewood is optional.
+
+Home
+Tab opens the city. L shows the plots. Choose one to walk to it.
+Use the minimap to orient yourself. At Copper field, build the tinker’s
+house. A win in Lantern Wood and a return can then bring Sela home.
+A crew can work on a longer project while the game is closed.
+Party has two rows of three. Drag a card or choose Move card. The first
+living fighter takes most attacks. X on the keyboard compares builds.
+In Equipment select a spare, read the changes and confirm, or drag it
+onto a matching slot. Rings can go on either hand. LB and RB switch
+wearers. LT and RT switch categories. I opens the shared bag.
+
+Wishing pond
+Walk into the shore light or use P in the yard. Start with one piece
+of junk. Change the quantity with Z and X or include whole stacks.
+F selects all junk. L, S and H choose low, skip and high arcs.
+Click water, drag the offering or time E to aim for the lit window.
+Right-click or D drops. On controller RT throws and LT drops.
+Click the coin pile or press E or A to collect. Pick up a miss to retry.
+Leaving keeps the return on the bank. Q takes you back to shore.
+
+Saving
+Use the window button or Save and close in Controls. Autosaves go to
+numbered dawn files in saves. Keep each folder with its build. To bring
+over an older visit, copy it with the game closed, without replacing any
+file. Continue imports a grove-, wood- or light- file to a new journey.
+Each numbered dawn journey resumes in place. Keep the original safe.
+For another group of saves run .\FirstLight.exe --profile other
+For the standard graphics window try .\FirstLight.exe --direct
+
+See README.md for controls, checks and rehearsals. Credits and licenses
+are in assets/ui and assets/fonts. This build is for internal review.

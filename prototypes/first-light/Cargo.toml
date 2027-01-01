@@ -1,0 +1,38 @@
+[package]
+name = "first-light"
+version = "0.1.0"
+edition = "2024"
+publish = false
+default-run = "first-light"
+
+# A workspace boundary here keeps the host game out of our build and test targets.
+[workspace]
+resolver = "3"
+
+[dependencies]
+anemoia = { path = "../.." }
+bevy = "=0.20.1"
+bevy_egui = { version = "=0.43.2", default-features = false, features = ["default_fonts", "render", "bevy_ui", "manage_clipboard"] }
+winit = { version = "=0.30.13", default-features = false }
+image = { version = "=0.25.10", default-features = false, features = ["png"] }
+ron = "0.12"
+serde = { version = "1", features = ["derive"] }
+uuid = { version = "1", features = ["serde"] }
+skrifa = "=0.44.0"
+
+[target.'cfg(windows)'.dependencies]
+raw-window-handle = "=0.6.2"
+windows-sys = {version="=0.61.2", features=["Win32_Graphics_Gdi", "Win32_System_SystemInformation", "Win32_Foundation"]}
+
+[target.'cfg(unix)'.dependencies]
+libc = "=0.2.192"
+
+[profile.dev]
+debug = 1
+
+[profile.release]
+opt-level = 3
+codegen-units = 16
+[profile.release.package.first-light]
+opt-level = 2
+codegen-units = 64

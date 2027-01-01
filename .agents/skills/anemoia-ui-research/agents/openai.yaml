@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mira · Anemoia UI Research"
+  short_description: "Coordinate 30 studio skills and protect proven UI gains"
+  default_prompt: "Use $anemoia-ui-research to run or resume the First Light UI review. Load one specialist at a time, push every KPI tenfold, log accepted changes as Linear comments, restart at 01 after edits and collect unclear decisions in one form."

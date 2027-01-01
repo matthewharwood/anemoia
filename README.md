@@ -7,6 +7,16 @@ Handmade first-person vignettes on a sparse city map and a 255-level tower. The 
 - [Verification, timings and asset recipes](docs/verification.md)
 - [The playable world](assets/world.ron) and [Blender scene generator](tools/interiors.py)
 - [Eight field guides](atlas/README.md) and the [320-entry design register](atlas/features.csv)
+- [Expedition playtest, controls and research questions](docs/expedition.md)
+- [Gameplay research notebook, bulk import and trend queries](docs/research.md)
+
+## Play First Light on Windows
+
+Open [Play.cmd](prototypes/first-light/Play.cmd) or run `cargo run --release --locked --manifest-path prototypes/first-light/Cargo.toml` from the repository root. The [First Light chapter](prototypes/first-light/README.md) has its own build and saves. The [Lantern Ward roster](prototypes/first-light/roster/README.md) is a separate design study.
+
+## Try the expedition
+
+Start a separate visit in the Grove with `cargo run --release --locked -- --expedition --window`. In the browser, choose **? → Begin an expedition** in First Catch or open the development address with `?expedition`. **Space** departs or holds the wheel, **C** cycles through shoulder, first-person and overhead views, and **J** opens the field journal. Expedition uses its own save. The standard campaign and First Catch still open as before.
 
 ## Start on Windows
 

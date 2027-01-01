@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Performance Engineer"
+  short_description: "Separate event delay, rendering and displayed frame timing"
+  default_prompt: "Use $anemoia-performance-engineer to compare cold and warm inventory opens without confusing FPS with response latency."

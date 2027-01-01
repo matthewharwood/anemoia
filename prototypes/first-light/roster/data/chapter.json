@@ -1,0 +1,551 @@
+{
+  "classes": {
+    "Warden": {
+      "class_type": "Warrior",
+      "weapon": "Wayfarer sword",
+      "basic": "Slash",
+      "special": "Stand firm",
+      "base": "108 22 9 11 4",
+      "growth": "3 1 1 1 1"
+    },
+    "Guard": {
+      "class_type": "Knight",
+      "weapon": "Gate spear",
+      "basic": "Thrust",
+      "special": "Brace",
+      "base": "126 16 7 9 3",
+      "growth": "4 1 1 1 1"
+    },
+    "Lensmaker": {
+      "class_type": "Cleric",
+      "weapon": "Sun staff",
+      "basic": "Dawn ray",
+      "special": "Mend",
+      "base": "92 38 10 5 11",
+      "growth": "2 2 1 1 1"
+    },
+    "Bellweaver": {
+      "class_type": "Bard",
+      "weapon": "Bell harp",
+      "basic": "Overtone",
+      "special": "Echo & mend",
+      "base": "94 42 12 7 15",
+      "growth": "2 3 1 1 2"
+    },
+    "Chimeguard": {
+      "class_type": "Paladin",
+      "weapon": "Chime mace",
+      "basic": "Bell strike",
+      "special": "Sanctuary",
+      "base": "128 30 10 14 9",
+      "growth": "4 2 1 2 1"
+    },
+    "Ranger": {
+      "class_type": "Ranger",
+      "weapon": "Yew bow",
+      "basic": "Loose arrow",
+      "special": "First shot",
+      "base": "96 24 13 12 4",
+      "growth": "3 1 1 1 1"
+    },
+    "Rogue": {
+      "class_type": "Rogue",
+      "weapon": "Twin knives",
+      "basic": "Crosscut",
+      "special": "Finish",
+      "base": "88 19 16 11 4",
+      "growth": "3 1 1 1 1"
+    },
+    "Mage": {
+      "class_type": "Mage",
+      "weapon": "Ember wand",
+      "basic": "Spark",
+      "special": "Flare",
+      "base": "80 46 8 4 18",
+      "growth": "2 3 1 1 2"
+    }
+  },
+  "families": [
+    [
+      "Warden",
+      "Warden",
+      [
+        "Warden",
+        "Guard"
+      ]
+    ],
+    [
+      "Warden",
+      "Lensmaker",
+      [
+        "Bellweaver"
+      ]
+    ],
+    [
+      "Warden",
+      "Guard",
+      [
+        "Guard",
+        "Warden"
+      ]
+    ],
+    [
+      "Warden",
+      "Bellweaver",
+      [
+        "Bellweaver"
+      ]
+    ],
+    [
+      "Warden",
+      "Chimeguard",
+      [
+        "Chimeguard"
+      ]
+    ],
+    [
+      "Lensmaker",
+      "Lensmaker",
+      [
+        "Lensmaker"
+      ]
+    ],
+    [
+      "Lensmaker",
+      "Guard",
+      [
+        "Warden",
+        "Lensmaker"
+      ]
+    ],
+    [
+      "Lensmaker",
+      "Bellweaver",
+      [
+        "Bellweaver",
+        "Lensmaker"
+      ]
+    ],
+    [
+      "Lensmaker",
+      "Chimeguard",
+      [
+        "Bellweaver",
+        "Guard"
+      ]
+    ],
+    [
+      "Guard",
+      "Guard",
+      [
+        "Guard"
+      ]
+    ],
+    [
+      "Guard",
+      "Bellweaver",
+      [
+        "Chimeguard"
+      ]
+    ],
+    [
+      "Guard",
+      "Chimeguard",
+      [
+        "Guard",
+        "Chimeguard"
+      ]
+    ],
+    [
+      "Bellweaver",
+      "Bellweaver",
+      [
+        "Bellweaver"
+      ]
+    ],
+    [
+      "Bellweaver",
+      "Chimeguard",
+      [
+        "Warden",
+        "Chimeguard"
+      ]
+    ],
+    [
+      "Chimeguard",
+      "Chimeguard",
+      [
+        "Chimeguard"
+      ]
+    ],
+    [
+      "Ranger",
+      "Warden",
+      [
+        "Guard",
+        "Ranger"
+      ]
+    ],
+    [
+      "Ranger",
+      "Lensmaker",
+      [
+        "Mage"
+      ]
+    ],
+    [
+      "Ranger",
+      "Guard",
+      [
+        "Warden"
+      ]
+    ],
+    [
+      "Ranger",
+      "Bellweaver",
+      [
+        "Bellweaver"
+      ]
+    ],
+    [
+      "Ranger",
+      "Chimeguard",
+      [
+        "Ranger"
+      ]
+    ],
+    [
+      "Ranger",
+      "Ranger",
+      [
+        "Ranger"
+      ]
+    ],
+    [
+      "Rogue",
+      "Warden",
+      [
+        "Ranger"
+      ]
+    ],
+    [
+      "Rogue",
+      "Lensmaker",
+      [
+        "Bellweaver"
+      ]
+    ],
+    [
+      "Rogue",
+      "Guard",
+      [
+        "Rogue",
+        "Guard"
+      ]
+    ],
+    [
+      "Rogue",
+      "Bellweaver",
+      [
+        "Ranger"
+      ]
+    ],
+    [
+      "Rogue",
+      "Chimeguard",
+      [
+        "Chimeguard"
+      ]
+    ],
+    [
+      "Rogue",
+      "Ranger",
+      [
+        "Ranger",
+        "Rogue"
+      ]
+    ],
+    [
+      "Rogue",
+      "Rogue",
+      [
+        "Rogue"
+      ]
+    ],
+    [
+      "Mage",
+      "Warden",
+      [
+        "Chimeguard"
+      ]
+    ],
+    [
+      "Mage",
+      "Lensmaker",
+      [
+        "Mage",
+        "Lensmaker"
+      ]
+    ],
+    [
+      "Mage",
+      "Guard",
+      [
+        "Bellweaver"
+      ]
+    ],
+    [
+      "Mage",
+      "Bellweaver",
+      [
+        "Mage"
+      ]
+    ],
+    [
+      "Mage",
+      "Chimeguard",
+      [
+        "Chimeguard"
+      ]
+    ],
+    [
+      "Mage",
+      "Ranger",
+      [
+        "Rogue"
+      ]
+    ],
+    [
+      "Mage",
+      "Rogue",
+      [
+        "Ranger"
+      ]
+    ],
+    [
+      "Mage",
+      "Mage",
+      [
+        "Mage"
+      ]
+    ]
+  ],
+  "roads": [
+    {
+      "road": "Post",
+      "title": "Dead Letter Oak",
+      "resident": "pipit",
+      "intro": "A letter waits in a root. It is addressed to the light in your window."
+    },
+    {
+      "road": "Mill",
+      "title": "The uphill mill",
+      "resident": "pipit",
+      "intro": "The mill wheel is turning against the current. Every seventh bucket carries a stone."
+    },
+    {
+      "road": "Apiary",
+      "title": "The wax republic",
+      "resident": "pipit",
+      "intro": "Gold cells fill the boughs. The bees keep minutes of every meeting."
+    },
+    {
+      "road": "Ferry",
+      "title": "Two fares and a bee",
+      "resident": "otter",
+      "intro": "The bell at the jetty is underwater. A wet paw holds up two fingers."
+    },
+    {
+      "road": "Orchard",
+      "title": "Fruit that remembers",
+      "resident": "otter",
+      "intro": "An old woman is picking apples with a pair of scissors. Each one ticks in her apron."
+    },
+    {
+      "road": "Inn",
+      "title": "A room for the rain",
+      "resident": "otter",
+      "intro": "The inn has thirteen doors. The woman at the desk is holding key fourteen."
+    },
+    {
+      "road": "Laundry",
+      "title": "Washday on the line",
+      "resident": "hare",
+      "intro": "Blue ink runs out of the woods. A hare is pegging the words up to dry."
+    },
+    {
+      "road": "Kiln",
+      "title": "Fireproof addresses",
+      "resident": "hare",
+      "intro": "Beyond the flue a potter sits with a cart of doors. The handles are still warm."
+    },
+    {
+      "road": "Train",
+      "title": "The door express",
+      "resident": "hare",
+      "intro": "The porter punches a hole in your shadow. Now it has a window of its own."
+    },
+    {
+      "road": "Weaver",
+      "title": "A map to wear",
+      "resident": "kettle",
+      "intro": "The loom straddles the tracks. The weaver walks along a thread with a mouthful of pins."
+    },
+    {
+      "road": "Bridge",
+      "title": "Who goes first",
+      "resident": "kettle",
+      "intro": "Two towns meet across a ribbon of planks. Neither has ever seen the other bank."
+    },
+    {
+      "road": "Bakery",
+      "title": "The oven on the corner",
+      "resident": "kettle",
+      "intro": "The clinic ordered a loaf in the shape of a street. The dough has risen to the rafters."
+    },
+    {
+      "road": "Tower",
+      "title": "A door in the sky",
+      "resident": "frog",
+      "intro": "The bell rope runs through a watchtower without stairs. A green throat swells at the top."
+    },
+    {
+      "road": "Chime",
+      "title": "Curfew for echoes",
+      "resident": "frog",
+      "intro": "Every bell in the grove has the same dent. The bellsmith has a matching bruise."
+    },
+    {
+      "road": "Canal",
+      "title": "A tide in a teaspoon",
+      "resident": "frog",
+      "intro": "Canal boats here are no longer than a spoon. The boatman carries his own river."
+    },
+    {
+      "road": "Stage",
+      "title": "A shadow for a patient",
+      "resident": "crab",
+      "intro": "A felt moon rises over a hand-sized stage. A wooden doctor bows to the empty front row."
+    },
+    {
+      "road": "Archive",
+      "title": "The shelf at low tide",
+      "resident": "crab",
+      "intro": "The head clerk is a red crab. She has a key for each floor and no free claw."
+    },
+    {
+      "road": "Hothouse",
+      "title": "Grow a pane of glass",
+      "resident": "crab",
+      "intro": "The roof is a patchwork of leaves and broken skylights. From inside, the sky looks green."
+    },
+    {
+      "road": "Crane",
+      "title": "Lift a corner of the world",
+      "resident": "ram",
+      "intro": "A yellow crane is trying to hoist its own shadow. A ram in a hard hat watches it struggle."
+    },
+    {
+      "road": "Quarry",
+      "title": "Salt of the street",
+      "resident": "ram",
+      "intro": "A cart of salt rolls into a pit full of bells. The walls taste faintly of tears."
+    },
+    {
+      "road": "Clock",
+      "title": "Thirteen minutes missing",
+      "resident": "ram",
+      "intro": "The public clock is chewing silver filings. It has swallowed the time between a knock and an answer."
+    },
+    {
+      "road": "Rookery",
+      "title": "The lost property tree",
+      "resident": "rook",
+      "intro": "Each bird on the branches wears a porter’s hat. Each nest contains something that fell through time."
+    },
+    {
+      "road": "Clinic",
+      "title": "The night nurse",
+      "resident": "rook",
+      "intro": "A woman is setting two bowls on a windowsill. One of them has been waiting a very long time."
+    },
+    {
+      "road": "Harbor",
+      "title": "Port of small departures",
+      "resident": "rook",
+      "intro": "The keeper’s coat holds a folding boat. The name on the bow has worn down to a single W."
+    },
+    {
+      "road": "Observatory",
+      "title": "The wrong end of the sky",
+      "resident": "kite",
+      "intro": "The harbour lights have gone up into the sky. An astronomer is trying to reel them in."
+    },
+    {
+      "road": "Harp",
+      "title": "A song for turning water",
+      "resident": "kite",
+      "intro": "The strings reach from the bell tower to a branch of the wood. The wind knows only one verse."
+    },
+    {
+      "road": "Lock",
+      "title": "Water above, water below",
+      "resident": "kite",
+      "intro": "The first gate of the lock is made of iron. The second is a thin layer of sleep."
+    },
+    {
+      "road": "Windmill",
+      "title": "Wind for the foundry",
+      "resident": "idol",
+      "intro": "Unlike the mill by the post road, this one grinds gusts. A brass usher is sweeping up the breeze."
+    },
+    {
+      "road": "Foundry",
+      "title": "Cast a key in two halves",
+      "resident": "idol",
+      "intro": "A line of brass workers passes glowing metal from hand to hand. The last has nowhere to put it."
+    },
+    {
+      "road": "Theatre",
+      "title": "Opening night",
+      "resident": "idol",
+      "intro": "On the big stage the houses play themselves. Your seat is in the front row beside an empty coat."
+    },
+    {
+      "road": "Aqueduct",
+      "title": "The river overhead",
+      "resident": "stag",
+      "intro": "The townspeople built a second river above the first to carry water away from the houses."
+    },
+    {
+      "road": "Carousel",
+      "title": "The horses remember",
+      "resident": "stag",
+      "intro": "A drowned fairground is waking up. Wooden animals paw the paint off the floor."
+    },
+    {
+      "road": "Mirror",
+      "title": "The second keeper",
+      "resident": "stag",
+      "intro": "For once your reflection is late. When it arrives you can see a strip of light between you."
+    },
+    {
+      "road": "Lighthouse",
+      "title": "What the beam brings back",
+      "resident": "wisp",
+      "intro": "The lighthouse keeps its windows shut. Outside, a small hooded figure carries a wick on a pole."
+    },
+    {
+      "road": "School",
+      "title": "A lesson in small lights",
+      "resident": "wisp",
+      "intro": "There is one empty chair in the classroom. On the desk is a drawing of you with a lamp."
+    },
+    {
+      "road": "Window",
+      "title": "Keep the lamp on",
+      "resident": "wisp",
+      "intro": "The wood ends at the pond where it began. The house is still there, on the wrong side of the water."
+    }
+  ]
+}

@@ -23,6 +23,7 @@ import { LastStop } from './encounter/last-stop.ts'
 import { loadStop } from './encounter/assets.ts'
 import { smooth, mix } from './game/math.ts'
 import { FrameClock, hz } from './game/clock.ts'
+import { expedition } from './expedition.ts'
 
 const params = new URLSearchParams(location.search)
 const canvas = document.querySelector<HTMLCanvasElement>('#world')!
@@ -64,6 +65,12 @@ async function begin() {
   const grove = new Grove(data)
   scene.add(grove.root)
   const lens = new Lens(renderer, camera, data)
+  message('Light through the canopy')
+  await new Promise(requestAnimationFrame)
+  grove.bakeShadows(renderer, scene)
+  const encounter = new LastStop(scans, grove, scene, renderer)
+  if (params.has('expedition') || (!location.search && document.body.hasAttribute('data-expedition')))
+    return expedition({ scene, renderer, lens, camera, grove, encounter }, screen)
   const audio = new GroveAudio(params.has('record'))
   let space = 0
   const track = lessonRoute(path + '\n' + approach + '\n' + lessonPath, () => space)
@@ -150,10 +157,6 @@ async function begin() {
     renderer.setSize(w, h, false)
     lens.resize(w, h)
   }
-  message('Light through the canopy')
-  await new Promise(requestAnimationFrame)
-  grove.bakeShadows(renderer, scene)
-  const encounter = new LastStop(scans, grove, scene, renderer)
   const objects = new Collection(scene, scans, encounter, grove)
   const picks = new Picking(camera, walk, lesson, objects)
   const hud = new Pocket(picks)
@@ -259,7 +262,7 @@ async function begin() {
   draw()
   walk.inspect([0.045, 1.26, -1.325, 0.011, -1.48, 1.056, 3.89], -1, 3.75)
   draw()
-  hud.warm(renderer)
+  await hud.warm(renderer)
   {
     const gl = renderer.getContext() as WebGL2RenderingContext
     const fence = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0)

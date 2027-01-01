@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Human Factors Researcher"
+  short_description: "Diagnose aiming, steering and memory costs"
+  default_prompt: "Use $anemoia-human-factors-researcher to separate pointer precision from the cost of remembering a comparison."

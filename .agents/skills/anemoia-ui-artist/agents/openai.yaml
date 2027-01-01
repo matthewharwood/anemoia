@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · UI Artist"
+  short_description: "Test icon recognition and state overlays at play size"
+  default_prompt: "Use $anemoia-ui-artist to separate item identity, quantity and confirmation in the smallest equipment slot."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Player Support Specialist"
+  short_description: "Trace a failure to a safe recovery and a useful report"
+  default_prompt: "Use $anemoia-player-support-specialist to investigate a missing Continue action without risking a player's progress."

@@ -1,6 +1,7 @@
 //! First Catch · the live Grove. The browser exports metre-scale, local
 //! bone motion. Picking, navigation, visibility, progress and lighting run
 //! in Bevy. Each scene owns its own rig, voices and entry-volume latch.
+mod expedition;
 mod film;
 mod gait;
 mod hud;
@@ -164,16 +165,20 @@ pub fn plugin(app: &mut App) {
                 .run_if(any_with_component::<Encounter>),
         );
     app.add_systems(
+        Update,
+        stage::pose
+            .before(runtime::interact)
+            .run_if(any_with_component::<Encounter>),
+    );
+    if app.world().resource::<Run>().expedition {
+        expedition::install(app);
+        return;
+    }
+    app.add_systems(
         PreUpdate,
         play::control
             .after(runtime::Advance)
             .run_if(runtime::free)
-            .run_if(any_with_component::<Encounter>),
-    )
-    .add_systems(
-        Update,
-        stage::pose
-            .before(runtime::interact)
             .run_if(any_with_component::<Encounter>),
     )
     .add_systems(

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Sound Designer"
+  short_description: "Trace an interface sound from game event to listening test"
+  default_prompt: "Use $anemoia-sound-designer to check whether pond sounds distinguish a miss, a pickup and a completed reward."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Game Data Analyst"
+  short_description: "Test whether an apparent UI win survives a recount"
+  default_prompt: "Use $anemoia-game-data-analyst to recalculate success when repeated attempts belong to the same journey."

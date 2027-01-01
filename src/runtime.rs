@@ -121,6 +121,9 @@ impl Game {
     pub fn ready(&self) -> bool {
         self.generation > 0 && self.next.is_none() && self.fade == 0.
     }
+    pub(crate) fn request_elapsed(&self) -> std::time::Duration {
+        self.requested.map(|at| at.elapsed()).unwrap_or_default()
+    }
     pub fn free(&self) -> bool {
         self.page == Page::Play && self.ready()
     }
@@ -213,7 +216,7 @@ impl Game {
                 "ARRIVE {} [{}] · load and fade {:.1?} · activation {:.1?}",
                 card.name,
                 self.state.visits(card.id),
-                self.requested.map(|t| t.elapsed()).unwrap_or_default(),
+                self.request_elapsed(),
                 start.elapsed()
             );
         }
@@ -284,7 +287,7 @@ fn modal(
         cursor.visible = true;
         view.touch = false;
         g.previous = None;
-    } else if *was_modal {
+    } else if *was_modal && !(run.exercise() && std::env::var_os("ANEMOIA_HIDE_CHECK").is_some()) {
         cursor.grab_mode = CursorGrabMode::Locked;
         cursor.visible = false;
         view.cut = true;

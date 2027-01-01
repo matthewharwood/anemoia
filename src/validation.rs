@@ -92,6 +92,8 @@ pub struct Run {
     pub lesson_only: bool,
     pub lesson_check: bool,
     pub lesson_walk: bool,
+    pub expedition: bool,
+    pub expedition_check: bool,
     pub lesson_film: Option<PathBuf>,
     pub equipped: bool,
     n: usize,
@@ -133,6 +135,14 @@ impl Run {
                     run.lesson_check = true;
                     run.windowed = true;
                 }
+                "--expedition" | "--expedition-check" => {
+                    run.initial = Some("grove".into());
+                    run.lesson_only = true;
+                    run.expedition = true;
+                    // A later alias must never turn a check into a live save.
+                    run.expedition_check |= arg.ends_with("-check");
+                    run.windowed |= run.expedition_check;
+                }
                 "--first-catch" | "--first-catch-check" | "--first-catch-walk" => {
                     run.initial = Some("grove".into());
                     run.lesson_only = true;
@@ -146,11 +156,14 @@ impl Run {
                     Some(_) => crate::fail("Specify only one launch mode"),
                     None if other.starts_with("-psn_") => {}
                     None => crate::fail(&format!(
-                        "Use --window, --card NAME, --first-catch, --first-catch-check, --first-catch-walk, --first-catch-film OUT, --world PATH, --save PATH, --equipped or one of {}",
+                        "Use --window, --card NAME, --expedition, --expedition-check, --first-catch, --first-catch-check, --first-catch-walk, --first-catch-film OUT, --world PATH, --save PATH, --equipped or one of {}",
                         MODES.map(|(flag, _)| flag).join(", ")
                     )),
                 },
             }
+        }
+        if run.expedition && (run.lesson_check || run.save.is_some()) {
+            crate::fail("Expedition has its own journal. Launch it separately.");
         }
         if run.lesson_only
             && (run.mode != Mode::Play
@@ -212,6 +225,10 @@ impl Run {
     pub fn validate(&self) -> bool {
         self.mode == Mode::Validate
     }
+    /// Only the scripted walk synthesizes its own movement in an invisible window.
+    pub fn hidden_walk(&self, window: &Window) -> bool {
+        self.mode == Mode::Walk && !window.visible
+    }
     pub fn panel(&self) -> bool {
         self.mode == Mode::Panel
     }
@@ -260,7 +277,25 @@ impl Run {
             Mode::Tour | Mode::Film => WindowResolution::new(960, 600),
             _ => WindowResolution::new(360, 640),
         };
-        if self.automatic() || self.lesson_walk {
+        if self.expedition_check {
+            window.resolution = WindowResolution::new(1920, 1200).with_scale_factor_override(1.);
+        }
+        if self.expedition_check
+            || (self.lesson_check || self.automatic() || self.exercise())
+                && std::env::var_os("ANEMOIA_HIDE_CHECK").is_some()
+        {
+            window.visible = false;
+            window.focused = false;
+            if self.stills() {
+                window.resolution = WindowResolution::new(720, 1280).with_scale_factor_override(1.);
+            }
+            if self.mode == Mode::Walk {
+                window.mode = WindowMode::Windowed;
+                window.resolution =
+                    WindowResolution::new(3456, 2160).with_scale_factor_override(1.);
+            }
+        }
+        if self.automatic() || self.lesson_walk || self.expedition_check {
             window.present_mode = PresentMode::AutoNoVsync;
         }
         window
@@ -291,7 +326,7 @@ impl Run {
         Some(frame as f32 / 24.)
     }
     pub fn cut(&self) -> bool {
-        self.stills() && self.frame() % 10 == 0
+        self.stills() && self.frame().is_multiple_of(10)
     }
     pub fn tour(&self) -> Option<(Vec3, f32, f32)> {
         if !self.timed() && self.mode != Mode::Tour {
@@ -355,9 +390,14 @@ pub fn summary(samples: &mut [f64]) -> (f64, f64) {
     (mean, samples[samples.len() * 95 / 100])
 }
 
+#[expect(
+    clippy::too_many_arguments,
+    reason = "Bevy window capture and benchmark inputs"
+)]
 fn capture(
     game: Res<Game>,
     panel: Option<Res<Panel>>,
+    mut preroll: Local<usize>,
     mut commands: Commands,
     mut run: ResMut<Run>,
     time: Res<Time<Real>>,
@@ -365,6 +405,12 @@ fn capture(
     window: Single<&Window>,
 ) {
     if !game.free() {
+        return;
+    }
+    // The hidden Windows swapchain can present before shaders finish compiling.
+    // Let both builds settle on frame zero before the usual 72+360 timing run.
+    if panel.is_some() && *preroll < 90 && std::env::var_os("ANEMOIA_PANEL_PREROLL").is_some() {
+        *preroll += 1;
         return;
     }
     let mut save = |shot: Screenshot, name: String| {

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Motion Designer"
+  short_description: "Trace object continuity through interrupted transitions"
+  default_prompt: "Use $anemoia-motion-designer to test whether a moving selection still makes sense on immediate reversal."

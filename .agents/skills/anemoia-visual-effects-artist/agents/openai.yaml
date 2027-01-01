@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Visual Effects Artist"
+  short_description: "Protect critical cues at the peak of stacked effects"
+  default_prompt: "Use $anemoia-visual-effects-artist to test which combat and reward cues survive the busiest impact."

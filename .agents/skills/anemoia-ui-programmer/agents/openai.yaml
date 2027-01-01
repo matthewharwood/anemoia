@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · UI Programmer"
+  short_description: "Connect rendered widgets to stable actions and state"
+  default_prompt: "Use $anemoia-ui-programmer to isolate a sorted list row that activates the previous occupant."

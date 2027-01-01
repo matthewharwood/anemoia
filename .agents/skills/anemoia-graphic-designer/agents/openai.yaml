@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Graphic Designer"
+  short_description: "Test type hierarchy, glyphs and changing numeric displays"
+  default_prompt: "Use $anemoia-graphic-designer to compare two stat columns with signed changes at controller viewing distance."

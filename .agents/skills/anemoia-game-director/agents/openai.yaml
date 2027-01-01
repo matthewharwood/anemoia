@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Game Director"
+  short_description: "Protect the player's purpose and sense of discovery"
+  default_prompt: "Use $anemoia-game-director to decide how much guidance the first return home should reveal."

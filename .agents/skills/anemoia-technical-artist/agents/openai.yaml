@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Technical Artist"
+  short_description: "Locate the first broken step in UI texture delivery"
+  default_prompt: "Use $anemoia-technical-artist to isolate a fringe that appears only around scaled item portraits."

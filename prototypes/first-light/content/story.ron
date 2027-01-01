@@ -1,0 +1,30 @@
+// Prose for the streets, the city menu and the current opportunity.
+// Keep the keys stable. F5 loads the entire bundle atomically.
+{
+    Foundation: (tag:"Narrator    /    A foundation", title:"The light came home", text:"Step into the gold light beside the pond to see the house plans. You can leave with all your materials."),
+    Reflection: (title:"The meadow", text:"A lamp burns in the window of a house that isn’t there."),
+    Travelers: (tag:"Narrator    /    Two voices", title:"Beyond the first lantern", text:"A cry. Then two notes on a whistle. Go back into Lantern Wood and clear the first fight to help the travellers."),
+    DryCounter: (tag:"East street", title:"The dry counter", text:"Sela taps a green shard against a brass button. Three taps, a pause, then the sound of rain."),
+    StreetRain: (tag:"East street", title:"A roof for the tinker", text:"Rain taps the bare counter. Check the tinker’s house in the building plans to see what would put a roof here."),
+    Tea: (tag:"A quiet corner", title:"Tea for two", text:"Two cups are still warm. Every time you look away, one has moved a little closer."),
+    Garden: (tag:"Across the garden", title:"Lamp Walk", text:"The lamps are fixed to the ground, but their reflections walk home beside you."),
+    // These share the ward caption. They suggest a next action without locking it.
+    Homeward: (title:"Find the way home", text:"The lantern stair is in the meadow. Follow the streets back, or stay a little longer."),
+    NewArrival: (title:"A new voice upstairs", text:"There is a new name in the family book. Come and meet them."),
+    FindNella: (title:"Who will climb with you?", text:"The cleric is inside. The knight waits by the path. You can talk to both before inviting one to your party."),
+    FindVenn: (title:"An unfinished map", text:"Venn waits by the path. Hear her out before you decide who to take through Lantern Wood."),
+    Recruit: (title:"A place beside you", text:"Speak to Nella inside or Venn outside. Two trust points let you ask one of them to join your first expedition together."),
+    FundedWheel: (title:"A wheel for Nella", text:"The upper stair disappears in daylight. Nella could grind a glass to bring it back."),
+    NeedWax: (title:"Wax for the glassworks", text:"Win at the moss gate in Lantern Wood. Bring the wax home to seal the glassworks roof."),
+    ReturnDial: (title:"The other face", text:"The hours ran backwards last time. Read the dial once more to find the sun."),
+    FirstDial: (title:"The Orrery is open", text:"Nella’s glass reveals the upper stair. The spare lens is optional. Its wearer gains 6 Magic."),
+    FitLivingLight: (title:"Light inside a tool", text:"Cut a rim at the glassworks. Fit Flash to a party member’s tool. Prime it to stop the tortoise’s next Guard sweep."),
+    DryStall: (title:"A roof in Copper field", text:"The brass and wax are ready. Return to the ring in Copper field in Lantern Ward to build the tinker’s house."),
+    FindSela: (title:"Three taps on brass", text:"Sela followed the sound of the hammer home. Meet her at the stall on East Street and ask her to climb with you."),
+    DressForFlood: (title:"Dress for the flood", text:"Try a cuff or mantle in front. At the market, catch a lamp louse before its light goes out."),
+    UnderRoof: (title:"Under the market roof", text:"Past the dial, the arcade hums with wings. Something larger waits in the cistern."),
+    SchoolOpens: (title:"Where the bell rings", text:"The sluice is open. The children have gone, but someone is still taking attendance."),
+    SpareRoom: (title:"A spare room", text:"A door upstairs opens on the sound of rain. Make space for another name."),
+    LifeTogether: (title:"Stay a little longer", text:"Make time for someone after the climb. A shared life can open a new class."),
+    WindowCloses: (title:"The light comes back", text:"The school window showed the meadow. Try a different class, change the party, or visit an old friend."),
+}

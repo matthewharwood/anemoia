@@ -4,8 +4,9 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync, statSync } from 'n
 import { extname, resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 const root = fileURLToPath(new URL('../dist/', import.meta.url))
-const output = process.argv[2]
-  ? resolve(process.argv[2])
+const target = process.argv.slice(2).find((arg) => arg !== '--expedition')
+const output = target
+  ? resolve(target)
   : fileURLToPath(new URL('../../output/first-catch/Anemoia.html', import.meta.url))
 const mime = {
   '.bin': 'application/octet-stream',
@@ -17,10 +18,12 @@ const mime = {
 }
 const text = (name) => readFileSync(root + name, 'utf8')
 let html = text('index.html')
+// Use a marked copy only when explicitly requested for an Expedition preview.
+if (process.argv.includes('--expedition')) html = html.replace('<body>', '<body data-expedition>')
 let blocks = [],
   scripts = 0,
   styles = 0
-for (const group of ['grove', 'stop']) {
+for (const group of ['grove', 'stop', 'arcade']) {
   for (const name of readdirSync(root + group).sort()) {
     if (name.startsWith('.')) continue
     const type = mime[extname(name)],

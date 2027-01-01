@@ -1,0 +1,9 @@
+# First Light playtest sessions
+
+Before launching another build, check for First Light processes from this playtest. Close finished copies normally so the game can save. Match each process to its launch record, executable path and profile. Confirm it exits and keep its isolated save and evidence. Leave active player sessions and unrelated processes alone. Run offscreen copies one at a time and wait for each to exit.
+
+At build handoffs, review storage from this project and its Codex threads. Preserve saves, distinct evidence, changed worktrees, active build directories and unrelated trash. Before permanent cleanup verify either regeneration from retained inputs or an equivalent retained copy. Record what was checked, what was freed and what was held. Keep non-restorable items until the user confirms the specific deletion at action time. Shared Codex databases and other projects are outside this scope.
+
+Treat existing capture bytes as frozen evidence. Some `scratch/**/frames.rgba` paths share a file through hard links. Keep the inventories and hashes in `output/ui-research/first-light/play-20261230-1840/pass04-lab/` (`raw-content.csv`, `coalesced-frames.csv`, `frozen-20261230-210533/`). Use a fresh take directory and create new files. Never write to a link in place or clear its shared read-only flag.
+
+If an existing capture path must be reused, stop writers, check the file ID and link count, and verify the original hash and a retained twin against the inventory. Copy the bytes to a new independent file on the same volume. Verify its hash and distinct file ID. Replace only the intended directory entry, keeping the other links read-only. Recheck the independent file ID and both hashes before allowing writes, then verify the preserved twin again after the write. Append the new identities and hashes to the audit trail. If any check or safe separation fails, leave the linked evidence alone and use a new path.

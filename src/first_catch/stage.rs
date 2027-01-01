@@ -4,7 +4,7 @@ use bevy::{camera::visibility::NoFrustumCulling, gltf::GltfMaterialName, prelude
 use std::{collections::HashMap, f32::consts::FRAC_PI_2};
 
 pub(super) struct Rig {
-    targets: Vec<(usize, Entity)>,
+    pub(super) targets: Vec<(usize, Entity)>,
     membrane: Vec<(f32, Entity)>,
     rings: Vec<Entity>,
 }

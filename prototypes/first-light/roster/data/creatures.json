@@ -1,0 +1,2549 @@
+{
+  "game": {
+    "pipit": {
+      "name": "Postmarked pipit",
+      "hint": "It pecks at the last traveller, darts to the front and returns to the rear.",
+      "avatar": "pipit",
+      "hp": 64,
+      "attack": 8,
+      "interval": 95,
+      "trick": "Echo",
+      "powers": [
+        "Reach",
+        "Flash"
+      ],
+      "beats": [
+        "Rear",
+        "Front",
+        "Rear"
+      ],
+      "moves": [
+        "Post peck",
+        "Quill dive"
+      ]
+    },
+    "otter": {
+      "name": "Lock otter",
+      "hint": "Front, then a sweep that strips all Guard. The last splash targets the lowest Guard.",
+      "avatar": "otter",
+      "hp": 78,
+      "attack": 10,
+      "interval": 118,
+      "trick": "Surge",
+      "powers": [
+        "Guard",
+        "Mend"
+      ],
+      "beats": [
+        "Front",
+        "Sweep",
+        "Open"
+      ],
+      "moves": [
+        "Lock bite",
+        "Key rake"
+      ]
+    },
+    "hare": {
+      "name": "Spindle hare",
+      "hint": "It skips from the rear to the front, then leaps at the most Guard.",
+      "avatar": "hare",
+      "hp": 82,
+      "attack": 11,
+      "interval": 81,
+      "trick": "RollCall",
+      "powers": [
+        "Flash",
+        "Reach"
+      ],
+      "beats": [
+        "Rear",
+        "Front",
+        "Guarded"
+      ],
+      "moves": [
+        "Heel kick",
+        "Spindle cut"
+      ]
+    },
+    "kettle": {
+      "name": "Sugar kettle",
+      "hint": "Highest HP, a scalding sweep, highest HP, then the front. Save Flash for the sweep.",
+      "avatar": "kettle",
+      "hp": 100,
+      "attack": 13,
+      "interval": 154,
+      "trick": "Surge",
+      "powers": [
+        "Mend",
+        "Flash"
+      ],
+      "beats": [
+        "Strong",
+        "Sweep",
+        "Strong",
+        "Front"
+      ],
+      "moves": [
+        "Steam jet",
+        "Sugar spike"
+      ]
+    },
+    "frog": {
+      "name": "Bellows toad",
+      "hint": "The tongue flicks from the front fighter to whoever has the least Guard.",
+      "avatar": "frog",
+      "hp": 96,
+      "attack": 14,
+      "interval": 101,
+      "trick": "Sting",
+      "powers": [
+        "Guard",
+        "Reach"
+      ],
+      "beats": [
+        "Front",
+        "Open"
+      ],
+      "moves": [
+        "Tongue flick",
+        "Thorn lash"
+      ]
+    },
+    "crab": {
+      "name": "Folio crab",
+      "hint": "The book snaps shut on the most Guard. Both claws reach for the rear on the next beat.",
+      "avatar": "crab",
+      "hp": 121,
+      "attack": 11,
+      "interval": 104,
+      "trick": "Echo",
+      "powers": [
+        "Mend",
+        "Guard"
+      ],
+      "beats": [
+        "Guarded",
+        "Rear"
+      ],
+      "moves": [
+        "Book snap",
+        "Pincer"
+      ]
+    },
+    "ram": {
+      "name": "Salt ram",
+      "hint": "Front, most HP, front. Keep the ram off a fragile ally by healing a sturdier one.",
+      "avatar": "ram",
+      "hp": 134,
+      "attack": 18,
+      "interval": 135,
+      "trick": "Shell",
+      "powers": [
+        "Reach",
+        "Mend"
+      ],
+      "beats": [
+        "Front",
+        "Strong",
+        "Front"
+      ],
+      "moves": [
+        "Shoulder",
+        "Salt horn"
+      ]
+    },
+    "rook": {
+      "name": "Night porter",
+      "hint": "The porter checks three tickets in order. Least Guard, rear, most HP.",
+      "avatar": "rook",
+      "hp": 103,
+      "attack": 15,
+      "interval": 95,
+      "trick": "RollCall",
+      "powers": [
+        "Flash",
+        "Guard"
+      ],
+      "beats": [
+        "Open",
+        "Rear",
+        "Strong"
+      ],
+      "moves": [
+        "Ticket punch",
+        "Talon cut"
+      ]
+    },
+    "kite": {
+      "name": "Sun kite",
+      "hint": "The long tail cuts the rear rank. The beak follows the lowest Guard.",
+      "avatar": "kite",
+      "hp": 99,
+      "attack": 14,
+      "interval": 82,
+      "trick": "Echo",
+      "powers": [
+        "Reach",
+        "Guard"
+      ],
+      "beats": [
+        "Rear",
+        "Open"
+      ],
+      "moves": [
+        "Tail cut",
+        "Sun beak"
+      ]
+    },
+    "idol": {
+      "name": "Tin usher",
+      "hint": "Most Guard, sweep, front, sweep. Every gong strips the whole party of Guard.",
+      "avatar": "idol",
+      "hp": 148,
+      "attack": 17,
+      "interval": 132,
+      "trick": "Surge",
+      "powers": [
+        "Guard",
+        "Flash"
+      ],
+      "beats": [
+        "Guarded",
+        "Sweep",
+        "Front",
+        "Sweep"
+      ],
+      "moves": [
+        "Gong",
+        "Rivet thrust"
+      ]
+    },
+    "stag": {
+      "name": "Mirror hart",
+      "hint": "Its three antlers seek the most HP, then the most Guard, then the least Guard.",
+      "avatar": "stag",
+      "hp": 146,
+      "attack": 16,
+      "interval": 106,
+      "trick": "RollCall",
+      "powers": [
+        "Mend",
+        "Reach"
+      ],
+      "beats": [
+        "Strong",
+        "Guarded",
+        "Open"
+      ],
+      "moves": [
+        "Antler rush",
+        "Glass tine"
+      ]
+    },
+    "wisp": {
+      "name": "The wick bearer",
+      "hint": "Rear, sweep, most HP, sweep. Every other swing burns away the party’s Guard.",
+      "avatar": "wisp",
+      "hp": 169,
+      "attack": 18,
+      "interval": 122,
+      "trick": "Surge",
+      "powers": [
+        "Flash",
+        "Mend"
+      ],
+      "beats": [
+        "Rear",
+        "Sweep",
+        "Strong",
+        "Sweep"
+      ],
+      "moves": [
+        "Wick spark",
+        "Needle flame"
+      ]
+    },
+    "scoria": {
+      "name": "Red Knell",
+      "hint": "A little bell with a stone face. Its toll goes down the line. Parry when your portrait glows.",
+      "avatar": "fatal",
+      "hp": 124,
+      "attack": 14,
+      "interval": 113,
+      "trick": "RollCall",
+      "powers": [
+        "Guard",
+        "Reach"
+      ],
+      "beats": [
+        "Line"
+      ],
+      "moves": [
+        "Knell",
+        "Cinder edge"
+      ]
+    },
+    "vesper": {
+      "name": "Vesper, the Hollow Bell",
+      "hint": "Four teeth count the chimes. Every other toll hits the whole party. Hold Flash for the second.",
+      "avatar": "vesper",
+      "hp": 158,
+      "attack": 13,
+      "interval": 129,
+      "trick": "Surge",
+      "powers": [
+        "Flash",
+        "Mend"
+      ],
+      "beats": [
+        "Front",
+        "Sweep"
+      ],
+      "moves": [
+        "Toll",
+        "Vesper blade"
+      ]
+    },
+    "chime": {
+      "name": "Rain chime",
+      "hint": "Its bell drops a note behind the party. The last walker hears it first.",
+      "avatar": "bell",
+      "hp": 46,
+      "attack": 6,
+      "interval": 112,
+      "trick": "Echo",
+      "powers": [
+        "Mend",
+        "Reach"
+      ],
+      "beats": [
+        "Rear"
+      ],
+      "moves": [
+        "Rain chime",
+        "Silver clapper"
+      ]
+    },
+    "hopper": {
+      "name": "Reedhopper",
+      "hint": "Little feet spring from shoulder to shoulder, one traveller at a time.",
+      "avatar": "louse",
+      "hp": 55,
+      "attack": 7,
+      "interval": 116,
+      "trick": "RollCall",
+      "powers": [
+        "Flash",
+        "Guard"
+      ],
+      "beats": [
+        "Line"
+      ],
+      "moves": [
+        "Vault",
+        "Reed lance"
+      ]
+    },
+    "marrow": {
+      "name": "Cairn keeper",
+      "hint": "Watch for a hand in the soil. This old watchman reaches the last traveller first.",
+      "avatar": "marrow",
+      "hp": 87,
+      "attack": 11,
+      "interval": 109,
+      "trick": "Echo",
+      "powers": [
+        "Reach",
+        "Guard"
+      ],
+      "beats": [
+        "Rear"
+      ],
+      "moves": [
+        "Rib hook",
+        "Bone spike"
+      ]
+    },
+    "rime": {
+      "name": "Rime skimmer",
+      "hint": "Cold wings carry its sting past the shields to the last fighter.",
+      "avatar": "moth",
+      "hp": 83,
+      "attack": 11,
+      "interval": 103,
+      "trick": "Echo",
+      "powers": [
+        "Flash",
+        "Reach"
+      ],
+      "beats": [
+        "Rear"
+      ],
+      "moves": [
+        "Rime gust",
+        "Icicle"
+      ]
+    },
+    "thorn": {
+      "name": "Cinderback",
+      "hint": "A red thorn for each traveller. It works down the line.",
+      "avatar": "shell",
+      "hp": 92,
+      "attack": 12,
+      "interval": 115,
+      "trick": "RollCall",
+      "powers": [
+        "Guard",
+        "Mend"
+      ],
+      "beats": [
+        "Line"
+      ],
+      "moves": [
+        "Cinder roll",
+        "Thorn drill"
+      ]
+    },
+    "crown": {
+      "name": "Crowned snail",
+      "hint": "A shell full of rain. Every other wave washes guard off the whole party.",
+      "avatar": "snail",
+      "hp": 136,
+      "attack": 15,
+      "interval": 116,
+      "trick": "Surge",
+      "powers": [
+        "Guard",
+        "Flash"
+      ],
+      "beats": [
+        "Front",
+        "Sweep"
+      ],
+      "moves": [
+        "Crown roll",
+        "Coronet"
+      ]
+    },
+    "skimmer": {
+      "name": "Dew skimmer",
+      "hint": "A pair of blue wings dries in the sun.",
+      "avatar": "moth",
+      "hp": 37,
+      "attack": 6,
+      "interval": 92,
+      "trick": "Sting",
+      "powers": [
+        "Flash",
+        "Mend"
+      ],
+      "beats": [
+        "Front"
+      ],
+      "moves": [
+        "Wing tap",
+        "Dew needle"
+      ]
+    },
+    "burr": {
+      "name": "Brambleback",
+      "hint": "A thicket that comes to drink at the pond.",
+      "avatar": "shell",
+      "hp": 48,
+      "attack": 9,
+      "interval": 105,
+      "trick": "Shell",
+      "powers": [
+        "Guard",
+        "Reach"
+      ],
+      "beats": [
+        "Front"
+      ],
+      "moves": [
+        "Bramble roll",
+        "Briar prick"
+      ]
+    },
+    "snail": {
+      "name": "Fern snail",
+      "hint": "It turns the vein of a fern into a road.",
+      "avatar": "snail",
+      "hp": 74,
+      "attack": 7,
+      "interval": 130,
+      "trick": "Shell",
+      "powers": [
+        "Guard",
+        "Mend"
+      ],
+      "beats": [
+        "Front"
+      ],
+      "moves": [
+        "Shell bump",
+        "Fern barb"
+      ]
+    },
+    "dial": {
+      "name": "Hoursmith",
+      "hint": "A second hand strikes from the rear.",
+      "avatar": "dial",
+      "hp": 160,
+      "attack": 15,
+      "interval": 125,
+      "trick": "Echo",
+      "powers": [
+        "Reach"
+      ],
+      "beats": [
+        "Rear"
+      ],
+      "moves": [
+        "Hour hand",
+        "Midnight cleave"
+      ]
+    },
+    "louse": {
+      "name": "Lamp louse",
+      "hint": "Watch the hinge below the wing. Flash stops the next attack.",
+      "avatar": "louse",
+      "hp": 198,
+      "attack": 14,
+      "interval": 106,
+      "trick": "Sting",
+      "powers": [
+        "Flash"
+      ],
+      "beats": [
+        "Front"
+      ],
+      "moves": [
+        "Headbutt",
+        "Lamp sting"
+      ]
+    },
+    "tortoise": {
+      "name": "Cistern tortoise",
+      "hint": "Every second wave strips guard and hits the whole party. Fit Flash or reinforce the front.",
+      "avatar": "shell",
+      "hp": 416,
+      "attack": 31,
+      "interval": 112,
+      "trick": "Surge",
+      "powers": [
+        "Guard"
+      ],
+      "beats": [
+        "Front",
+        "Sweep"
+      ],
+      "moves": [
+        "Shell press",
+        "Beak jab"
+      ]
+    },
+    "moth": {
+      "name": "Brass moth",
+      "hint": "Sela can brace the ladder and blunt its bite.",
+      "avatar": "moth",
+      "hp": 190,
+      "attack": 22,
+      "interval": 105,
+      "trick": "Rust",
+      "powers": [
+        "Reach",
+        "Mend"
+      ],
+      "beats": [
+        "Front"
+      ],
+      "moves": [
+        "Wing beat",
+        "Brass pin"
+      ]
+    },
+    "lantern": {
+      "name": "Lantern snail",
+      "hint": "A light inside the shell mends its bearer.",
+      "avatar": "snail",
+      "hp": 90,
+      "attack": 7,
+      "interval": 100,
+      "trick": "Shell",
+      "powers": [
+        "Mend",
+        "Flash"
+      ],
+      "beats": [
+        "Front"
+      ],
+      "moves": [
+        "Shell swing",
+        "Glass point"
+      ]
+    },
+    "school": {
+      "name": "Blue absentee",
+      "hint": "It calls the roll, drawing out one name at a time.",
+      "avatar": "school",
+      "hp": 425,
+      "attack": 36,
+      "interval": 102,
+      "trick": "RollCall",
+      "powers": [
+        "Reach",
+        "Guard"
+      ],
+      "beats": [
+        "Line"
+      ],
+      "moves": [
+        "Splash",
+        "Fin slash"
+      ]
+    }
+  },
+  "pools": [
+    [
+      "burr",
+      "skimmer",
+      [
+        "lantern",
+        "moth"
+      ]
+    ],
+    [
+      "louse",
+      "snail",
+      [
+        "lantern",
+        "lantern",
+        "moth"
+      ]
+    ],
+    [
+      "lantern",
+      "louse",
+      [
+        "moth",
+        "lantern"
+      ]
+    ],
+    [
+      "moth",
+      "snail",
+      [
+        "lantern"
+      ]
+    ],
+    [
+      "dial",
+      "tortoise",
+      [
+        "louse",
+        "lantern"
+      ]
+    ]
+  ],
+  "atlas": {
+    "111": {
+      "volume": "Monsters & Creatures",
+      "chapter": "What the fern heard",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "4",
+      "name": "The lamp louse",
+      "kind": "Grazer · Workshop",
+      "story": "A speck of light walks up the brass rim of the viewing glass. One pair of wings carries the warm square of the task lamp. The other pair carries the blue of a street it has never seen.",
+      "memory": "In its left wing I can see the workshop on the day I was nearly born.",
+      "play": "Take the glass at the desk. Look again at the tracing to find its tiny tracks in the dust leading toward the lit arch.",
+      "reveal": "Bring your eye level with the desk. Behind the louse’s folded wings a blue side street runs into the grain of the wood.",
+      "model": "A 7 mm amber oval with six pin legs. Hinge two pairs of clear wings and bake a large dust trail into the desk."
+    },
+    "112": {
+      "volume": "Monsters & Creatures",
+      "chapter": "What the fern heard",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "5",
+      "name": "The fern snail",
+      "kind": "Grazer · Undergrowth",
+      "story": "One frond takes longer to stand up than its neighbours. Under the tip hangs a green snail, its shell plated with little overlapping leaves. It eats the soft part of a sunbeam first.",
+      "memory": "You miss the cool weight of the snail you kept in a matchbox in another child’s summer.",
+      "play": "Brush the fern, then stand still. The weighted tip dips twice over a bright trail. Another touch sends the snail into hiding until the leaves settle.",
+      "reveal": "Lift the weighted frond. Inside the snail’s spiral a flight of lit stairs winds down to a bowl of fresh leaves.",
+      "model": "A 6 cm spiral shell with translucent leaf scales. Bend the stalk beneath it and retract both eye stems."
+    },
+    "113": {
+      "volume": "Monsters & Creatures",
+      "chapter": "What the fern heard",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "6",
+      "name": "The stick fawn",
+      "kind": "Guide · Undergrowth",
+      "story": "Four twigs interrupt the bright fog between the trunks. One folds at the knee. A young deer has been standing there all morning, waiting for you to look away so it can cross.",
+      "memory": "I know the sound those knees make on the stairs of a house we almost rented.",
+      "play": "Turn aside at the fork and let the fawn pass. Follow its prints toward the high ring. Without the glass its trail ends in open grass.",
+      "reveal": "Stand where the fawn planted its fourth foot. Four empty spaces between trunks close into the walls of a nursery.",
+      "model": "A 75 cm fawn on long bark legs. Rig a tucked neck and high step, with a separate pair of leaf ears."
+    },
+    "114": {
+      "volume": "Monsters & Creatures",
+      "chapter": "What the fern heard",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "7",
+      "name": "The ringtail",
+      "kind": "Thief · Threshold",
+      "story": "This polecat collects round things. Once I watched it go all the way around a gate, checking for a loose end. A smooth white stripe ran from its forehead to the hoop of its tail.",
+      "memory": "My bracelet goes by on its tail, heavy with the seven birthdays my twin never had.",
+      "play": "Watch from beyond the city ring. When the tail uncurls, step close to use the gate. Chasing it only sends it round again.",
+      "reveal": "Look through the loop of its tail. The ring behind you sits at the far end of a corridor tiled in white fur.",
+      "model": "A 48 cm charcoal body and 42 cm striped tail. Curl the tail along a bone chain and animate a tight gallop."
+    },
+    "115": {
+      "volume": "Monsters & Creatures",
+      "chapter": "What the fern heard",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "8",
+      "name": "The second finch",
+      "kind": "Herald · Threshold",
+      "story": "There is a pale arc of droppings on the edge of the moon dial. Only on the second visit does the owner appear. Its throat burns orange, and its song sounds like a spoon stirring tea.",
+      "memory": "The finch sings the kettle note from a flat you only ever saw from the train.",
+      "play": "Read the moon, descend, then visit again. Inspect the sun to hear the finch complete its phrase. The door stays usable between calls.",
+      "reveal": "Get below the finch’s perch. Through the holes in the brass rim you can see the underside of a city full of singing kettles.",
+      "model": "A 12 cm round finch with a russet bib. Pose on a brass rim, puff the throat and slip a gold glint across the eye."
+    },
+    "121": {
+      "volume": "Monsters & Creatures",
+      "chapter": "A bestiary of rain",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "10",
+      "name": "The umbrella toad",
+      "kind": "Mimic · Canopy",
+      "story": "Every awning in the row drips at the corner. The purple one blinks. A broad toad has spread its webbed toes over a broken umbrella and is waiting for flies to shelter beneath it.",
+      "memory": "As a child in a sunny country, I wore out three purple umbrellas in this one street.",
+      "play": "Step under the next awning. When the toad snaps, look for the falling flies to locate a dry route past the deep gutter.",
+      "reveal": "Crouch under the toad’s chin. The puddle between its feet has a dry ceiling with an umbrella hanging from it.",
+      "model": "A 90 cm violet canopy stretched between four jointed toes. Contract a satin throat as the canopy folds."
+    },
+    "122": {
+      "volume": "Monsters & Creatures",
+      "chapter": "A bestiary of rain",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "11",
+      "name": "The gutter otter",
+      "kind": "Thief · Channel",
+      "story": "A pale moustache cuts a line through oily water. Behind it comes the small procession of spoons this otter carries tucked against its chest. It tries each one on the iron grille.",
+      "memory": "You know which stolen spoon will taste of porridge from the hotel that never opened.",
+      "play": "Tap the grille once and back away. The otter drops a spoon beside a loose drain cover. Lift the cover to empty the flooded stall.",
+      "reveal": "Turn a spoon bowl down over the drain. A little otter walks across the underside of the market, carrying the real sky.",
+      "model": "A 68 cm sleek brown swimmer with copper whiskers. Pin three dented spoons to one paw and trail a narrow wake."
+    },
+    "123": {
+      "volume": "Monsters & Creatures",
+      "chapter": "A bestiary of rain",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "12",
+      "name": "The laundry ghost",
+      "kind": "Mimic · Canopy",
+      "story": "A wet shirt floats down the line, buttoning itself against the cold. When it opens its sleeves you can see the pale ribs of a creature as thin as the film on a soap bubble.",
+      "memory": "I could do up those buttons in the dark. That shirt belonged to a brother I never had.",
+      "play": "Wait for the shirt to turn edge on before crossing the alley. A wet sleeve over the glass clears as soon as you reach the dry step.",
+      "reveal": "Put your head inside the empty collar. Both sleeves stretch away like tunnels to different ends of the same washing line.",
+      "model": "A 1.4 m linen span over a ribbed membrane. Twist the shoulder seam on a rail and fade the wet lens film."
+    },
+    "124": {
+      "volume": "Monsters & Creatures",
+      "chapter": "A bestiary of rain",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "13",
+      "name": "The peg mantis",
+      "kind": "Hunter · Canopy",
+      "story": "Two pegs face the wrong way on the line. They are the front feet of a narrow wooden insect. It snaps at the hard drops that bounce high enough to pass for little white moths.",
+      "memory": "That double snap used to call me in from a yard I know only from an old wallpaper sample.",
+      "play": "Lift the loose end of the line to draw a strike. The mantis pins the flapping sheet, leaving the rain spout in plain view.",
+      "reveal": "Follow the mantis up the line with the glass. The knot around the post contains a wooden staircase for insects.",
+      "model": "A 24 cm olive mantis with beech jaws. Spring each claw around a dark pin and flex the washing line under load."
+    },
+    "125": {
+      "volume": "Monsters & Creatures",
+      "chapter": "A bestiary of rain",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "14",
+      "name": "The cup beetle",
+      "kind": "Grazer · Vessel",
+      "story": "The last tick inside the tin cup comes after the rain has stopped. A beetle is rolling its hammered brass back against the wall, polishing a bright path it can see itself in.",
+      "memory": "A brass tick on tin, and I am homesick for a whole wet week before my parents met.",
+      "play": "Tip the cup over a folded towel. Once the beetle walks free, hold the cup beneath the spout to catch the sound of rain alone.",
+      "reveal": "Roll the empty cup onto its side. A whole brass running track opens out behind the little path the beetle polished.",
+      "model": "A 19 mm brass dome with three shallow dents. Roll from shell to feet and project a moving oval of light."
+    },
+    "131": {
+      "volume": "Monsters & Creatures",
+      "chapter": "The absent class",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "16",
+      "name": "The pencil shoal",
+      "kind": "Guide · Channel",
+      "story": "A handful of yellow pencils point at the window, each with a blunt pink tail. The current changes. All turn together and the tips of their noses write a fine grey line across the plaster.",
+      "memory": "In the grey line I recognise my handwriting from the year this school was under water.",
+      "play": "Follow the shoal from the dry aisle to the ferry stop. Wait through a turn if the fish are pointing back toward the desks.",
+      "reveal": "Stand at the blunt end of the shoal. Its graphite marks line up into a classroom door that opens onto open water.",
+      "model": "A 16 cm hexagonal fish with rubbery fins. Instance twelve on a turning arc and draw a fading graphite line."
+    },
+    "132": {
+      "volume": "Monsters & Creatures",
+      "chapter": "The absent class",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "17",
+      "name": "The inkwell octopus",
+      "kind": "Warder · Vessel",
+      "story": "Eight small wrists work at the same knot in a school satchel. The octopus keeps a bottle of blue ink tucked under its chin. A fright can turn a whole corridor the colour of evening.",
+      "memory": "You know the knot. Your hands tied it every morning in a classroom demolished before your birth.",
+      "play": "Close the desk lid gently to shade the satchel. The arms loosen their hold on the ferry rope. Wait at the window if the water clouds.",
+      "reveal": "Slip the glass into the unknotted satchel. A blue cloakroom hangs inside, with eight wet coats on a single hook.",
+      "model": "A 38 cm indigo octopus with a glass bottle. Curl eight tapered arms and billow a local plume on alarm."
+    },
+    "133": {
+      "volume": "Monsters & Creatures",
+      "chapter": "The absent class",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "18",
+      "name": "The chalk heron",
+      "kind": "Hunter · Shallows",
+      "story": "This white bird measures the depth of the hall in rings of chalk on its legs. It stands so still that the children in an old class photograph seem about to step around it.",
+      "memory": "The chalk on its knees smells of the swimming lesson I watched from inside a photograph.",
+      "play": "Play the captured rain from the cup at the landing. The heron lifts one foot off the mooring bell as the last ferry approaches.",
+      "reveal": "Look between the heron’s legs. Every white band marks a different surface of the pool, each with its own diving board.",
+      "model": "A 1.2 m white heron with striped shins and a blunt bill. Lift one knee and shed a few flecks of chalk."
+    },
+    "134": {
+      "volume": "Monsters & Creatures",
+      "chapter": "The absent class",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "19",
+      "name": "The tiled swimmer",
+      "kind": "Hunter · Shallows",
+      "story": "At the far end of the swimming hall a row of blue tiles slides past a row of white ones. The dark grout opens into an eye. The crocodile has learned the pattern of the pool by heart.",
+      "memory": "You flinch at the blue tiles where you chipped a tooth in somebody else’s schooldays.",
+      "play": "Stay aboard while the tiles move. Step onto the dock when the tail clears its striped edge. A late step leaves you on the ferry.",
+      "reveal": "Find the crocodile’s eye in the grout. Inside the pupil another swimmer is watching you from the dry side of the wall.",
+      "model": "A 3.8 m crocodile with glazed square scutes. Ripple the spine just under the water and hinge the upper eyelid."
+    },
+    "135": {
+      "volume": "Monsters & Creatures",
+      "chapter": "The absent class",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "20",
+      "name": "The slate turtle",
+      "kind": "Keeper · Shallows",
+      "story": "The grooves on the turtle’s back are full of tiny white letters. A scrap of blackboard rests on its shell like a saddle. Every afternoon it brings the scrap to the surface to dry.",
+      "memory": "My thumb knows the dip worn in the turtle’s slate by the pupil I might have been.",
+      "play": "Lean over the low rail at the far end of the dock. Find the desk sketched on the slate through the glass. The turtle circles back if you miss it.",
+      "reveal": "Look beneath the turtle as it turns. The desk on its back casts the shadow of an entire school on the bottom of the hall.",
+      "model": "A 65 cm turtle with a clipped slate saddle. Raise the rigid shell on a swim loop and drain a film from the writing."
+    },
+    "141": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Fruit with a pulse",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "22",
+      "name": "The pear wasp",
+      "kind": "Warder · Canopy",
+      "story": "A wasp cuts a little round door in the skin of a pear. The family inside sings in a high electric key. Even from the ground you can tell which of the low branches are occupied.",
+      "memory": "I can taste the pear from a lunch packed for me a century ago, right down to the wasp sting.",
+      "play": "Check the fruit for round doors before moving a branch. If a swarm rises, retreat to the stone wall until the high note fades.",
+      "reveal": "Peer through a wasp door in the fruit. Beyond a wall of pale flesh is a sunny little street paved with pear seeds.",
+      "model": "A 4 cm wasp with a pear-green abdomen. Vibrate clear wings beside a hinged flap of freckled fruit skin."
+    },
+    "142": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Fruit with a pulse",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "23",
+      "name": "The ribbon hare",
+      "kind": "Guide · Undergrowth",
+      "story": "The hares wear loose lengths of red ribbon where their ears ought to be. You can see a pair of them rising and falling half a field away, like two small boats in a green sea.",
+      "memory": "You taught that hare to tie a bow one July, on the far side of the glass in a museum.",
+      "play": "Stay a few paces behind a hare to find the orchard stair. Running scatters the pair, but the ribbons catch on the first stone.",
+      "reveal": "Lay both ribbons across a gap in the wall. A narrow red path unrolls between them to a burrow high above the orchard.",
+      "model": "A 36 cm cream hare with long red satin ears. Let both streamers lag behind a low bounding gait."
+    },
+    "143": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Fruit with a pulse",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "24",
+      "name": "The bell moth",
+      "kind": "Herald · Canopy",
+      "story": "A bell moth spends the day folded against cold metal. At dusk it opens a pair of brown wings. The dark marks under them repeat the first letter cut into the rim of its bell.",
+      "memory": "The dust on my cuff spells the first letter of a name no one ever called me.",
+      "play": "Compare the letter with the name from the slate. Shade the rim with the glass to make the moth open its wings again.",
+      "reveal": "Catch both wings in the lens. Between the two letters a stair climbs into a tower hidden in the bell’s handle.",
+      "model": "A 32 cm moth with a velvet collar. Unfold two broad wings from a bronze surface, exposing a crisp inlaid letter."
+    },
+    "144": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Fruit with a pulse",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "25",
+      "name": "The fleece wolf",
+      "kind": "Hunter · Undergrowth",
+      "story": "A bank of fog parts around the trunk of a pear tree. Two yellow eyes come through on the same side. Loose wool hangs in wet ropes from a wolf whose feet make no sound in grass.",
+      "memory": "I know the wet wool smell of the wolf that slept under my bed in a tale my mother forgot.",
+      "play": "Move between stone markers while the eyes are low. If it catches your scent, stand by the bell rope and let the chime drive it back.",
+      "reveal": "Part the wool caught on a thorn. Deep in the tuft the wolf is crossing a field the size of a handkerchief.",
+      "model": "A 1.1 m wolf under long clumps of grey fleece. Give the shoulders a stalking roll and displace fog near the paws."
+    },
+    "145": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Fruit with a pulse",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "26",
+      "name": "The road mole",
+      "kind": "Herald · Earth",
+      "story": "Small heaps of road gravel appear in a line up the hill. At the sound of the right bell a pink nose pushes through the last heap and takes a long, astonished breath of daylight.",
+      "memory": "Through your soles comes the tap of a mole in the village buried before the road was built.",
+      "play": "Ring the bell bearing the full name. Follow the molehills to firm ground as the road wakes. A wrong note sends the mole back underground.",
+      "reveal": "Press your ear to the last molehill. A tiny train goes by and lights the tunnel beneath the sleeping road.",
+      "model": "A 21 cm soot mole with paddle claws. Raise three gravel caps in sequence and animate the blunt pink muzzle."
+    },
+    "151": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Things awake at night",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "28",
+      "name": "The salt cricket",
+      "kind": "Herald · Carriage",
+      "story": "A cricket sits in the brass channel of the sliding door. Each passing lamp shines through the cubes of salt along its spine. One chirp means a bend. The long scrape means a tunnel.",
+      "memory": "I set my watch by that cricket on a night train cancelled forty years before I was born.",
+      "play": "Watch the spines turn dark or listen for the scrape. Cross to the next carriage while the animal folds itself into the channel.",
+      "reveal": "Put the glass against the door channel. Past the cricket a second sleeper slides along the brass groove in the opposite direction.",
+      "model": "A 9 cm black cricket with faceted salt studs. Scrape the wing covers and compress the legs into a narrow seam."
+    },
+    "152": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Things awake at night",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "29",
+      "name": "The ticket rail",
+      "kind": "Hunter · Carriage",
+      "story": "Most rails live in reeds. This one hunts in the soft pile of the corridor carpet, punching neat holes through scraps of paper. A brass disc rises in its throat each time it swallows.",
+      "memory": "You still tuck your thumbs away from the bill. You learnt that trick on a model railway.",
+      "play": "Offer a blank scrap at the luggage rack. While the bill is busy, slide the bolt to the sleeper open. Another scrap hangs by the latch.",
+      "reveal": "Line up three holes left by the bill. Through them the carpet drops away into reeds, with a little station built on stilts.",
+      "model": "A 29 cm rust bird with a punch-shaped bill. Snap the mandibles and feed a brass bead down a flexible neck."
+    },
+    "153": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Things awake at night",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "30",
+      "name": "The berth bat",
+      "kind": "Guide · Carriage",
+      "story": "Its wings have the same blue stripes as the mattress ticking. In the dark you can find a bat by the tiny crescent of teeth it leaves in the paper sleeve around a clean pillow.",
+      "memory": "The little teeth marks fit the pillow I used to sleep on in the shop window.",
+      "play": "Follow the torn sleeves to the quiet compartment. Drawing a curtain too quickly wakes the bat and sends it back to the first berth.",
+      "reveal": "Turn the bitten pillow sleeve inside out. A whole row of bunks hangs upside down in the seam, each occupied by a bat.",
+      "model": "A 31 cm striped wingspan around a soft grey head. Wrap the feet around a rail and fan a pleated membrane."
+    },
+    "154": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Things awake at night",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "31",
+      "name": "The coat hound",
+      "kind": "Warder · Carriage",
+      "story": "An empty raincoat has curled up under the last seat. A wet nose sticks out of one cuff. Every time someone puts a bag on the cushion, the coat gives a low, unmistakable growl.",
+      "memory": "I still buy biscuits for the dog that slept in the sleeve of a coat I never owned.",
+      "play": "Leave the cushion bare and hang the bag on its hook. The hound settles under the seat with its nose against a loose strip of trim.",
+      "reveal": "Lift the empty cuff when the dog settles. A muddy lane leads inside the sleeve to the back door of the dining car.",
+      "model": "A 92 cm curled hound in waxed cotton folds. Lift one cuff with each breath and pull the collar forward on alert."
+    },
+    "155": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Things awake at night",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "32",
+      "name": "The stamp mouse",
+      "kind": "Keeper · Carriage",
+      "story": "The soft sound behind the trim is a mouse licking the gum on an old stamp. Its nest is lined with tickets. Through a gap in the wall comes the familiar clack of a ticket press.",
+      "memory": "You miss licking stamps beside a mouse in the post office drawn on your first map.",
+      "play": "Inspect the loose trim once the seat is clear. Leave the nesting paper in place and follow the clacking to the press for a ticket home.",
+      "reveal": "Follow the stamp’s perforated edge. Each hole is a lit round window looking into the same mouse kitchen at a different hour.",
+      "model": "A 10 cm buff mouse with stamp-paper ears. Loop a slow nose twitch and ease a stiff ticket out from under the nest."
+    },
+    "161": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Between the folds",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "34",
+      "name": "The compass shrimp",
+      "kind": "Guide · Shallows",
+      "story": "A shrimp turns on the point of its tail in a clear pool. Its long red feeler points steadily at a gap between two islands. The short one waves after every floating crumb of land.",
+      "memory": "I used to set my course by that red feeler, on a sea my father drew to quiet me.",
+      "play": "Fold the ticket into a boat at the pool’s edge. Line the bow up with the long feeler to catch the current through the gap.",
+      "reveal": "Trace a circle around the shrimp’s tail. Its pool empties into a compass rose with eight stairways down through the island.",
+      "model": "An 8 cm translucent shrimp with a scarlet antenna. Pivot on its tail and maintain the long feeler’s world bearing."
+    },
+    "162": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Between the folds",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "35",
+      "name": "The crease shark",
+      "kind": "Hunter · Channel",
+      "story": "A fold comes racing against the tide. It has a black tip and a white belly and makes a ripping sound as it passes under the hull. The shark takes its colour from the paper overhead.",
+      "memory": "Your fingers ache along the fold where the shark bit your boat in an unopened book.",
+      "play": "Keep to the printed side of the channel where its white belly shows. A glancing strike spins the boat back to the last reed marker.",
+      "reveal": "Sight along the crease behind the fin. There is a bright sand beach between the two thicknesses of paper.",
+      "model": "A 2.6 m angular shark in folded white stock. Tuck the fin on a turn and leave a raised crease on the surface."
+    },
+    "163": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Between the folds",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "36",
+      "name": "The envelope ray",
+      "kind": "Keeper · Channel",
+      "story": "The ray carries a small, square pouch under its left wing. Inside lie all the small things that pass through a drain in a storm. Today a market spoon is making a lump in the corner.",
+      "memory": "I know the spoon by its nick. It fell down the drain on a Sunday our family skipped.",
+      "play": "Drift beside the open flap and touch the spoon to ring it. The ray rolls, revealing a sheltered passage beneath the chart shelf.",
+      "reveal": "Look into the ray’s pouch as it rolls. The slot at the bottom opens directly beneath the spoon stall in the arcade.",
+      "model": "A 1.7 m cream diamond with a red wax spot. Hinge the pouch flap separately from the rolling wing motion."
+    },
+    "164": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Between the folds",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "37",
+      "name": "The ink squid",
+      "kind": "Mimic · Channel",
+      "story": "The island ahead has eight identical capes. One draws back, leaving a violet smudge in the water. An ink squid spreads itself across the chart whenever it needs a long sleep.",
+      "memory": "You can name each cape in the old blue ink. The island was a blot on your mother’s exam.",
+      "play": "Inspect the moving shoreline through the glass. Set a course for the fixed lighthouse mark while the false capes curl away.",
+      "reveal": "Hide the nearest cape behind your thumb. The other seven draw together to make a dark arch over a sea of ink.",
+      "model": "A 4 m flat squid with eight splayed tips. Blend an ink outline into the sea and curl each arm on a slight delay."
+    },
+    "165": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Between the folds",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "38",
+      "name": "The match crab",
+      "kind": "Warder · Shallows",
+      "story": "A crab has built a fence of spent matches around the lamp under the lighthouse diving bell. Each wave brings it a fresh supply. Its one enormous claw is blackened on the inside from cupping the flame.",
+      "memory": "A spent match takes me back to my years tending the lighthouse inside a snow globe.",
+      "play": "After raising the diving bell, push a match into the gap facing the sea. When the crab lets go of the handle, lower the lamp into the boat on its pulley.",
+      "reveal": "Stand behind the match fence and lower the glass. A row of glowing flats has been built inside the charred match heads.",
+      "model": "A 23 cm crab with charred wood legs and one deep cupped pincer. Open the claw around the lamp without clipping."
+    },
+    "171": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Animals above the roof",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "40",
+      "name": "The ash robin",
+      "kind": "Herald · Rooftop",
+      "story": "A black bird shakes itself above a white chimney. A shower of grey dust falls away, showing the bright red feathers underneath. Across the street a dark window stays stubbornly cold.",
+      "memory": "You brush ash off your sleeve the way you did every winter in a town that never saw snow.",
+      "play": "Follow the falling ash to a sheltered eave. Hold the lamp there until the bird shakes again, marking the direction of the cold house.",
+      "reveal": "Shake loose ash from the eave. In the clear patch the robin’s nest is hanging from the underside of the snow.",
+      "model": "A 14 cm round robin under a matte ash coat. Flick both wings, release grey flakes and reveal a red chest patch."
+    },
+    "172": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Animals above the roof",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "41",
+      "name": "The snowshoe rat",
+      "kind": "Thief · Rooftop",
+      "story": "There are four stars in each footprint. A rat has strapped little wicker baskets to its feet and is hauling a sugar cube up the icy slope of a roof. It knows every patch of loose snow.",
+      "memory": "I wore wicker shoes like those in the footprints on the ceiling above my cot.",
+      "play": "Step inside the trail of stars to reach the ridge. A slide carries you to the eave where the rat begins another trip.",
+      "reveal": "Inspect the deepest star print through the glass. Warm pantry steps descend from one point to a cellar full of sugar.",
+      "model": "A 26 cm brindled rat with four woven snowshoes. Flatten the baskets on contact and stamp star prints into snow."
+    },
+    "173": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Animals above the roof",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "42",
+      "name": "The porcelain fox",
+      "kind": "Mimic · Yard",
+      "story": "Nine little foxes sit along a wall, each with one paw raised. Only the eighth has a soft patch of snow beneath its tail. Its body holds the heat of the kiln that gave it shape.",
+      "memory": "That warm glaze was on the cheek of a toy fox I only ever held in a catalogue.",
+      "play": "Pass the lamp along the row and watch for a patch of steam. Turn the warm fox toward the garden to reveal the path between the drifts.",
+      "reveal": "Look through the gap beneath the raised paw. Behind the wall nine identical hearths share a single blue flame.",
+      "model": "A 44 cm seated fox in crackled ivory glaze. Repeat the rigid mesh and rig one swivelling head with a steam puff."
+    },
+    "174": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Animals above the roof",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "43",
+      "name": "The chimney seal",
+      "kind": "Warder · Rooftop",
+      "story": "Something sneezes into the kitchen flue. A grey seal has wedged itself in the last warm chimney on the street. Venn lost a glove here once and still gets it back every spring.",
+      "memory": "I reach for the glove this seal brought me every spring on the coast in a picture book.",
+      "play": "Warm the spare chimney pot with the lamp. When the seal changes chimneys, look down the clear flue to see the room’s wallpaper.",
+      "reveal": "Face the cold flue when the seal sneezes. A round hatch blows open in the soot over a bright stretch of winter sea.",
+      "model": "A 1.3 m plump seal with sooty whiskers. Squeeze the torso through a clay ring and shake soot from its muzzle."
+    },
+    "175": {
+      "volume": "Monsters & Creatures",
+      "chapter": "Animals above the roof",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "44",
+      "name": "The window cat",
+      "kind": "Guide · Threshold",
+      "story": "Two yellow rectangles float in a dark parlour. When the cat blinks you see curtains swinging in each of its eyes. The wallpaper behind it is the colour of the inside of a pear.",
+      "memory": "In its left eye I see the curtains I chose for a room the builders forgot.",
+      "play": "Set the rescued lamp on the dark sill. Match the lit wallpaper to the view down the flue and follow the cat to the remembered room.",
+      "reveal": "Wait for the cat to blink one eye. The curtains in the other part onto a second parlour hanging just below this one.",
+      "model": "A 39 cm charcoal cat with rectangular amber irises. Animate a tiny curtain mask beneath each blinking lid."
+    },
+    "181": {
+      "volume": "Monsters & Creatures",
+      "chapter": "A farewell census",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "46",
+      "name": "The prism cicada",
+      "kind": "Herald · Canopy",
+      "story": "The cicadas are singing in colours now. A tremor runs along a high branch and a stripe of green crosses your sleeve. Then comes a blue so deep it seems to make the air cool.",
+      "memory": "You know the exact green of the cicadas in a silent film shot in black and white.",
+      "play": "Stand beneath a branch and watch the colours separate. Move when the blue band crosses the path to find the shaded side of the canopy.",
+      "reveal": "Step between the red and blue stripes. A glass branch opens lengthwise onto a green summer street humming with cicadas.",
+      "model": "A 13 cm clear cicada with ridged wing panels. Pulse its abdomen and project three offset strips of coloured light."
+    },
+    "182": {
+      "volume": "Monsters & Creatures",
+      "chapter": "A farewell census",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "47",
+      "name": "The curtain owl",
+      "kind": "Hunter · Canopy",
+      "story": "An old lace curtain hangs in the fork of a glass tree. It turns its face almost all the way around. Two tiny feet close on the branch and the holes in the lace fill with gold.",
+      "memory": "A lace shadow crosses my face. For a moment I am asleep in the linen drawer of a doll’s house.",
+      "play": "Walk under the branch while the owl faces the sun. If its shadow catches you, stay still until the lace pattern opens onto the path.",
+      "reveal": "Match the holes in the owl’s shadow with its wings. A moonlit orchard appears on the ceiling of the sky.",
+      "model": "A 78 cm owl with scalloped white wings. Rotate the head on a neck chain and cast a pierced shadow from the feathers."
+    },
+    "183": {
+      "volume": "Monsters & Creatures",
+      "chapter": "A farewell census",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "48",
+      "name": "The shadow bear",
+      "kind": "Warder · Threshold",
+      "story": "The bear is easiest to see on the pale boards of the porch. Its shadow has broad shoulders and one torn ear. Above the boards there is only a soft distortion in the morning air.",
+      "memory": "My hand reaches for the torn ear of the bear that only lived on the nursery wall.",
+      "play": "Wait for the long shadow to touch the door. Approach from the torn ear to slip past the bear. A growl sends you back to the porch step.",
+      "reveal": "Sit on the porch step inside the torn ear. Beneath the boards a little bear sits on the same step waiting for you.",
+      "model": "A 2.1 m bear with a torn ear and refractive hide. Pair a slow rocking gait with a sharply readable shadow mesh."
+    },
+    "184": {
+      "volume": "Monsters & Creatures",
+      "chapter": "A farewell census",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "49",
+      "name": "The glasswing flight",
+      "kind": "Guide · Threshold",
+      "story": "A flock of small clear wings gathers inside the last window. Each carries a scrap of a different room. In one I can see the corner of a desk and the round stain left by a cup.",
+      "memory": "On one passing wing you see your cup go cold on a desk a hundred summers from now.",
+      "play": "Return the borrowed light at the open pane. Track the flock through the canopy to the passage home. A few wings linger if you lose the way.",
+      "reveal": "Follow a single wing through the open pane. It stops in midair and unfolds into the tiled floor of the workshop.",
+      "model": "A 2.4 m loose spiral of 3 cm glass insects. Offset wing beats and flash tiny room textures as they turn."
+    },
+    "185": {
+      "volume": "Monsters & Creatures",
+      "chapter": "A farewell census",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "50",
+      "name": "The house guest",
+      "kind": "Keeper · Workshop",
+      "story": "Back at the desk, Nella has left a saucer beneath the lamp. The louse climbs down from your glass and walks straight into it. The saucer holds a single drop of light from a house neither of you owns.",
+      "memory": "I have washed that saucer a thousand times in a kitchen where I was never tall enough.",
+      "play": "Look through the glass at the saucer on your return. The louse folds its wings, the desk goes quiet and the old route remains open.",
+      "reveal": "Watch the louse cross the drop in the saucer. A table rises under the surface with two chairs and the waiting glass.",
+      "model": "Reuse the 7 mm louse on an 11 cm glazed saucer. Close both wings and dim the small amber reflection beneath it."
+    },
+    "511": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A hill at the gate",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "4",
+      "name": "The sleeping bristleback",
+      "kind": "Giant · Burrower",
+      "story": "The lump beyond the clearing is covered in moss and broken branches. It swells as you watch. A giant hedgehog is asleep with its face toward the city, and most of the forest is asleep with it.",
+      "memory": "I know the hollow beside its cheek. On rainy days my whole street used to nap there.",
+      "play": "After reading the solar dial, descend to the Grove. Look past the city ring for a slow swell in the moss. The return passage stays clear.",
+      "reveal": "Back up until the sleeping hill fills the city ring. A tiny door in the moss opens to the sound of a kettle boiling.",
+      "model": "An 18 m curled hedgehog beyond the walkable edge. Lift a moss mantle over its ribs while the real tree roots stay fixed."
+    },
+    "512": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A hill at the gate",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "5",
+      "name": "A forest of needles",
+      "kind": "Anatomy · Armour",
+      "story": "The broken branches come to remarkably tidy points. Each has a brown ring where a year of growth ended. Under the bark the shaft is hollow, just big enough for a small bird to shelter in.",
+      "memory": "Your first height mark is three rings down a quill shed long before you were born.",
+      "play": "Inspect the pale ring on a fallen quill. Follow the matching bands on the hill to find the gap where its shoulder meets its cheek.",
+      "reveal": "Blow across the end of the broken quill. A light comes on, one window at a time, all the way up the hollow shaft.",
+      "model": "A 2.8 m tapered quill with split bark and a hollow core. Scatter three lengths across a rotating shoulder plate."
+    },
+    "513": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A hill at the gate",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "6",
+      "name": "The inward wind",
+      "kind": "Warning · Breath",
+      "story": "First the loose leaves stand on edge. Then they rush up the slope in a bright stream, taking the dust and the little white seed heads with them. The next breath will come the other way.",
+      "memory": "The seeds pull at my hair like the wind on the bus ride home from a school I never attended.",
+      "play": "Duck behind a trunk when the seeds lift. A gust in the open clouds the glass for a moment. The ring is still visible through the dust.",
+      "reveal": "Catch a seed on the glass as the wind draws in. It shows the whole Grove growing inside the animal’s next breath.",
+      "model": "A 6 m fan of leaf cards with two opposing wind paths. Curl fern tips inward before releasing the outward burst."
+    },
+    "514": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A hill at the gate",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "7",
+      "name": "A star on the nose",
+      "kind": "Contact · Reflection",
+      "story": "Something has caught on the animal’s wet nose. A six-pointed speck of light trembles there, brighter each time the eyelids try to open. Perhaps this is what has been troubling its sleep.",
+      "memory": "I closed my eyes under that star each night in the little bedroom painted on a biscuit tin.",
+      "play": "Stand at the shoulder gap and catch the speck in the glass between breaths. Missing the glint brings another gust and another try.",
+      "reveal": "Move the star across the wet muzzle. The nearest nostril becomes a round skylight over a dark field of stars.",
+      "model": "A 1.6 m velvet muzzle with a wet dark tip. Pin a six-ray glint to the moving surface and ease the eyelids shut."
+    },
+    "515": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A hill at the gate",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "8",
+      "name": "A bed of daylight",
+      "kind": "Aftermath · Shelter",
+      "story": "The big animal rolls onto one side and lets out a sigh that goes on for a very long time. All along its belly, flattened ferns uncurl into a strip of warm light. The finch arrives first.",
+      "memory": "You have the ache of a long afternoon spent lying in ferns on a floor you just discovered.",
+      "play": "Return to the city through its ring, then walk back through the arch. Find the patch of upright ferns marking the giant’s new sleeping place.",
+      "reveal": "Lie down among the uncurled ferns. Through the spaces between leaves you can see a whole street napping on the giant’s back.",
+      "model": "A 4 m crescent of flattened fronds. Swap the distant sleeping pose and raise three ranks of foliage on arrival."
+    },
+    "521": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "The roof that drinks",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "10",
+      "name": "The cistern tortoise",
+      "kind": "Giant · Carrier",
+      "story": "The market has four stone piers. At closing time the front pair take a step forward and the rear pair catch up. On a good wet day the whole arcade travels the length of a boot.",
+      "memory": "The shop bells used to ring with each footfall. I miss my Saturday job in the old postcard.",
+      "play": "Sight along the colonnade from the upper landing. Match the moving piers to the feet under the copper roof to find the head end.",
+      "reveal": "Watch a foot come out of the rainwater. In the dry print beneath it a market opens and shuts before the next step.",
+      "model": "A 42 m low tortoise with square stone legs and a copper roof. Shift the distant feet in sequence behind fixed stalls."
+    },
+    "522": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "The roof that drinks",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "11",
+      "name": "A row of little chimneys",
+      "kind": "Anatomy · Armour",
+      "story": "Every plate on the shell ends in a chimney. The baker hangs clean towels over the mouths to test the pressure. Today the third towel is hanging limp while all the rest fly straight up.",
+      "memory": "My towel is still up there. The initials are mine in the alphabet of a country I never knew.",
+      "play": "Inspect the slack towel from the gutter walk. Trace its row of rivets down to a shell clasp stuck behind the baker’s sign.",
+      "reveal": "Drop a thread down the silent chimney. It dangles from the ceiling above you, wet at both ends.",
+      "model": "A 3.5 m shell tile with a square brass vent. Repeat it in rows and give each towel a slack and a billowing pose."
+    },
+    "523": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "The roof that drinks",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "12",
+      "name": "The wash along the spine",
+      "kind": "Warning · Surge",
+      "story": "The tortoise tips its head back and every fish on the weather vane points downhill. A sheet of water takes the shortcut across the roof. The chimneys stand in it like islands.",
+      "memory": "You lift your feet for the wash that swept the shoes off your grandfather as a boy.",
+      "play": "Shelter behind a vent when the vane turns. A wave can wash you to the dry laundry ledge, where a short stair leads up again.",
+      "reveal": "Catch the weather vane’s shadow in a puddle. A school of brass fish leads it under the roof to an upside-down river.",
+      "model": "A 12 m strip of moving water across copper seams. Rotate a fish vane before a shallow foam edge crosses the path."
+    },
+    "524": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "The roof that drinks",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "13",
+      "name": "The baker’s clasp",
+      "kind": "Contact · Repair",
+      "story": "A corner of the sign has slipped under a brass catch. Someone has painted a loaf on the board so round and brown it could almost be a little tortoise itself. The real one is holding its breath.",
+      "memory": "I feel the burn on my wrist from taking that loaf out of the painted oven.",
+      "play": "Between two washes, swing the sign clear and lift the catch. If the next wave comes early, the sign stays clear for the second attempt.",
+      "reveal": "Push the sign past its usual stop. Behind the painted loaf, a warm bakery stretches the entire length of the shell.",
+      "model": "A 90 cm painted oak sign on a single hinge. Lift a spring catch and trigger a short jet from the freed vent."
+    },
+    "525": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "The roof that drinks",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "14",
+      "name": "The long swallow",
+      "kind": "Aftermath · Supply",
+      "story": "You can hear the swallow travel from one end of the street to the other. The third towel rises, the baker takes it in, and water begins to fall in slow even drops at the edge of the stall.",
+      "memory": "That swallow was the sound in the walls of your first flat, forty years before you moved in.",
+      "play": "Carry the tin cup to the restored spout. Catch the sound between two swallows, or wait beneath the awning for the flow to settle again.",
+      "reveal": "Hold the cup against a stone pier while the animal drinks. A staircase of ripples spirals down into its water tank.",
+      "model": "A 1.2 m copper lip with a steady drip loop. Advance a ripple under the shell plates and turn the wet rim pale gold."
+    },
+    "531": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A school of one",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "16",
+      "name": "The blue absentee",
+      "kind": "Giant · Swimmer",
+      "story": "A hill of pale blue skin passes the pool windows. A row of smaller windows shines along its flank, each the size of a classroom. The whale is keeping pace with the last ferry.",
+      "memory": "There’s my old seat in the whale, still empty after all those years of perfect attendance.",
+      "play": "Play the rain call at the landing. From aboard the ferry, watch for the window that moves against the tiled wall to locate the whale.",
+      "reveal": "Press both palms to the pool glass. For one slow breath the nearest whale window opens into the back row of a class.",
+      "model": "A 64 m chalk-blue whale behind the hall glazing. Bend a broad tail on a slow arc and inset twelve warm rectangles."
+    },
+    "532": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A school of one",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "17",
+      "name": "The listening rooms",
+      "kind": "Anatomy · Sense",
+      "story": "The small windows are membranes stretched over hollows in the bone. A tap on the handrail lights the nearest one. Through its amber skin you can make out what looks like a row of empty desks.",
+      "memory": "Your elbows fit the grooves on a desk you can only see through six metres of blue skin.",
+      "play": "Tap the rail at two marked joints and compare the lit hollows. The room that stays dark points to a knot of old swimming ropes.",
+      "reveal": "Knock on the underside of the handrail. Desks turn upside down in the whale and a passage opens between their feet.",
+      "model": "A 3 m arched membrane with fine bone ribs. Pulse an amber light behind a silhouette of desks for each rail strike."
+    },
+    "533": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A school of one",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "18",
+      "name": "Recess at high water",
+      "kind": "Warning · Surge",
+      "story": "The skin draws tight. A whistle builds behind the windows until the tiles sing along. Then the whale turns and the wave from its tail runs all the way up the steps to the head teacher’s door.",
+      "memory": "I still count the steps the wave climbed on a day the head teacher swore the pool was dry.",
+      "play": "Watch the membranes flatten. Take shelter in the ferry cabin before the turn. A missed cue costs a circuit of the swimming hall.",
+      "reveal": "Follow the line of foam up the last dry step. A schoolyard full of skipping ropes floats just above the head teacher’s door.",
+      "model": "An 8 m fluke in pale rubbery skin. Offset the wake behind the tail and lift a stripe of foam up six tiled steps."
+    },
+    "534": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A school of one",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "19",
+      "name": "The lane rope",
+      "kind": "Contact · Release",
+      "story": "A necklace of red and white floats has tangled round the dark window. Each turn of the whale draws it tighter. One end of the rope still leads to a little wheel on the dry side of the pool.",
+      "memory": "You know the wet rope burn from a sports day that was rained off before the first race.",
+      "play": "At the next dock, turn the wheel toward the water to pay out slack. Stop when the floats separate. The wheel locks before the rope can catch.",
+      "reveal": "Pass the lens through a loop of slack rope. The coloured floats mark a swimming lane running straight up into the clouds.",
+      "model": "A 5 m loop of cork floats on wet blue cord. Unwind a steel reel and move the loop off the membrane along a spline."
+    },
+    "535": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A school of one",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "20",
+      "name": "The thirteenth window",
+      "kind": "Aftermath · Passage",
+      "story": "The freed hollow lights from within. For a moment the glass of the pool and the skin of the whale are exactly aligned. A school desk with a white slate on it stands just beyond both.",
+      "memory": "You used to sit beside me in the thirteenth window of a hall that only had twelve.",
+      "play": "Look through the lit arch to identify the desk by its chipped foot. Find the matching desk above the tide for the name on the slate.",
+      "reveal": "Cover the thirteenth window with your hand. Its light pours out from under the far desk and sketches a door on the floor.",
+      "model": "A 2.5 m patch of amber light crossing two panes. Align a chipped desk silhouette and let it drift out of register."
+    },
+    "541": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A mile of sleep",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "22",
+      "name": "The mileworm",
+      "kind": "Giant · Burrower",
+      "story": "The road has gone to sleep halfway over the hill. A row of green folds bulges along the verge. Between the folds, hundreds of tiny boots stand in tidy pairs on the grass.",
+      "memory": "I know which boot squeaks. It used to give away the road when it came in after bedtime.",
+      "play": "Follow the pairs of feet up the verge. Their toes all point toward the head, even where the roadway disappears under pear blossom.",
+      "reveal": "Stand between matching boot prints on the verge. Deep below the grass, hundreds of tiny feet cross a wooden bridge.",
+      "model": "A 90 m caterpillar with moss-green ribs and warm portholes. Offset adjacent segments along the road in a sleep loop."
+    },
+    "542": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A mile of sleep",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "23",
+      "name": "The two feelers",
+      "kind": "Anatomy · Sense",
+      "story": "Each feeler wears a small brass bell for a cap. One is dull with pollen. The other has been polished by the wings of a thousand moths, and a narrow line of writing runs round its edge.",
+      "memory": "The sound of both bells puts you back in the pram of a child in a faded orchard photograph.",
+      "play": "Use the glass from the stone stile to read the polished rim. Compare the letters with the slate before choosing a rope on the hill.",
+      "reveal": "Shade one brass cap at a time. The shadow of the other opens like a trapdoor onto a belfry under the earth.",
+      "model": "Two 4 m flexible green feelers with brass caps. Sway them out of phase and carve the name into a close view of the rim."
+    },
+    "543": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A mile of sleep",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "24",
+      "name": "A shiver of cobbles",
+      "kind": "Warning · Tremor",
+      "story": "A pear falls on the road. The first two rows of cobbles rise, settle and lift the next two rows in turn. The shiver moves uphill faster than a person can walk and slower than a hare can run.",
+      "memory": "The shiver under my heel is the first loose stone on the way to a home I never had.",
+      "play": "Step into the grass when the first row lifts. If the shiver reaches you, it bumps you to the nearest verge without losing the name.",
+      "reveal": "Roll a fallen pear into the advancing ripple. The road folds neatly around it to make a tunnel lined with blossoms.",
+      "model": "A 1.6 m row of striped sleepers beside green ribs. Pass a raised band up the road and shake loose three pears."
+    },
+    "544": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A mile of sleep",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "25",
+      "name": "The call uphill",
+      "kind": "Contact · Resonance",
+      "story": "The bell rope is braided from the same red ribbons that hang on the trees. Under your fingers a little pulse runs along the braid. The animal seems to be asking a question with its whole body.",
+      "memory": "My palms remember the braid from the year I rang in spring before anyone planted pears.",
+      "play": "Pull the rope matching the name, then let the note decay. A wrong bell shakes down fruit and starts another shiver. Try again from the grass.",
+      "reveal": "Wind the slack braid around the glass. Inside the knot an orchard road winds round and round a hill no larger than a seed.",
+      "model": "A 3 m ribbon braid with a polished handhold. Tension the rope and send a travelling crease toward the matching bell."
+    },
+    "545": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A mile of sleep",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "26",
+      "name": "The first stride",
+      "kind": "Aftermath · Passage",
+      "story": "The little boots begin to move. A strip of grass at the crest rolls back like a quilt, uncovering a flight of steps and the brass edge of a railway platform. The road has remembered its job.",
+      "memory": "You can find the steps with your eyes shut. They came up under your bed every school morning.",
+      "play": "Wait at the crest for the last pair of feet to plant. Take the uncovered steps to the platform. The stair remains open on return.",
+      "reveal": "Turn back from the first platform step. The rolled turf has become a little station with roots growing out of its ceiling.",
+      "model": "A 6 m turf flap above a fixed stone stair. Roll the turf around a hidden axle and settle the feet in a planted pose."
+    },
+    "551": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A train on stilts",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "28",
+      "name": "The salt walker",
+      "kind": "Giant · Carrier",
+      "story": "There is a black leg on either side of the carriage. Far overhead a heron has picked up the train in a sling and is carrying it over the salt flats with the care of a bird moving an egg.",
+      "memory": "You miss the sway of the compartment your mother had to herself before she knew about you.",
+      "play": "From the crooked vestibule, look up as the train leans. Follow the taut cables to the breast of the bird and find the loose strand.",
+      "reveal": "Place your cheek against the sloping window. Below the heron’s feet a second train runs through the clear salt.",
+      "model": "A 110 m black heron with a long leather sling. Offset the exterior stride against the train’s fixed interior floor."
+    },
+    "552": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A train on stilts",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "29",
+      "name": "Knots of salt",
+      "kind": "Anatomy · Joint",
+      "story": "Salt has gathered in white knots around the knees. Each time a leg bends, a little avalanche rattles down the side of the carriage. Between the crystals you can see a thin yellow tendon working.",
+      "memory": "I still taste the salt that fell from a knee into my tea on a line that was never laid.",
+      "play": "Look through the low window and count the bends between showers. The stiff knee skips a beat just before the carriage rolls.",
+      "reveal": "Catch one falling crystal on the sill. Its six faces show the same joint from six different carriages.",
+      "model": "A 7 m knuckle of dark horn with a taut yellow cord. Hinge it in two beats and shed a cascade of salt on the second."
+    },
+    "553": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A train on stilts",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "30",
+      "name": "When the lamps lean",
+      "kind": "Warning · Tilt",
+      "story": "A reading lamp swings out into the aisle. The lamps behind it follow one after another, like a row of heads turning to see who came in. At the far end the baggage starts to slide.",
+      "memory": "The lamps lean. I reach for a suitcase that went missing two generations before I packed it.",
+      "play": "Cross one bay as each lamp swings back toward the wall. If a suitcase blocks the aisle, wait for the return swing to clear it.",
+      "reveal": "Hold a lamp still as the carriage tilts. Its circle of light stays level and opens onto a corridor beneath the carpet.",
+      "model": "A 2.2 m repeating berth bay with a pendulum lamp. Slide a leather case on a short rail and stop it at the brass trim."
+    },
+    "554": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A train on stilts",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "31",
+      "name": "The lightest passenger",
+      "kind": "Contact · Balance",
+      "story": "The loose strand ends at a hook above the empty place in the dining car. The napkin there rises and falls. Anything heavier than a folded breath pulls the whole sling out of true.",
+      "memory": "You make room by habit for the sister whose name your parents folded back into a drawer.",
+      "play": "Hang your bag on the hook and sit opposite the empty seat. If a parcel weighs down the cushion, lift it to bring the lamps upright.",
+      "reveal": "Lift the corner of the breathing napkin. There is a place set for you high above the train, between the bird’s wings.",
+      "model": "A 14 cm brass hook set into walnut with a cable through the roof. Tension the strand and level the hanging lamps."
+    },
+    "555": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "A train on stilts",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "32",
+      "name": "A feather at the pier",
+      "kind": "Aftermath · Passage",
+      "story": "At the end of the salt the heron kneels. A feather slides down between two carriages and comes to rest on the pier. Its black vanes part around the footprints of the first passengers.",
+      "memory": "My first trip to the sea ended on that feather. The sea was still a pencil line then.",
+      "play": "Collect the ticket home at the press before leaving the carriage. Walk the length of the feather to the water once the bird kneels.",
+      "reveal": "Walk to the hollow end of the fallen feather. A brass luggage lift descends inside the shaft all the way to the pier.",
+      "model": "A 9 m flight feather with an ivory shaft. Settle it against a fixed pier and fan soft black barbs away from footsteps."
+    },
+    "561": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "When the sea turns over",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "34",
+      "name": "The broad atlas",
+      "kind": "Giant · Swimmer",
+      "story": "A white line lifts from the horizon, high enough for blue water to show underneath. The two islands rise with it. A manta the size of a harbour has decided to turn over in its sleep.",
+      "memory": "I spent whole summers crossing from one wing to the other in the atlas under my pillow.",
+      "play": "From the ticket boat, watch the islands rise together. Steer toward the crease between them where the water barely moves.",
+      "reveal": "Turn the bow across the crease between islands. For a moment the sea hangs on either side of a dry road.",
+      "model": "A 150 m white manta folded into wide pleats. Mirror two wing rigs with island silhouettes anchored to their outer ridges."
+    },
+    "562": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "When the sea turns over",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "35",
+      "name": "Ink on the underside",
+      "kind": "Anatomy · Marking",
+      "story": "Below the white folds lies a deep blue belly. Cartographers have drawn tiny stars across it. When the sea lies still, those stars hang under the boat and show the sailor a second sky.",
+      "memory": "You know which star the ferryman used on the nights before the sea had a surface.",
+      "play": "Look down through the punched window in the bow. Align the brightest star with the mast of the drowned lighthouse to find the channel.",
+      "reveal": "Block out a star with the tip of your finger. A lighthouse beam shoots up through the belly to fill the missing point.",
+      "model": "A 20 m patch of blue paper with pinhole stars. Scroll its reflected image beneath a fixed opening in the boat."
+    },
+    "563": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "When the sea turns over",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "36",
+      "name": "The lifted corner",
+      "kind": "Warning · Tilt",
+      "story": "Before the turn, one white corner curls up like the edge of a letter held over a flame. Water drains off in thin ropes. A boat caught on the wrong fold can travel a very long way backward.",
+      "memory": "That lifted corner smells of the letter I read every day until the day it was written.",
+      "play": "When the corner curls, slip behind the nearest paper rib. Missing shelter returns the boat to the last red jetty with its folds intact.",
+      "reveal": "Slide the boat into the curl before it falls. Inside is a still lagoon with the horizon rolled up like a scroll.",
+      "model": "A 14 m curling sheet on four hinged folds. Trail tapered water ribbons and set a broad moving shadow over the hull."
+    },
+    "564": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "When the sea turns over",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "37",
+      "name": "An anchor of thread",
+      "kind": "Contact · Balance",
+      "story": "A red thread runs from the lighthouse steps to a puncture in the wing. At every turn the puncture lengthens by the width of a hair. The thread would sit just as well around a stone.",
+      "memory": "Your thumb fits the groove in the cleat where an older version of you tied up for winter.",
+      "play": "Take the tension on the jetty cleat before easing the loop out of the wing. A loose line slips back to the step for another attempt.",
+      "reveal": "Pull gently on the red line from the cleat. A loose stitch opens in the jetty and shows the far side of the world.",
+      "model": "A 6 m red thread on a smooth path between paper and stone. Slide a loop to the cleat and close a narrow slit in the wing."
+    },
+    "565": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "When the sea turns over",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "38",
+      "name": "The harbour in a palm",
+      "kind": "Aftermath · Shelter",
+      "story": "The animal cups its wing beneath the lighthouse. Waves break on the outer fold, but inside the little harbour even the reflection of the lamp stands straight. There is time to work now.",
+      "memory": "I can hear spoons in the lighthouse kitchen. It was only ever a sketch on a chart.",
+      "play": "Lower the rescued lamp into the ticket boat in sheltered water. Sail out through the gap by the tail when the wing opens again.",
+      "reveal": "Dip the boat’s prow into the lamp’s reflection. The little harbour tips upright into an arch you can sail under.",
+      "model": "A 12 m concave paper bay. Flatten the water inside its rim and hinge the tail away from a narrow exit."
+    },
+    "571": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "Winter walks home",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "40",
+      "name": "The eaves stag",
+      "kind": "Giant · Carrier",
+      "story": "At first there are only the roofs hanging down and the white trunks rising between them. Then the trunks turn together. A stag is walking past with a whole neighbourhood caught in its antlers.",
+      "memory": "I know the route the stag took before the houses came. I waited at one of their windows.",
+      "play": "Stand near the ash tram stop and watch the roofs sway. Find the branch carrying the only house without a light in its window.",
+      "reveal": "Take three steps backward along the tram line. The stag’s tracks meet overhead, enclosing a tunnel of warm windows.",
+      "model": "A 76 m ivory stag with a broad crown of antlers. Attach inverted house shells to fork joints above the tram line."
+    },
+    "572": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "Winter walks home",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "41",
+      "name": "A street in the tines",
+      "kind": "Anatomy · Shelter",
+      "story": "The antlers grow around the houses in smooth ivory hooks. Under each hook is a soft patch of velvet where a doorbell would sit. Even through the snow you can feel the warmth coming off it.",
+      "memory": "You rub the velvet for luck as you did on the front step of your grandmother’s dream.",
+      "play": "Hold the lamp near a velvet pad on the low tine. Look for the matching patch of thaw on the branch that carries the dark house.",
+      "reveal": "Trace the thaw around the hook with a fingertip. A staircase grows through the velvet to a house inside the antler.",
+      "model": "A 2 m ivory hook padded with russet velvet. Blend a wet patch across a paired branch as the lamp draws near."
+    },
+    "573": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "Winter walks home",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "42",
+      "name": "The upward storm",
+      "kind": "Warning · Breath",
+      "story": "The stag exhales. Snow lifts off its back, runs uphill along the neck and disappears into the gardens overhead. A moment later the loose objects from those gardens begin to come down.",
+      "memory": "I catch a whiff of geraniums from a flowerpot I broke in next winter’s storm.",
+      "play": "Move beneath the tram canopy when the snow rises. Wait for the last flowerpot to land before crossing the open yard to the muzzle.",
+      "reveal": "Catch the last flowerpot before it breaks. A snowy garden falls upward out of the soil and settles under the tram roof.",
+      "model": "A 10 m rising plume of white flakes. Time three falling clay pots to the end of the breath and break them into snow."
+    },
+    "574": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "Winter walks home",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "43",
+      "name": "A breath on the wick",
+      "kind": "Contact · Resonance",
+      "story": "A tiny flame leans one way and then the other against the lamp glass. The stag bends to smell the warm brass. A cold ring of condensation creeps up the handle toward your fingers.",
+      "memory": "Your hand still carries a warm ring from the day the stag mistook you for a lamp.",
+      "play": "Raise the lamp as the flame leans toward the stag. Hold still until the antlers settle against the landing. A flinch restarts the bow.",
+      "reveal": "Breathe on the cold ring of the lamp handle. Through the mist a white road runs down the stag’s nose to its heart.",
+      "model": "A 4 m soft muzzle with damp nostrils. Lower the neck on a broad arc and freeze the houses in their landing pose."
+    },
+    "575": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "Winter walks home",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "44",
+      "name": "The house within reach",
+      "kind": "Aftermath · Passage",
+      "story": "In the silence after the bow a knocker touches its door three times. The dark window stands level with the pantry. Inside, a line of pencil marks climbs the frame of an ordinary doorway.",
+      "memory": "My height is there in pencil, measured every autumn while the house was empty.",
+      "play": "Seat the lamp in the cold socket and look for the height marks. The stag stays at the landing until you have entered the warm room.",
+      "reveal": "Trace the highest pencil mark onto the glass. A second landing slides out of the frame at the height of a child.",
+      "model": "A 0.9 m square sash set in a snowy façade. Match the static landing frame to the swaying shell and warm the interior light."
+    },
+    "581": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "The keeper of morning",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "46",
+      "name": "The morning cat",
+      "kind": "Giant · Watcher",
+      "story": "A tortoiseshell cat walks across the glass ceiling. Through the clear patches of its coat you can see the sky getting ready for dawn. Each dark patch takes a little of the night along with it.",
+      "memory": "The cat steps over you and suddenly you miss the old city beneath its left paw.",
+      "play": "From the garden path, follow the gaps of sky between the dark patches. One clear stripe runs all the way to the porch of the house.",
+      "reveal": "Let a dark patch pass over the gap between two trees. The garden drops away beneath a city carried in the cat’s coat.",
+      "model": "A 48 m cat with mottled smoke and amber glass fur. Walk it across a canopy grid and sweep patchy light over the garden."
+    },
+    "582": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "The keeper of morning",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "47",
+      "name": "Pads of honey",
+      "kind": "Anatomy · Sense",
+      "story": "Every paw has a small sunrise pressed into the largest pad. When the cat puts its weight on the roof, the sunrise flattens into a pool of honey. The whole garden can see itself in it.",
+      "memory": "I have eaten toast in that pool of gold at a kitchen table sold before I was born.",
+      "play": "Inspect a gold pool through the glass before the paw lifts. The reflection shows which side of the house catches the first light.",
+      "reveal": "Touch your reflection under the pad. It pulls up a square of sunlight to show you the kitchen underneath.",
+      "model": "A 5 m cluster of translucent paw pads. Flatten the centre pad on contact and spread a gold reflection across the pane."
+    },
+    "583": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "The keeper of morning",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "48",
+      "name": "The long blink",
+      "kind": "Warning · Eclipse",
+      "story": "One enormous eye comes down to the roof. The pupil widens until the last window turns black. You can still hear the familiar tap of the latch and the soft rattling of cups in the kitchen.",
+      "memory": "You listen for the cups in the dark. It was your turn to wash up the year nobody lived here.",
+      "play": "Stay by the tapping latch through the blink. If you wander into the dark, a line of warm prints leads you back when the eye opens.",
+      "reveal": "Close one eye as the cat closes its own. The bright paw prints become a spiral stair through the dark above the house.",
+      "model": "A 6 m green iris with a widening slit. Lower a curved lid over the roof and fade the garden to a trail of prints."
+    },
+    "584": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "The keeper of morning",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "49",
+      "name": "Permission to pass",
+      "kind": "Contact · Reflection",
+      "story": "A scratched patch of glass catches a bright spot from the viewing lens. The cat pins it down with one paw. For a moment you and this enormous animal are playing the oldest game in the house.",
+      "memory": "I still know the game the cat and I invented on opposite sides of the sky.",
+      "play": "Draw the spot from the window to the empty garden bench. When the cat follows it, approach the pane. If it looks away, catch the sun again.",
+      "reveal": "Keep the bright spot on the bench a moment longer. Between two slats the whole garden is playing out in miniature.",
+      "model": "A 24 cm moving caustic on wood and glass. Track it with both eyes and plant the paw clear of the window frame."
+    },
+    "585": {
+      "volume": "Beasts & Behemoths",
+      "chapter": "The keeper of morning",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "50",
+      "name": "A place left warm",
+      "kind": "Aftermath · Shelter",
+      "story": "You give the light back. Far above the house the cat makes one turn and lies down in a patch of morning exactly its own size. For the first time you can hear a purr through the floor of the city.",
+      "memory": "The purr under my feet is the sound I grew up with in the city on the other side of sleep.",
+      "play": "Return through the garden passage to the workshop. Look at the sun on the desk to hear the last low purr. The glass still shows the way up.",
+      "reveal": "Rest the lens flat on the desk as the purr fades. The ceiling rises until the sleeping cat is a constellation.",
+      "model": "A 30 m curled sleeping pose with a slow tail tip. Pair its breathing with a 40 cm pool of gold on the workshop desk."
+    },
+    "611": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Under the brass rim",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "4",
+      "name": "Pip, the rim dragon",
+      "kind": "Dragon · Jeweller",
+      "story": "Her chin is dusted with green filings. She looks first at your hand and then at the round print on the desk where the glass used to sit. In the black centre of her eye the little print becomes a ring.",
+      "memory": "The dust on Pip’s chin smells of the first day I went to work for a woman I met today.",
+      "play": "Equip the viewing glass at the desk. Look down at the tracing to see Pip peering over the rim. She hides when the bright lamp fills the lens.",
+      "reveal": "Roll the lens a quarter turn under Pip’s chin. In her eye the ring on the desk opens into a tiny round courtyard.",
+      "model": "A 7 cm emerald gecko with gold eyelids and a blunt snout. Turn the head in two short movements toward the desk."
+    },
+    "612": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Under the brass rim",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "5",
+      "name": "A pair of daylight wings",
+      "kind": "Anatomy · Light",
+      "story": "Every vein in Pip’s wings is a fine wire of gold. Under the trees one wing shines green and the other pink. She folds them together to see what colour the afternoon would make.",
+      "memory": "You know the pink between those wings from a summer seen through another child’s eyelids.",
+      "play": "Pause beneath the ferns and turn toward the brighter gap between trunks. The small wings overlap when the high gate comes into view.",
+      "reveal": "Stand where the two wing shadows cross. Beneath the ferns a pink roof lifts off to reveal a green workshop.",
+      "model": "A 6 cm span of thin glassy membrane on branching gold wires. Layer two tinted wing planes with offset hinges."
+    },
+    "613": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Under the brass rim",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "6",
+      "name": "The colour of a return",
+      "kind": "Bargain · Light",
+      "story": "Pip can tell a hundred shades of lamplight apart. She has never seen a sun that comes into the world only when a traveller goes back for it. She offers her best piece of metal for a look.",
+      "memory": "Once, before I had a body to cast a shadow, we stood together in this second sun.",
+      "play": "Visit the Orrery, descend and ascend again. Read the solar dial with the glass equipped. On a later visit the same sun still honours the bargain.",
+      "reveal": "Offer Pip the reflection of the sun upside down. A stair made of crescent moons rises from the base of the dial.",
+      "model": "Pose the 7 cm dragon upright on the lens. Reflect the turning solar disc across both eyes and lift the tail in stages."
+    },
+    "614": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Under the brass rim",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "7",
+      "name": "A curl of copper",
+      "kind": "Treasure · Token",
+      "story": "This is the first shaving from Nella’s smallest lathe. Curled toward you it looks like a sun. Turn it around and there is a staircase leading down into the middle of a very small room.",
+      "memory": "My finger curls the shaving just as it did when the lathe was new, three lifetimes ago.",
+      "play": "Tilt the curl over the tracing at the desk after seeing the sun. Its shadow outlines the lower edge of the workshop window that opens on rain.",
+      "reveal": "Set the copper spiral on its edge and follow the curve inward. Every turn has a landing with a door to the rain.",
+      "model": "A 21 mm strip of red copper curled through two turns. Rotate on its long axis and sharpen the spiral shadow at alignment."
+    },
+    "615": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Under the brass rim",
+      "stage": "First light",
+      "tower band": "City · +1–2",
+      "stage outcome": "sun_seen",
+      "page": "8",
+      "name": "The nest in the bevel",
+      "kind": "Roost · Workshop",
+      "story": "Pip sleeps in a hollow in the brass mount, with one foot outside to test the weather. On wet mornings she nudges the shaving under her chin and dreams of a roof full of small silver hammers.",
+      "memory": "You used to tuck that foot back in each night when the workshop was only a plan.",
+      "play": "Set the curl beside the mount before entering the rain stair. Revisit the desk to find Pip asleep and the window route still available.",
+      "reveal": "Slip a blade of grass under Pip’s foot. The bevel uncurls into a narrow garden path running round the glass.",
+      "model": "A 9 cm inset brass mount lined with green felt. Fit the copper curl beneath the jaw and loop one tiny foot twitch."
+    },
+    "621": {
+      "volume": "Dragons & Treasures",
+      "chapter": "A throat full of rain",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "10",
+      "name": "Cress, the spout dragon",
+      "kind": "Dragon · Weather",
+      "story": "The end of his long bronze nose is square, exactly like the gutter beside it. Only the moustache gives him away. Each time a drop lands on one curled hair the other springs straight out.",
+      "memory": "I hear him sneeze in the rain on the roof of the market we never got round to building.",
+      "play": "Compare the two spouts from the sheltered stall. Touch the one with the twitching whisker between sneezes to wake Cress gently.",
+      "reveal": "Hold the cup beneath the square muzzle. Through the water you can see a staircase inside the dragon’s hollow nose.",
+      "model": "A 2.8 m bronze dragon with a hollow square muzzle. Flex two copper whiskers and send droplets upward on the sneeze."
+    },
+    "622": {
+      "volume": "Dragons & Treasures",
+      "chapter": "A throat full of rain",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "11",
+      "name": "The folded weather",
+      "kind": "Anatomy · Sound",
+      "story": "Cress has the ribs of an umbrella and the skin of a plum. The rain plays a different note in every pleat. When he closes his wings against his sides the market loses half its music.",
+      "memory": "My fingertips pick out the lullaby on his wing. I grew up in a house with no rain.",
+      "play": "Listen along the wing or watch the pleats quiver. Find the single panel that shakes in silence and trace it back to the bent rib.",
+      "reveal": "Push the silent pleat apart with the towel. A row of shops is trading in dry weather between the ribs.",
+      "model": "Two 1.8 m fans in translucent plum silk. Flex six brass spars per wing and damp the vibration along one broken seam."
+    },
+    "623": {
+      "volume": "Dragons & Treasures",
+      "chapter": "A throat full of rain",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "12",
+      "name": "A little peace and quiet",
+      "kind": "Bargain · Sound",
+      "story": "The bent rib points straight at a silver thimble. A storm the size of a walnut is trying to get out from under it. Cress would trade all that thunder for the soft rain on a wool sleeve.",
+      "memory": "You know how to hush a storm with a towel from the summer you spent inside a thimble.",
+      "play": "Hold a folded towel against the thimble while he lifts his claw. Pulling away too soon lets the thunder rattle back under the rim.",
+      "reveal": "Lean into the quiet under the lifted claw. A miniature town sits perfectly still in the eye of the walnut storm.",
+      "model": "Set the 2.8 m dragon in a low crouch. Lift one claw in time with a violet flash and darken the towel as it gets wet."
+    },
+    "624": {
+      "volume": "Dragons & Treasures",
+      "chapter": "A throat full of rain",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "13",
+      "name": "The thunder thimble",
+      "kind": "Treasure · Vessel",
+      "story": "A bright zigzag runs down the silver side. Put an ear against the dents and you can hear all the storms the market has slept through. One is still rolling away over the hills.",
+      "memory": "The dents fit my mother’s fingers when she was little and I was old enough to help her sew.",
+      "play": "Invert the thimble beside the tin cup to draw off the loudest note. Collect the remaining soft rain at the spout once the rim stops shaking.",
+      "reveal": "Turn the zigzag away from the sky. Lightning flashes under the silver dome, lighting a road over distant hills.",
+      "model": "A 12 cm hammered silver thimble with a gold inlay. Rock on the rim and pass a cool flash down the zigzag."
+    },
+    "625": {
+      "volume": "Dragons & Treasures",
+      "chapter": "A throat full of rain",
+      "stage": "The rain arcade",
+      "tower band": "+3–12",
+      "stage outcome": "rain_caught",
+      "page": "14",
+      "name": "A bed in the eaves",
+      "kind": "Roost · Arcade",
+      "story": "In the dry angle of two gutters there is a nest of wool and fallen violet flowers. Cress has tucked his nose under the last good fold of his wing. A tiny silver roof stands over his head.",
+      "memory": "I know the dry side of the gutter where I slept through the flood that spared our town.",
+      "play": "Leave the thimble over the nest and carry the rain cup to the school spout. A tap on the lower gutter calls Cress if the cup needs refilling.",
+      "reveal": "Peer past the last violet in the gutter. An old wooden bed is floating down a canal between the roof tiles.",
+      "model": "A 1.6 m niche of oxidised brass and wet moss. Tuck the folded body into a coil and drip from one violet petal."
+    },
+    "631": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The collector of names",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "16",
+      "name": "Iona of the deep end",
+      "kind": "Dragon · Archivist",
+      "story": "Long after the class has gone home, Iona swims the lanes counting heads. Her nose breaks the surface beside each empty hook. Sometimes she comes up with a bubble the size of a child’s face.",
+      "memory": "Iona counts you twice. Once for the visit, once for the life you might have spent here.",
+      "play": "After the ferry lands, look down the line of hooks. Tap the one under the largest bubble to draw Iona to the shallow steps.",
+      "reveal": "Touch the largest bubble with the rim of the glass. Inside, a teacher opens the door of a classroom filled with sky.",
+      "model": "A 5 m cobalt swimmer with a narrow pearl face. Roll the snout through the surface and release a wobbling clear bubble."
+    },
+    "632": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The collector of names",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "17",
+      "name": "Gills of foolscap",
+      "kind": "Anatomy · Script",
+      "story": "The fins behind her ears have the pale blue ruling of an exercise book. When the water runs through them a line of gold handwriting appears. It is all the same name, practised again and again.",
+      "memory": "I miss the scratch of a nib on the page that grew behind her ear before there was paper.",
+      "play": "Shade the water with the glass to see the direction of the strokes. Trace the first curve from its heavy end to learn the shape of the initial.",
+      "reveal": "Read down the blue rules instead of across. Between two strokes is a narrow school corridor with wet footprints.",
+      "model": "A 45 cm fan of vellum gills with thin blue lines. Splay the rays on each breath and reveal a wash of golden script."
+    },
+    "633": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The collector of names",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "18",
+      "name": "One shoe full of chalk",
+      "kind": "Bargain · Proof",
+      "story": "Iona has forgotten which button belongs to which coat. She remembers that the smallest coat smelled of chalk, and that its owner kept a pencil shaving in the toe of a shoe for luck.",
+      "memory": "You still feel the curl of wood under your toe from a shoe that never came in your size.",
+      "play": "Show the chalky shoe from the cloakroom at the steps. Offering the waterlogged one earns a spray of bubbles and a chance to exchange it.",
+      "reveal": "Tip the chalk out onto a dry step. It settles into the floor plan of a house, and lit windows rise from the lines.",
+      "model": "Curve the 5 m body around a submerged rail. Nudge an 18 cm leather shoe with the nose and lift a puff of chalk."
+    },
+    "634": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The collector of names",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "19",
+      "name": "The mother-of-pearl button",
+      "kind": "Treasure · Token",
+      "story": "Four holes in the button make a little window. A thread still runs through two of them. On the back, beneath the rainbow surface of the shell, a child has scratched the shape of a desk.",
+      "memory": "For a second the button frames my desk on the day my empty uniform won the spelling prize.",
+      "play": "Hold the button over the chalk marks in the vault. The open holes isolate two halves of the first letter. Finish the word to find the desk.",
+      "reveal": "Thread a loose fibre through an empty hole. On the other side it becomes a ferry rope as thick as your wrist.",
+      "model": "A 38 mm shell disc with a brass edge and crossed linen thread. Catch a moving rainbow highlight over the scratched back."
+    },
+    "635": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The collector of names",
+      "stage": "A drowned school",
+      "tower band": "+13–32",
+      "stage outcome": "name_read",
+      "page": "20",
+      "name": "The lost property room",
+      "kind": "Roost · School",
+      "story": "Behind the lowest row of lockers the dragon has arranged a whole night sky in buttons. One gap remains. It has the exact outline of the mother-of-pearl disc resting in your palm.",
+      "memory": "My hands arrange the stars in the order I learnt them under a sky that never was.",
+      "play": "Read the name on the slate, then fit the button in its gap. A line of lit buttons leads back to the orchard stile. Keep the slate with you.",
+      "reveal": "Close the locker slowly. The last sliver of light widens into a starry lane between two banks of sleeping coats.",
+      "model": "A 2.4 m submerged cabinet with rows of varied buttons. Snap the pearl disc into place and chase light toward the exit."
+    },
+    "641": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Honey for a bell",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "22",
+      "name": "Medlar, the pear keeper",
+      "kind": "Dragon · Gardener",
+      "story": "She has a pear for a belly and a crown of wax above her eyes. The crown is full of little hexagonal rooms. A bee leans out of one of them, looks both ways and goes back to bed.",
+      "memory": "That bee has slept in my old room since the orchard was small enough to keep in a jar.",
+      "play": "Hold the slate where Medlar can smell the chalk. Her crown tilts toward the row of trees that carries the first sound of the name.",
+      "reveal": "Bring the glass close to the occupied cell in Medlar’s crown. The bee opens a shutter above a street of yellow rooms.",
+      "model": "A 1.4 m pear-bellied dragon with a honeycomb crest. Tilt the cream muzzle and animate one bee at the open cells."
+    },
+    "642": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Honey for a bell",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "23",
+      "name": "A sleeve of velvet",
+      "kind": "Anatomy · Sound",
+      "story": "A broad wing comes down around you. Every hair on the purple velvet points toward the dragon’s heart. Inside that hush you can hear a drop of honey sliding down the stem of a flower.",
+      "memory": "I know the sound my father made testing the bells in a town he only ever pointed to on a map.",
+      "play": "Move under the wing when the hill bells ring together. Compare the note left in the hush to the faint hum coming from the inscribed slate.",
+      "reveal": "Brush the velvet against the grain. A bright aisle parts in the hairs and leads to a little bell on a distant hill.",
+      "model": "A 1.3 m velvet wing with layered plum vanes. Lower the leading edge around the listener and soften distant sound."
+    },
+    "643": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Honey for a bell",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "24",
+      "name": "A promise in blossom",
+      "kind": "Bargain · Shelter",
+      "story": "A gust has loosened the nest at the end of Medlar’s branch. She keeps one claw on the woven grass and the other on a tiny gold bell. There is no hand left to save the last egg.",
+      "memory": "The ribbon goes twice round your wrist. You learnt that knot the spring before your birth.",
+      "play": "Loop a loose red ribbon under the nest. Leave room for the branch to bend. A tight knot makes the egg rock until you ease the ribbon.",
+      "reveal": "Tuck the spare end of the ribbon into the nest. A red bridge grows from the woven grass to a door inside the branch.",
+      "model": "Balance the 1.4 m dragon across a mossy fork. Rock a 19 cm straw nest about its support and settle it as the ribbon takes weight."
+    },
+    "644": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Honey for a bell",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "25",
+      "name": "The honey clapper",
+      "kind": "Treasure · Instrument",
+      "story": "A bead of amber hangs in the mouth of a flower-shaped bell. In bright weather it gives a clear, high note. In the mist the bead swells and the sound grows round enough to hold in your mouth.",
+      "memory": "A sweet note sticks to my teeth like the honey I stole from a bell in an unwritten story.",
+      "play": "Swing the bell beside the named bronze. The bead glows when the two notes agree. Wait for it to cool before trying another bell.",
+      "reveal": "Swing the clapper toward the sun. In the amber bead a warm afternoon rolls down the slope of a second orchard.",
+      "model": "A 17 cm fluted gold bell with a translucent amber clapper. Swing from a ring and warm the bead on a matched note."
+    },
+    "645": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Honey for a bell",
+      "stage": "The bell orchard",
+      "tower band": "+33–64",
+      "stage outcome": "road_awake",
+      "page": "26",
+      "name": "The hollow pear",
+      "kind": "Roost · Orchard",
+      "story": "The tree has grown a room inside its largest fruit. A small red ribbon crosses the door. When the road stirs, the whole room rocks gently and the bee in the crown begins to snore.",
+      "memory": "You can see the mark the door made each spring against your bed inside the pear.",
+      "play": "Ring the named bell to wake the road. Hang the small bell at the fruit door so Medlar can hear you pass on the way to the platform.",
+      "reveal": "Pull the ribbon door half shut. Through the gap you see the same pear hanging outside an upstairs window.",
+      "model": "A 2.1 m hollow pear with a freckled rind and a cutaway door. Sway it on a stout stem and let the gold bell lag behind."
+    },
+    "651": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The passenger in silver",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "28",
+      "name": "Silas of the sleeper",
+      "kind": "Dragon · Archivist",
+      "story": "From the end of the carriage his silver mane looks like steam blowing in through a window. Then two blue eyes open and a long strip of punched tickets feels its way along the wall toward you.",
+      "memory": "One silver whisker carries my first ticket home from a station the railway never reached.",
+      "play": "Touch the strip where it crosses the brass handrail. Wait for Silas to turn his head and reveal the number tucked behind his ear.",
+      "reveal": "Count the gaps in Silas’s whisker from the tip. At the fifth, a platform slides out of the woodwork behind his ear.",
+      "model": "A 3.6 m silver dragon with two blue eyes. Trail 1.2 m perforated paper whiskers along the corridor wall."
+    },
+    "652": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The passenger in silver",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "29",
+      "name": "Luggage scales",
+      "kind": "Anatomy · Script",
+      "story": "The scales along his neck overlap like the corners of travelling trunks. Under each is a paper label. Lift one with a fingertip and the smell of a place you have never been rushes out.",
+      "memory": "A whiff of salt and I am back in the seaside hotel on the label of an old suitcase.",
+      "play": "Find the scale with the number from his ear. Lift it to reveal the scent mark of salt on the route card. Other scales close on release.",
+      "reveal": "Lift two adjoining scales at once. A narrow gangway connects a hotel by the sea to a station deep in the hills.",
+      "model": "A 16 cm nickel scale with rolled edges and a gummed label. Hinge three rows independently and scatter a trace of salt."
+    },
+    "653": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The passenger in silver",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "30",
+      "name": "A fare for nobody",
+      "kind": "Bargain · Absence",
+      "story": "Silas curls around a heap of paper stars and asks for a fare from the empty seat. His whiskers are quite still. In the dining car a clean napkin stirs with each breath of an invisible passenger.",
+      "memory": "You always bought two fares, even in the years the empty seat was still a tree.",
+      "play": "Leave the cushion bare through the salt crossing. Bring Silas the blank end of the paper roll left by the press. Keep the punched ticket.",
+      "reveal": "Pass the blank strip under the empty seat. It comes out the other side as an endless white platform in the snow.",
+      "model": "Coil the 3.6 m body in a window bay. Smooth the whiskers against the floor and curl one around a blank paper strip."
+    },
+    "654": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The passenger in silver",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "31",
+      "name": "Stars from the punch",
+      "kind": "Treasure · Token",
+      "story": "The little pieces left over from a journey have been folded into stars. Every star glows at the hour its train was meant to leave. One lights up in your hand as the carriage slows.",
+      "memory": "My star lights up at the hour of a departure I was born too late to miss.",
+      "play": "Hold a star against the window cut in the ticket. Its five points cast a pattern along the fold lines you will need at the harbour.",
+      "reveal": "Press the star flat on the window. Each point opens on the same station at a different hour of the night.",
+      "model": "A 5 cm ivory star with perforated points. Illuminate it from within and cast a thin crease pattern across the ticket."
+    },
+    "655": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The passenger in silver",
+      "stage": "The night train",
+      "tower band": "+65–112",
+      "stage outcome": "ticket_home",
+      "page": "32",
+      "name": "The observation garden",
+      "kind": "Roost · Railway",
+      "story": "A garden grows at the end of the train, on the narrow ledge where the soot used to gather. Silas plants a star in the moss each time a passenger waits for someone who will never arrive.",
+      "memory": "Through the glass you see yourself wave from the pier where no one came to meet you.",
+      "play": "Tuck the star into the moss and watch it open toward the pier. Show the ticket to the signal lamp on the train to step ashore.",
+      "reveal": "Water the moss with a drop from the cup. A green staircase sprouts down the side of the moving train to a still field.",
+      "model": "A 2.6 m open baggage ledge with damp moss and tiny flowers. Unfold one luminous star toward the signal lamp."
+    },
+    "661": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The maker of islands",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "34",
+      "name": "Folio, the paper queen",
+      "kind": "Dragon · Cartographer",
+      "story": "A small crown rises above the lip of the well. Beneath it, a long paper face turns toward the sea. There is a smudge on the tip of the nose where a familiar harbour used to be.",
+      "memory": "My paper crown still has the harbour where I lived before the cartographer changed her mind.",
+      "play": "Show Folio the bow of the ticket boat at the chart well. Wait for her head to turn toward the first intact section of coastline.",
+      "reveal": "Trace the smudge on Folio’s nose with the glass. The lost harbour fills the well, complete with a turning signal light.",
+      "model": "A 1.1 m dragon of cream folded paper. Pivot a long triangular head under a hinged crown printed with gold islands."
+    },
+    "662": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The maker of islands",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "35",
+      "name": "The map beneath the wing",
+      "kind": "Anatomy · Script",
+      "story": "A trail of black ink leaves one shoulder, runs through three little towns and breaks off halfway across the wing. A single ferry hangs at the broken edge with all its lights still on.",
+      "memory": "Your hand draws the rest of the coast from the holidays you took inside a folded wing.",
+      "play": "Align the missing stretch with the coast on the boat. Reflected lamplight joins the two lines. A crooked fold leaves the ferry in place.",
+      "reveal": "Place the tip of your finger on the ferry. The printed deck opens into a room where tall waves hang on the walls.",
+      "model": "A 68 cm wing in five stiff panels. Print a fine coastline across the creases and slide a lit ferry along the ink."
+    },
+    "663": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The maker of islands",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "36",
+      "name": "A dry place for a flame",
+      "kind": "Bargain · Shelter",
+      "story": "Folio has folded herself around a lamp beneath the diving bell. The sea is soaking up her tail a little at a time. The farther the damp climbs, the closer she draws the lamp to her heart.",
+      "memory": "That damp edge smells of the tent I slept in on the camping trip we never took.",
+      "play": "Raise the diving bell once the tanks balance. Draw the circle of air around the lamp to give Folio room to withdraw her wet tail.",
+      "reveal": "Raise a corner of the wet tail. A little pocket of dry air holds the lighthouse as it looked before the flood.",
+      "model": "Coil a 1.1 m paper body around the lantern. Advance a dark wet edge along its tail and peel the panels back in order."
+    },
+    "664": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The maker of islands",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "37",
+      "name": "The lighthouse wick",
+      "kind": "Treasure · Instrument",
+      "story": "Eight little strands have been plaited into the wick. Each catches a different shade of fire. At the centre is a thread the colour of a kitchen window on the other side of a field of snow.",
+      "memory": "In the centre of the flame I see the kitchen we would have had if the ferry had come.",
+      "play": "Lower the lamp into the ticket boat. Watch the centre thread bend toward the snowy shore. A broken air circle returns it to its cradle.",
+      "reveal": "Catch the flame in the brass of the handle. A long white hall appears at the heart of the wick, its windows full of snow.",
+      "model": "A 32 mm braided wick in a 14 cm lantern. Lean a single warm flame north and keep the outer fibres dark at the tip."
+    },
+    "665": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The maker of islands",
+      "stage": "The paper sea",
+      "tower band": "+113–168",
+      "stage outcome": "lamp_saved",
+      "page": "38",
+      "name": "The smallest island",
+      "kind": "Roost · Lighthouse",
+      "story": "Folio fits the rescued strip of coastline into her crown. On the ledge where she dries her wings, a tiny promontory takes shape. At its tip is a lighthouse with a single room for a keeper.",
+      "memory": "You know where to duck under the eaves of a lighthouse barely as tall as your thumb.",
+      "play": "Touch the new island with the glass to see the white landing beyond the channel. Follow the flame there when the folded wing clears the water.",
+      "reveal": "Lift the shadow of the new headland with the lens. The underside of the stone sill is the sky of another island.",
+      "model": "A 55 cm paper headland on a stone sill. Raise a cutout tower from a scored base and turn one pinprick beam across the sea."
+    },
+    "671": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The one beneath the stove",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "40",
+      "name": "Russet of the hearth",
+      "kind": "Dragon · Potter",
+      "story": "His nose is warm ceramic. From the two short chimneys on his head comes a smell of burnt orange peel and the faintest sound of plates being put away in a cupboard above your head.",
+      "memory": "I miss the cupboard over his head. My plates have been there since before I was born.",
+      "play": "Hold the rescued lamp near the colder chimney. A curl of steam rises from the other horn when Russet wakes and notices the flame.",
+      "reveal": "Hold a spoon between the smoking horns. The steam outlines a kitchen above the stove where cupboards open into clouds.",
+      "model": "A 94 cm red ceramic dragon with twin cream flues. Lift the glazed lids and vent a ribbon of steam from one horn."
+    },
+    "672": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The one beneath the stove",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "41",
+      "name": "The repaired seam",
+      "kind": "Anatomy · Heat",
+      "story": "Fine white cracks run between the red scales. Someone has mended one with gold. When the dragon breathes in, the line widens and the little flowers on the box glow through it.",
+      "memory": "You touch the seam you mended on a Sunday afternoon in the life you spent as a potter.",
+      "play": "Follow the gold seam from the shoulder to the box clasp. Wait for a breath in before touching the painted petal under his paw.",
+      "reveal": "Shade the gilded crack with one hand. The line widens into a bright alley of potters working at their wheels.",
+      "model": "A 38 cm arc of crackled red glaze with one gilded seam. Flex the plates over a warm inner skin and brighten the flowers."
+    },
+    "673": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The one beneath the stove",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "42",
+      "name": "A supper kept warm",
+      "kind": "Bargain · Heat",
+      "story": "The stove went out so many winters ago that the floorboards have forgotten their scorched patch. Russet has kept one ember alive for the person who always came home last to dinner.",
+      "memory": "I am late for dinner again at a table that was set for the last time a century ago.",
+      "play": "Show him the outline of the dark house in the glass. Let him warm the lamp handle with his breath. Lifting the lid makes him curl up again.",
+      "reveal": "Slide the box toward the cold patch of floor. A warm dining room rises into view between the boards, one chair still out.",
+      "model": "Wrap the 94 cm body around an enamel box. Uncurl the forelegs and aim a low heat shimmer toward the metal handle."
+    },
+    "674": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The one beneath the stove",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "43",
+      "name": "The white ember box",
+      "kind": "Treasure · Vessel",
+      "story": "A brass grille lets the heat through in the shapes of small flowers. One flower has a missing petal. You can find the same uneven shape on a frozen patch of glass across the street.",
+      "memory": "You draw the missing petal on cold glass, a winter habit from a country you never visited.",
+      "play": "Catch the grille pattern on the lamp and carry it to the dark window. Match the missing petal to the frost before setting the lamp down.",
+      "reveal": "Turn the flower grille toward the snow. A garden of open gates springs up in the shadows of its missing petals.",
+      "model": "A 26 cm chipped enamel box with a flower grille and brass clasp. Project one broken flower from a bank of dull coals."
+    },
+    "675": {
+      "volume": "Dragons & Treasures",
+      "chapter": "The one beneath the stove",
+      "stage": "Houses of snow",
+      "tower band": "+169–224",
+      "stage outcome": "window_lit",
+      "page": "44",
+      "name": "A kitchen in the bricks",
+      "kind": "Roost · Hearth",
+      "story": "Behind the stove the bricks enclose a little room. Two cups stand on a shelf, clean and ready for breakfast. Russet rests his chin on the box and the lids of both cups begin to tick.",
+      "memory": "All night I hear the two cups from the kitchen my parents crossed out on the floor plan.",
+      "play": "Once the lamp is in its socket, look back through the warm pane. The ticking cups turn the reflection toward the marks on the door frame.",
+      "reveal": "Tap both cup lids together. A serving hatch opens between the bricks onto a breakfast table on the ceiling.",
+      "model": "A 72 cm brick recess with paired porcelain cups. Rock the lids a fraction apart and steer a reflected glint toward the jamb."
+    },
+    "681": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Where the light belongs",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "46",
+      "name": "Aster of the eastern pane",
+      "kind": "Dragon · Glazier",
+      "story": "At dawn the edges of Aster’s face disappear. Only two long filaments show where the wind is passing over the glass. Below the chin a honey light gathers, bright enough to read by.",
+      "memory": "I used to read by the glow in Aster’s throat when the sky still came down to the windowsill.",
+      "play": "Look up from the porch through the pale gap in the canopy. Follow the filaments to the pane where a dark rectangle interrupts the dawn.",
+      "reveal": "Follow Aster’s filaments against the wind. They thread a narrow passage through the dawn to the back of the sun.",
+      "model": "An 8 m clear dragon with a thin gold armature. Stream paired glass filaments behind the head and pulse an amber throat."
+    },
+    "682": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Where the light belongs",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "47",
+      "name": "A wing full of houses",
+      "kind": "Anatomy · Light",
+      "story": "Each panel in the wing holds a window at a different hour. In one a wet towel still moves above the arcade. In another a hand has just let go of the ribbon on a pear branch.",
+      "memory": "You long for the rain in the orchard on the other side of a window that was always a wall.",
+      "play": "Turn the viewing glass until the workshop lamp print lines up with its pane. A clear patch beside it opens onto the remembered house.",
+      "reveal": "Bring the wet towel and pear branch into line. Rain from the arcade begins to fall on the orchard inside the wing.",
+      "model": "A 5 m fan of curved panes in brass leading. Offset the room reflections per panel and reserve one completely clear pane."
+    },
+    "683": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Where the light belongs",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "48",
+      "name": "The price of a morning",
+      "kind": "Bargain · Absence",
+      "story": "Aster comes level with the window. For a moment the room is yours, right down to a loose thread on the chair. You know where the clean sheets are kept. You have never been inside this house.",
+      "memory": "I know which sheets are for guests. This is the first time I have seen the house.",
+      "play": "Open your hand at the sill to return the borrowed light. Pause with the glass closed if you want another look. The dragon circles and waits.",
+      "reveal": "Lift the loose thread on the chair. A seam opens in the upholstery onto a long hall of rooms that almost belonged to you.",
+      "model": "Glide the 8 m body parallel to the house. Tip its long wings up and transfer the breast glow to the empty room."
+    },
+    "684": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Where the light belongs",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "49",
+      "name": "The empty picture frame",
+      "kind": "Treasure · Token",
+      "story": "A brass frame stands on the garden wall. The backing has fallen away, and through the opening a small square of the real sky is changing colour. It is the only picture Aster has kept.",
+      "memory": "You can almost hear the photographer asking you to hold still for that picture of the sky.",
+      "play": "Look through the frame after the room lights up. The open centre reveals a familiar arch on the garden side. The glass stays in your hand.",
+      "reveal": "Set the frame flat on the garden wall. The square of sky sinks into the stone until you can see the city through it.",
+      "model": "A 46 cm cast brass frame with worn leaves at the corners. Keep the centre open and align a distant arch with the sightline."
+    },
+    "685": {
+      "volume": "Dragons & Treasures",
+      "chapter": "Where the light belongs",
+      "stage": "The last window",
+      "tower band": "+225–254 · City",
+      "stage outcome": "light_returned",
+      "page": "50",
+      "name": "A room for the next guest",
+      "kind": "Roost · Workshop",
+      "story": "In the workshop a rectangle of sunlight has appeared where the desk was dark. At its edge a green dragon sleeps with one foot out. Above the roof a great clear wing closes over the city.",
+      "memory": "My chair is warm from a morning I spent here in somebody else’s place.",
+      "play": "Walk through the garden passage and inspect the sunlit desk. Take the glass through the arch again to find the old rings waiting in the Grove.",
+      "reveal": "Put your hand in the bright rectangle on the desk. Far above, a small hand opens the last window from inside the house.",
+      "model": "A 60 cm shaft of dawn across the oak desk. Reuse Pip’s sleeping pose and let a broad wing shadow cross the ceiling once."
+    }
+  },
+  "arcade": [
+    {
+      "place": "First light",
+      "boss": "Bristleback",
+      "trick": "Every other volley sheds a second fan of quills.",
+      "memory": "A bed of daylight waits between the needles."
+    },
+    {
+      "place": "The rain arcade",
+      "boss": "Cistern tortoise",
+      "trick": "Every other surge washes away the party’s guard.",
+      "memory": "The tinker sets a second cup beside the gutter."
+    },
+    {
+      "place": "A drowned school",
+      "boss": "Blue absentee",
+      "trick": "Roll call strikes each place in the line in turn.",
+      "memory": "A chair stands warm and dry below the tide."
+    },
+    {
+      "place": "The bell orchard",
+      "boss": "Mileworm",
+      "trick": "Each footfall lands harder than the last.",
+      "memory": "At the sound of your steps, the road wakes."
+    },
+    {
+      "place": "The night train",
+      "boss": "Salt walker",
+      "trick": "It singles out the last passenger in line.",
+      "memory": "Two tickets appear where you left one."
+    },
+    {
+      "place": "The paper sea",
+      "boss": "Broad atlas",
+      "trick": "Every second tide folds a torn page back into place.",
+      "memory": "A small flame still burns in the paper boat."
+    },
+    {
+      "place": "Houses of snow",
+      "boss": "Eaves stag",
+      "trick": "Only Copper can pierce the first coat of frost.",
+      "memory": "A handprint thaws in the highest window."
+    },
+    {
+      "place": "The last window",
+      "boss": "Morning cat",
+      "trick": "Below half strength, the cat bares its claws.",
+      "memory": "Someone has hung a second damp coat by the door."
+    }
+  ],
+  "training": [
+    [
+      "Warrior",
+      "Reed buckler",
+      "Catch the reed before it bends."
+    ],
+    [
+      "Knight",
+      "Eaves guard",
+      "Brace against the rain."
+    ],
+    [
+      "Cleric",
+      "Mirror moth",
+      "Catch the ghost in the glass."
+    ],
+    [
+      "Bard",
+      "Bell moth",
+      "Strike on the second note."
+    ],
+    [
+      "Paladin",
+      "Eaves guard",
+      "Turn the ring aside on the last beat."
+    ],
+    [
+      "Ranger",
+      "Wind moth",
+      "Loose as the wings spread."
+    ],
+    [
+      "Rogue",
+      "Night moth",
+      "Slip past the closing wings."
+    ],
+    [
+      "Mage",
+      "Sun dial",
+      "Match the flare at the rim."
+    ]
+  ],
+  "capture": {
+    "catch_below": 32,
+    "catch_chance": 72,
+    "catch_time": 4
+  }
+}

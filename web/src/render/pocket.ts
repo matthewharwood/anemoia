@@ -4,6 +4,7 @@ import type { Walk } from '../game/walk.ts'
 import { guide, type Lesson, type Pick } from '../game/lesson.ts'
 import { box, type Pixel, type Picking } from '../game/picking.ts'
 import { clamp, smooth } from '../game/math.ts'
+import speech from '../../../assets/encounters/first-catch/speech.json' with { type: 'json' }
 
 type Ctx = CanvasRenderingContext2D
 const ivory = '#fff7dd',
@@ -237,18 +238,31 @@ export class Pocket {
   private spots = new Map<Pick, Pixel>()
   private picks: Picking
   private captions = true
+  private fonts: Promise<void>
   constructor(picks: Picking) {
     this.picks = picks
     this.ripple.cache('ring', 76, 76, (g) => pointer(g, false, false))
-    void Promise.all([document.fonts.load('18px Wood'), document.fonts.load('10px Mark')])
+    this.fonts = Promise.allSettled([document.fonts.load('18px Wood'), document.fonts.load('10px Mark')])
       .then(() => {
         for (const p of [this.pocket, this.talk, this.title]) p.clear()
       })
-      .catch(() => {})
     this.setCC(!new URLSearchParams(location.search).has('clean'))
   }
-  warm(r: T.WebGLRenderer) {
+  private caption(actor: string, text: string, width: number, height: number, scale: number) {
+    const size = width / scale
+    this.talk.cache(actor + '-' + text + width + '-' + height, size, 161, (g) =>
+      subtitle(g, actor, text, size),
+    )
+  }
+  async warm(r: T.WebGLRenderer) {
     this.ripple.show(r, 0, 0, 62, 62, 0.1)
+    if (!this.captions) return
+    // The first full-size text raster and upload used to land mid-greeting.
+    // Use the final viewport even though the warm-up canvas is only 240 × 160.
+    await this.fonts
+    const { actor, text } = speech[0]
+    this.caption(actor, text, innerWidth, innerHeight, box(innerWidth, innerHeight).scale)
+    this.talk.show(r, -2, -2, 1, 1, 1)
   }
   reset() {
     this.spots.clear()
@@ -273,11 +287,8 @@ export class Pocket {
     const now = w.now,
       line = l.speech
     if (line.text && this.captions) {
-      const size = width / scale
       const a = Math.min(smooth(0, 0.096, line.at), smooth(0, 0.13, line.duration - line.at))
-      this.talk.cache(line.text + width + '-' + height, size, 161, (g) =>
-        subtitle(g, line.actor, line.text, size),
-      )
+      this.caption(line.actor, line.text, width, height, scale)
       this.talk.show(r, 0, height - 161 * scale, width, 161 * scale, a)
     }
     if (l.item !== 'clear') {

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · UX Designer"
+  short_description: "Check Back, context restoration and modal boundaries"
+  default_prompt: "Use $anemoia-ux-designer to trace returning from equipment details through two different callers."

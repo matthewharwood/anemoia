@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Accessibility Designer"
+  short_description: "Test whole player tasks with a channel unavailable"
+  default_prompt: "Use $anemoia-accessibility-designer to check whether a player can review losses and leave the report without relying on color or sound."

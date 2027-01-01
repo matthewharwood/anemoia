@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · UX Writer"
+  short_description: "Make each action’s words match its real consequence"
+  default_prompt: "Use $anemoia-ux-writer to reconcile a button label, confirmation and receipt for a risky return."

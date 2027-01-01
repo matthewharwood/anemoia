@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Graphics Programmer"
+  short_description: "Trace render passes, alpha and color transfer into the HUD"
+  default_prompt: "Use $anemoia-graphics-programmer to isolate a native versus browser mismatch on a translucent HUD edge."

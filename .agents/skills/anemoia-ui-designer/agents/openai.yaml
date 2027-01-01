@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · UI Designer"
+  short_description: "Stress layout hierarchy, grouping and visual density"
+  default_prompt: "Use $anemoia-ui-designer to rework the visual order of a crowded results screen at several sizes."

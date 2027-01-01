@@ -1,0 +1,17 @@
+# First Light · IDE and input checks
+
+29 December 2026 · Windows x64 · [Return to playtest](PLAYTEST-03.md)
+
+The repository is open at `anemoia`. First Light is a separate Cargo project at [prototypes/first-light/Cargo.toml](Cargo.toml). The [repository preference](../../AGENTS.md#L27) names RustRover as the default IDE. The following checks have different scopes.
+
+| Surface | Actual result | Evidence and limits |
+|---|---|---|
+| RustRover editor | Matt attached the manifest, observed Cargo sync and used Ctrl+B on Rect to reach its definition. | User-reported IDE action. RustRover’s own navigation does not identify an LSP transport. |
+| RustRover local MCP server | The loopback listener belonged to `rustrover64`. Direct `initialize` and `tools/list` returned RustRover MCP Server 2026.3.3 and 112 tools. `search_file` found system.rs. `search_text` found the item_parts call at wardrobe.rs line 357. `search_symbol` found the new harvest audit. `get_symbol_info` resolved item_parts and Rect. | [Request summaries and results](evidence/third-20261229/logs/rustrover.json). The root module query said EMPTY_MODULE even though semantic queries worked. Earlier inspection of system.rs found one weak punctuation warning. The final `get_file_problems` error-only queries returned no errors in wardrobe.rs, pointer.rs, ui/tests.rs, simulation/track.rs or tests/playtest03.rs. [The final test additions](evidence/third-20261229/logs/rustrover-release.json) were also checked in presentation/road.rs and tests/playtest03.rs. |
+| Codex registered RustRover connection | No RustRover or JetBrains tools were exposed. `list_mcp_resources` and `list_mcp_resource_templates` for rustrover both failed on the initialize request to the configured local /stream endpoint. | Same [diagnostic record](evidence/third-20261229/logs/rustrover.json). The direct server checks succeeded separately. The cause of the registered client's failure is unresolved. |
+| Separate registered rust-analyzer MCP | `rust_analyzer_symbols` returned syntax symbols. `rust_analyzer_hover` returned null, `rust_analyzer_definition` an empty list and `rust_analyzer_diagnostics` reported unlinked-file in this context. | The repository and prototype have different Cargo roots. No client roots or IDE settings were changed. |
+| Standalone LSP | Installed rust-analyzer 1.99.0-nightly, stdio session at the prototype root, Windows target and locked offline Cargo. Hover resolved socket. Workspace symbol search located amount_socket. Definition of Rect led into emath 0.36.2, rect.rs line 25. Four references followed an index retry. | [Retest](evidence/third-20261229/logs/lsp-b.json) · [first attempt](evidence/third-20261229/logs/lsp-a.json) · [two watch path warnings](evidence/third-20261229/logs/lsp-b.stderr.txt). An intentionally malformed in-memory buffer changed syntax diagnostics from zero to three, back to zero on restore. Process exit 0. This proves the standalone path only. |
+
+The initial unfiltered offline metadata query encountered an uncached ab_glyph 0.2.33 package. The host-target metadata query worked. The locked Windows release build and tests run without that fetch. No software was installed, and security settings were untouched.
+
+The temporary script `scratch/third-20261229/lsp_probe.py` was removed. [The cleanup check](evidence/third-20261229/logs/lsp-cleanup.txt) confirms it was absent and [src/ui/system.rs](src/ui/system.rs) retained SHA-256 `676b383cdbaf27e4413f0d9c43d426e9a84da8467ff4f73cc7820ca7fd5c1c0f` before, after and following cleanup.

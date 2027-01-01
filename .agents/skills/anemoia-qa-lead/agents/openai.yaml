@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · QA Lead"
+  short_description: "Find the missing interaction behind passing screenshots"
+  default_prompt: "Use $anemoia-qa-lead to challenge a release claim backed by a screenshot gallery and a scripted happy path."

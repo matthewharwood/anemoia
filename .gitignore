@@ -19,6 +19,12 @@
 *.pfx
 *.mobileprovision
 .codex/
+# Share only Mira's project agent. Keep local Codex settings private.
+!/.codex/
+/.codex/*
+!/.codex/agents/
+/.codex/agents/*
+!/.codex/agents/mira.toml
 .codex-attachments/
 .claude/
 .mcp.json

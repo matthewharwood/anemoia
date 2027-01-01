@@ -154,7 +154,8 @@ fn controls(
     let (options, window) = &mut *cursor;
     view.touch = false;
     view.cut = false;
-    if !window.focused || keys.just_pressed(KeyCode::Escape) {
+    let scripted = run.hidden_walk(window);
+    if (!window.focused && !scripted) || keys.just_pressed(KeyCode::Escape) {
         options.grab_mode = CursorGrabMode::None;
         options.visible = true;
         view.velocity = Vec2::ZERO;
@@ -176,13 +177,13 @@ fn controls(
     if walking && view.replay.take().is_some() {
         view.cut = true;
     }
-    if mouse.just_pressed(MouseButton::Left) || walking || view.replay.is_some() {
+    if !scripted && (mouse.just_pressed(MouseButton::Left) || walking || view.replay.is_some()) {
         view.touch =
             mouse.just_pressed(MouseButton::Left) && !options.visible && view.replay.is_none();
         options.grab_mode = CursorGrabMode::Locked;
         options.visible = false;
     }
-    if !options.visible && view.replay.is_none() && !view.cut {
+    if (scripted || !options.visible) && view.replay.is_none() && !view.cut {
         view.yaw += motion.delta.x * 0.0021;
         view.pitch = (view.pitch - motion.delta.y * 0.0021).clamp(-1.53, 1.53);
     }
@@ -260,7 +261,7 @@ fn walk(
     run: Res<Run>,
     window: Single<&Window>,
 ) {
-    if v.replay.is_some() || run.automatic() || !window.focused {
+    if v.replay.is_some() || run.automatic() || (!window.focused && !run.hidden_walk(&window)) {
         return;
     }
     let dt = time.delta_secs();

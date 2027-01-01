@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mira Playtest Evidence"
+  short_description: "Annotate actual game frames for Linear before and after fixes"
+  default_prompt: "Use $anemoia-playtest-evidence to capture this playtest issue and verify the matching screenshot in Linear before closure."

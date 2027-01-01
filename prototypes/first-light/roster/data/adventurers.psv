@@ -1,0 +1,37 @@
+person_id|analogue|priorities|skills|pace_ft|languages|tool|ideal|temper
+lw_nella|Cleric|WI CO IN CH DE ST|Medicine,Insight,Religion,Sleight of Hand|30|Ward Cant,Orcish|Glazier’s tools|Every scar belongs to its wearer.|Gentle
+lw_venn|Fighter|ST CO WI DE IN CH|Athletics,Survival,Perception,Investigation|30|Ward Cant,Orcish,Pass Sign|Cartographer’s tools|A road is a promise in both directions.|Guarded
+lw_sela|Fighter|ST IN DE CO CH WI|Athletics,Performance,Arcana,Persuasion|30|Ward Cant,Draconic|Tinker’s tools|A repair should outlive the bill.|Cheeky
+lw_perrin|Ranger|DE WI CH IN CO ST|Animal Handling,Nature,Persuasion,Investigation,Survival|25|Ward Cant,Hive Steps|Apiarist’s kit|The smallest voice gets a vote.|Fussy
+lw_rill|Rogue|DE CH WI CO ST IN|Deception,Sleight of Hand,Stealth,Acrobatics,Persuasion,Insight|30|Ward Cant,Goblin,Thieves’ Cant|Jam kettle|Waste is a failure of imagination.|Cheeky
+lw_ysra|Wizard|IN WI CO DE ST CH|Arcana,Nature,Medicine,History|30|Ward Cant,Elvish,Draconic|Herbalism kit|The apprentice deserves to see the result.|Exacting
+lw_tova|Monk|DE WI ST CO CH IN|Athletics,Acrobatics,Religion,Survival|35|Ward Cant,Giant,Pass Sign|Miller’s scales|Work counts as a prayer.|Patient
+lw_oona|Druid|WI CH DE IN CO ST|Nature,Animal Handling,History,Perception|30|Ward Cant,Sylvan,Druidic|Calligrapher’s tools|An address outlives its walls.|Dreamy
+lw_ida|Bard|CH CO ST WI IN DE|Performance,Insight,History,Athletics,Persuasion|25|Ward Cant,Dwarvish|Weaver’s tools|A warm coat can say what you cannot.|Gregarious
+lw_zehra|Wizard|IN ST CO CH DE WI|Arcana,Intimidation,Investigation,Sleight of Hand|30|Ward Cant,Primordial|Potter’s tools|Every person deserves an exit.|Guarded
+lw_bruna|Barbarian|ST CO CH WI DE IN|Athletics,Intimidation,Perception,Animal Handling|35|Ward Cant,Giant|Miner’s tools|All forty go home together.|Protective
+lw_kest|Ranger|DE ST WI CH IN CO|Acrobatics,Survival,Perception,Athletics,Stealth|30|Ward Cant,Auran,Pass Sign|Rigger’s hook|A frightening route is still a route.|Restless
+lw_lucia|Fighter|DE CH IN WI CO ST|Acrobatics,History,Persuasion,Insight|30|Ward Cant,Infernal,Pass Sign|Scribe’s kit|Words should draw less blood than steel.|Sardonic
+lw_besa|Fighter|ST WI CO CH DE IN|Animal Handling,Athletics,History,Medicine|40|Ward Cant,Sylvan|Woodcarver’s tools|Nobody is too old for another turn.|Gentle
+lw_ula|Paladin|ST WI CH IN CO DE|Religion,Insight,Athletics,Perception|25|Ward Cant,Terran|Mason’s tools|A promise survives the night.|Patient
+lw_chaska|Wizard|IN DE CH ST CO WI|Arcana,Sleight of Hand,History,Persuasion|25|Ward Cant,Gnomish,Dwarvish|Smith’s tools|Power needs a second key.|Restless
+lw_umber|Warlock|CH IN CO WI ST DE|Deception,Religion,Persuasion,Investigation|30|Ward Cant,Goblin,Infernal|Ledger and seal|A guest’s secret stays upstairs.|Guarded
+lw_maud|Sorcerer|CH WI IN DE ST CO|Insight,Performance,Deception,Medicine|30|Ward Cant,Pass Sign|Silverer’s kit|There is time for a joke before the truth.|Cheeky
+lw_ines|Cleric|WI IN DE ST CH CO|Investigation,Religion,History,Insight|30|Ward Cant,Elvish,Undercommon|Forgery kit|An honest record can hold two stories.|Exacting
+lw_pava|Ranger|WI ST CO DE IN CH|Animal Handling,Survival,Athletics,Perception,Insight|35|Ward Cant,Giant,Aquan|Water vehicles|The last fare sees the same care as the first.|Protective
+lw_cleo|Rogue|DE IN CH CO WI ST|Sleight of Hand,Acrobatics,Investigation,Performance,Stealth,Deception|35|Ward Cant,Thieves’ Cant|Dyer’s vat|Mend it before anyone notices.|Gregarious
+lw_nasrin|Sorcerer|CH DE CO ST IN WI|Deception,Performance,Arcana,Acrobatics|30|Ward Cant,Auran|Wind gauges|A true story can still astonish.|Restless
+lw_delphine|Wizard|IN CH DE CO WI ST|Performance,Arcana,Medicine,Deception|30|Ward Cant,Elvish|Disguise kit|Give the shadow a say.|Sardonic
+lw_yarrow|Druid|WI DE CO ST CH IN|Nature,Survival,Sleight of Hand,Stealth|30|Ward Cant,Aquan,Druidic|Shipwright’s tools|A home must be able to travel.|Dreamy
+lw_althea|Paladin|CH ST CO IN WI DE|Religion,Persuasion,Intimidation,Survival|30|Ward Cant,Celestial|Navigator’s tools|A warning is worth more than an apology.|Protective
+lw_jin|Paladin|CH ST WI DE IN CO|Intimidation,Persuasion,History,Animal Handling|30|Ward Cant,Pass Sign,Goblin|Signal flags|A crowd can become a crew.|Exacting
+lw_asha|Monk|DE WI IN ST CO CH|Acrobatics,Performance,Insight,Perception|35|Ward Cant,Sylvan,Pass Sign|String gauges|A rest is part of the song.|Patient
+lw_fenya|Wizard|IN CO WI CH DE ST|Nature,Medicine,Investigation,Persuasion|25|Ward Cant,Draconic|Alchemist’s supplies|Test it before anyone drinks.|Fussy
+lw_dolma|Wizard|IN CH ST CO WI DE|History,Arcana,Religion,Insight|30|Ward Cant,Old Ward|Chalk slate|An empty place deserves a question.|Gentle
+lw_nox|Cleric|WI ST CH IN CO DE|Religion,Intimidation,History,Survival|25|Ward Cant,Dwarvish,Undercommon|Scrivener’s knife|A new name belongs to its bearer.|Sardonic
+lw_suri|Ranger|WI DE ST IN CH CO|Animal Handling,History,Sleight of Hand,Investigation,Performance|30|Ward Cant,Auran,Thieves’ Cant|Falconer’s hood|A receipt only proves who paid.|Gregarious
+lw_oriel|Bard|CH IN CO DE ST WI|Arcana,Performance,Persuasion,History,Insight|25|Ward Cant,Celestial,Aquan|Star charts|A beautiful mistake deserves a second look.|Dreamy
+lw_hester|Paladin|ST CH WI CO IN DE|Religion,Insight,Athletics,History|30|Ward Cant,Old Ward|Lettering chisels|Leave space for another name.|Patient
+lw_pia|Wizard|IN ST CO DE WI CH|Athletics,Arcana,Sleight of Hand,Survival|30|Ward Cant,Goblin,Giant|Carpenter’s tools|Everyone underneath gets a veto.|Protective
+lw_mica|Wizard|IN DE WI CO CH ST|Arcana,Investigation,Perception,Stealth|30|Ward Cant,Gnomish|Clockmaker’s kit|My time is mine to give.|Fussy
+lw_saffron|Bard|CH IN ST DE CO WI|Performance,Persuasion,Intimidation,History,Deception|30|Ward Cant,Draconic,Old Ward|Painter’s supplies|The smallest part merits a bow.|Dreamy

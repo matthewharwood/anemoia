@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anemoia · Frame review</title>
+<style>
+  :root { color-scheme:dark; --ink:#f2ecd9; --accent:#a9e6cf; --line:#3f514d }
+  body { background:#111b19; color:var(--ink); font:16px/1.45 system-ui,sans-serif; margin:3vw auto; max-width:1500px; padding:0 3vw }
+  header,nav { display:flex; flex-wrap:wrap; gap:.75rem; align-items:center; justify-content:space-between }
+  header { border-bottom:1px solid var(--line); padding-bottom:1rem }
+  h1 { font:normal clamp(26px,3vw,44px)/1.1 Georgia,serif; margin:0 }
+  main { display:grid; grid-template-columns:minmax(0,3fr) minmax(290px,1fr); gap:2rem; margin:1.5rem 0 }
+  section,aside { min-width:0 }
+  video { width:100%; height:clamp(260px,57vh,900px); display:block; object-fit:contain; background:#080d0c }
+  input,select,button { font:inherit; accent-color:var(--accent) }
+  button,select,input[type=number] { background:#223430; color:var(--ink); padding:.5rem .75rem; max-width:100%; border:1px solid #5d7771; border-radius:5px }
+  input[type=range] { width:100%; display:block; margin:1rem 0 }
+  button,summary,select,input[type=range] { cursor:pointer }
+  button:hover,button:focus-visible { color:#111b19; background:var(--accent) }
+  a,summary { color:var(--accent); text-underline-offset:.2rem }
+  aside a { margin-right:1rem }
+  output { display:block; font-variant-numeric:tabular-nums; font-size:.95rem; color:var(--accent); margin:.75rem 0 }
+  img { width:100%; display:block; margin:.7rem 0; border:1px solid var(--line) }
+  aside select { width:100% }
+  p,li { color:#c6d1c8; font-size:.96rem }
+  details { border-top:1px solid var(--line); padding:.85rem 0; overflow-wrap:anywhere }
+  @media(max-width:850px) {main{grid-template-columns:1fr} body{padding:1rem} video{height:46vh} nav{justify-content:flex-start}}
+</style>
+<header>
+  <h1>Anemoia · Frame review</h1>
+  <select aria-label="Recording" id="recording"></select>
+</header>
+<main>
+  <section>
+    <video id="picture" muted playsinline preload="metadata" aria-label="Selected source frame"></video>
+    <input type="range" id="scrub" min="0" step="1" aria-label="Recording frame">
+    <nav>
+      <button id="back">← Previous</button>
+      <label>Frame <input type="number" id="frame" min="0" step="1"></label>
+      <button id="next">Next →</button>
+    </nav>
+    <output id="timing"></output>
+    <output id="metrics"></output>
+  </section>
+  <aside>
+    <strong id="label"></strong>
+    <a id="full" target="_blank"><img id="strip" alt="All frames on this page, from left to right"></a>
+    <p id="location"></p>
+    <a id="ledger">Frame CSV</a>
+    <a id="notes">Annotations</a>
+    <p><select id="events" aria-label="Study observation"></select></p>
+    <p id="observation"></p>
+  </aside>
+</main>
+<details>
+  <summary>How to read the evidence</summary>
+  <p>Use the arrow keys or enter a zero-based frame number. Open a sheet to see every thumbnail on its page. Each recording starts a new clock. The study resets local frame numbers at each segment. A quoted observation marks its indexed second, which may differ from the first frame of the event.</p>
+  <p>The browser seeks to the middle of the requested frame. The displayed timestamp includes the original segment offset. Check it against the source PTS, especially at a segment boundary. The CSV contains the actual FFmpeg timestamps and full-resolution decoded pixel hashes. Mean and peak changes compare reduced RGB samples to the previous image on a 0–255 scale. Peak uses the most changed tile of a 10 × 8 grid. These measurements cannot identify intent, prove gameplay performance or measure film color accuracy.</p>
+</details>
+<details>
+  <summary id="missingTitle"></summary>
+  <ul id="excluded"></ul>
+</details>
+<script type="application/json" id="inventory">__INVENTORY__</script>
+<script>
+const get = id => document.getElementById(id)
+const {sources,missing} = JSON.parse(get('inventory').textContent)
+const recording = get('recording'), video = get('picture'), events = get('events')
+const scrub = get('scrub'), frame = get('frame'), strip = get('strip')
+let source, clip, index = 0, pending, clock
+for (const [i,item] of sources.entries()) recording.add(new Option(item.title,i))
+get('missingTitle').textContent = 'Unavailable or outside the snapshot · ' + missing.length
+for (const note of missing) {
+  const li = document.createElement('li')
+  li.textContent = note
+  get('excluded').append(li)
+}
+function seek() {
+  const [,pts,duration] = source.frames[index]
+  video.currentTime = (pts - (clip.reviewOffset || 0) + duration/2) / clip.rate
+}
+function show(value) {
+  index = Math.max(0,Math.min(source.frames.length-1, Math.trunc(value) || 0))
+  const current = source.clips.findLast(item => item.start <= index)
+  const local = index-current.start
+  const [seconds,pts,,mean,peak] = source.frames[index]
+  scrub.value = frame.value = index
+  const page = current.study ? 0 : Math.floor(local/current.capacity)
+  const sheet = current.study ? current.name.replace('.mp4','-all.jpg') : 'page-'+String(page).padStart(3,'0')+'.jpg'
+  const tile = current.study ? local : local % current.capacity
+  const columns = current.cols || 15
+  const path = source.dir+'/'+sheet
+  if (strip.getAttribute('src') !== path) strip.src = get('full').href = path
+  get('label').textContent = current.name
+  get('location').textContent = 'Local frame '+local+' · Sheet row '+(1+Math.floor(tile/columns))+', column '+(1+tile%columns)
+  clock = 'Frame '+index+' / '+(source.frames.length-1)+' · '+seconds.toFixed(3)+' s · Source PTS '+(pts/current.rate).toFixed(4)+' s'
+  get('timing').textContent = clock
+  get('metrics').textContent = index ? 'Mean change '+mean.toFixed(3)+' · Peak tile '+peak.toFixed(3) : 'First frame'
+  const event = source.events.findLastIndex(row=>row[0]<=index)
+  events.value = String(event)
+  get('observation').textContent = event<0 ? '' : 'Study note at frame '+source.events[event][0]+' — '+source.events[event][2]
+  if (pending !== undefined) video.cancelVideoFrameCallback(pending)
+  if (video.requestVideoFrameCallback) pending = video.requestVideoFrameCallback((_,meta)=>{
+    const presented = meta.mediaTime + (clip.reviewOffset || 0) / clip.rate
+    get('timing').textContent = clock+' · Displayed '+presented.toFixed(4)+' s'
+  })
+  if (clip !== current) {
+    clip = current
+    video.src = clip.file
+  } else if (video.readyState >= 1) seek()
+}
+function choose() {
+  source = sources[recording.selectedIndex]
+  clip = undefined
+  scrub.max = frame.max = source.frames.length-1
+  get('ledger').href = source.dir+'/frames.csv'
+  get('notes').href = source.dir+'/annotations.csv'
+  events.hidden = get('notes').hidden = !source.events.length
+  events.replaceChildren(new Option('Jump to observation',-1))
+  source.events.forEach(([idx,label],i)=>events.add(new Option(idx+' · '+label,i)))
+  show(0)
+}
+video.onloadedmetadata = seek
+video.onerror = () => { get('timing').textContent = 'Source unavailable. Check the local file path and the frame CSV.' }
+recording.onchange = choose
+events.onchange = () => show(source.events[events.value]?.[0] ?? 0)
+scrub.oninput = () => show(scrub.value)
+frame.onchange = () => show(frame.value)
+get('back').onclick = () => show(index-1)
+get('next').onclick = () => show(index+1)
+document.addEventListener('keydown',event=>{
+  if (['INPUT','SELECT'].includes(event.target.tagName)) return
+  if (event.key === 'ArrowLeft') show(index-1)
+  if (event.key === 'ArrowRight') show(index+1)
+})
+if (sources.length) choose()
+</script>
+</html>

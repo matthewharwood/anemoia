@@ -1,0 +1,67 @@
+field|heading|table|type|meaning
+name|Name|m|MonsterName|Primary key for this catalogue. Each stored specimen has a separate ID.
+ward_class|Ward class|m|ClassType|Proposed class affinity. Follow this foreign key to Roster.
+element|Element|m|Element|Primary element. Grants one shared family rule.
+secondary|Second element|m|Element|Second defensive affinity. Does not grant a second family rule.
+role|Battle role|c|Role|What this creature contributes to the proposed encounter.
+tier|Lineage|m|Tier|Shortest generation on the featured route. Dragons arrive as visitors.
+origin|Sources|m|TextList|Where this identity appears. Atlas entries and discoveries are proposals.
+availability|First Light|m|Access|Current chapter access. A chapter target still needs a qualifying encounter.
+tell|Look and tell|c|RichText|Proposed field recognition cue. The opening sentence is in bold.
+move|Signature|c|String|Name of a proposed action specific to this subject.
+effect|Effect|c|String|Proposed action rule. Requires playtesting.
+answer|Counterplay|c|String|A response to the proposed action.
+hp|HP|s|Int|Proposed equal-budget base HP.
+attack|Attack|s|Int|Physical attack rating. It is independent of chapter damage.
+defense|Defense|s|Int|Resistance to physical attacks.
+special_attack|Sp. Attack|s|Int|Strength of special actions.
+special_defense|Sp. Defense|s|Int|Resistance to special actions.
+speed|Speed|s|Int|Proposed action priority. The chapter uses 60 Hz clocks instead.
+base_total|Total|x|Int|Sum of the six proposed ratings. Equal budget of 420.
+source_a|Source A|l|MonsterName?|First featured parent or witness. Null on roots.
+source_b|Source B|l|MonsterName?|Second featured parent or witness. Order does not affect the result.
+path|Path status|l|PathKind?|Chapter, proposed cross or separate dragon visit. Roots leave this empty.
+odds|Result weight|x|String?|Integer slots for this one result in the featured Keeper pool. No roll for a visit.
+insight|How they meet|l|String?|A clue connecting both sources. A visit consumes no specimens.
+from_a|From A|l|String?|Design trait or witness clue contributed by A. No separate talent roll.
+from_b|From B|l|String?|Design trait or witness clue contributed by B. No separate talent roll.
+depth|Depth|m|Int|0 to 3 for breeding. 4 is a visit after the behemoth.
+next_steps|Leads to|x|TextList?|All distinct available offspring or visitors for this source, including existing return loops.
+weak_to|Weak to|x|TextList|Incoming types with shift +1. Apply three halves once.
+resists|Resists|x|TextList|Incoming types with shift −1. Apply two thirds once.
+keyword|Trait|e|String|Family ability of the primary element.
+family_rule|Shared ability|e|String|One passive shared by all ten members of the same family.
+specialist|Specialist|x|String|The featured woman who shares the affinity. A reading connection.
+person_id|Person key|p|PersonId|Foreign link to the stable person ID in the ECS model.
+kind|Subject|m|Subject|Species, collective, behemoth or named dragon.
+form|Body|c|Form|Body plan for the proposed encounter.
+gait|Motion|c|Motion|The cue to watch when this creature starts moving.
+range|Reach|c|Reach|Preferred rank or area of influence.
+activity|Active|c|Activity|Proposed time of peak activity. Does not block an existing route.
+social|Company|c|Company|Typical social pattern.
+nature|Temperament|c|Temper|Behavioural cue. It has no hidden stat modifier.
+place|Field site|c|String|Proposed local landmark. Chapter sites are stored separately.
+lure|Favourite lure|c|String|An object for the proposed field interaction.
+theme|Reading group|m|Theme|One of eight ten-subject editorial groups. Independent of game spawn tables.
+game_place|Chapter site|g|String?|Actual chapter source or encounter, including the Keeper-only result.
+fl_hp|Chapter HP|g|Int?|Authored enemy HP before encounter scaling. Not a stat for a fitted creature.
+fl_attack|Chapter attack|g|Int?|Base attack in climbs.ron before runtime modifiers.
+ticks|Interval (ticks)|g|Int?|Base attack interval. 60 ticks make one second.
+trick|Chapter trick|g|String?|Stored chapter behaviour.
+beats|Targets|g|TextList?|Explicit beats or effective fallback cycle in Creature.aim. Line advances through the party.
+hit_one|First blow|g|String?|Primary driving blow. Guard sweep overrides when the target is Sweep.
+hit_two|Return blow|g|String?|Guard-piercing return. A body tracks its own turns.
+powers|Chapter talents|g|TextList?|Possible specimen talents. Only one is drawn.
+hint|Chapter hint|g|String?|Hint transcribed from the current chapter.
+species|Chapter key|g|SpeciesKey?|Stable First Light species code. No invented runtime IDs.
+boss|Expedition name|b|String?|Matching guardian display name in the separate Expedition stages.
+trick_boss|Expedition trick|x|String?|Separate authored Expedition ability.
+plate|Guide plate|f|PlateId?|Key of the lead field entry. 185 is preserved separately as the return of 111.
+title|Plate title|f|String?|Full title on the source plate.
+classification|Guide class|f|String?|Verbatim field classification in the proposed atlas.
+stage|Atlas stage|f|String?|Original setting of the lead entry.
+memory|Memory|f|String?|Memory on the atlas plate, preserved as written.
+link|Figma plate|f|URL?|Direct frame in the supplied Anemoia file.
+neighbour|Closest kin|n|MonsterName|Most similar individual in the same primary family. Tie order follows the reading order.
+gap|Difference|n|Real|Distance from closest kin on body, habits, tactics and stats, from zero to one.
+monster_key|Edition key|m|String|Internal authoring handle. The relational key is name.

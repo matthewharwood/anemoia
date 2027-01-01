@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Haptics Designer"
+  short_description: "Separate rumble dispatch from physical device feedback"
+  default_prompt: "Use $anemoia-haptics-designer to check two overlapping controller events across pause and reconnect."

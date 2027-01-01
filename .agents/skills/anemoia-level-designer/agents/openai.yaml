@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Level Designer"
+  short_description: "Check landmarks, map truth and orientation after return"
+  default_prompt: "Use $anemoia-level-designer to compare what the atlas suggests with the exits the player can actually take."

@@ -1,0 +1,192 @@
+{
+  "lw_tova": {
+    "silhouette": "Coat",
+    "material": "Wool",
+    "cadence": "Drawl",
+    "audience": "Small group",
+    "method": "Endure",
+    "under_pressure": "Hold still",
+    "work_hours": "Night"
+  },
+  "lw_kest": {
+    "frame": "Wiry",
+    "fault": "Bluff",
+    "under_pressure": "Run"
+  },
+  "lw_lucia": {
+    "motion": "Pivots",
+    "cadence": "Clipped",
+    "audience": "Council",
+    "method": "Negotiate",
+    "motive": "Fairness",
+    "fault": "Pride",
+    "under_pressure": "Joke"
+  },
+  "lw_besa": {
+    "motion": "Sways",
+    "audience": "Small group"
+  },
+  "lw_ula": {
+    "role": "Counter",
+    "rank_pref": "Front",
+    "analogue": "Monk",
+    "trained_saves": "Strength, Dexterity",
+    "raw_strength": 13,
+    "raw_dexterity": 12,
+    "raw_constitution": 14,
+    "raw_intelligence": 10,
+    "raw_wisdom": 15,
+    "raw_charisma": 8
+  },
+  "lw_chaska": {
+    "cadence": "Quick",
+    "audience": "Small group",
+    "motive": "Freedom",
+    "rank_pref": "Rear",
+    "hp": 90,
+    "mp": 44,
+    "speed": 9,
+    "physical": 8,
+    "magick": 12,
+    "gain_hp": 2,
+    "gain_mp": 3,
+    "gain_speed": 1,
+    "trained_skills": "Investigation, Arcana, Sleight of Hand, Deception"
+  },
+  "lw_umber": {
+    "frame": "Angular",
+    "motion": "Glides"
+  },
+  "lw_maud": {
+    "rank_pref": "Rear",
+    "cost": 4,
+    "analogue": "Cleric",
+    "trained_saves": "Wisdom, Charisma",
+    "raw_wisdom": 15,
+    "raw_charisma": 14
+  },
+  "lw_ines": {
+    "role": "Control"
+  },
+  "lw_pava": {
+    "cadence": "Drawl"
+  },
+  "lw_cleo": {
+    "motion": "Darts",
+    "audience": "Crowd"
+  },
+  "lw_jin": {
+    "audience": "Crowd",
+    "fault": "Control",
+    "rank_pref": "Middle",
+    "analogue": "Fighter",
+    "trained_skills": "Intimidation, Persuasion, Athletics, Investigation",
+    "trained_saves": "Strength, Constitution",
+    "raw_strength": 15,
+    "raw_dexterity": 8,
+    "raw_constitution": 12,
+    "raw_intelligence": 13,
+    "raw_wisdom": 10,
+    "raw_charisma": 14
+  },
+  "lw_asha": {
+    "role": "Counter",
+    "trigger_kind": "Parry",
+    "hp": 98,
+    "mp": 21,
+    "speed": 19,
+    "physical": 13,
+    "magick": 2,
+    "gain_hp": 3,
+    "gain_magick": 1
+  },
+  "lw_dolma": {
+    "role": "Burst",
+    "rank_pref": "Rear",
+    "hp": 79,
+    "mp": 48,
+    "speed": 8,
+    "physical": 4,
+    "magick": 19,
+    "gain_hp": 2,
+    "gain_mp": 3,
+    "gain_magick": 2,
+    "raw_strength": 12,
+    "raw_dexterity": 10,
+    "raw_constitution": 8,
+    "raw_wisdom": 14,
+    "raw_charisma": 13
+  },
+  "lw_suri": {
+    "frame": "Wiry",
+    "silhouette": "Wings",
+    "motion": "Darts",
+    "leisure": "Sport",
+    "trained_skills": "Animal Handling, Perception, Stealth, Insight, Investigation",
+    "raw_strength": 8,
+    "raw_dexterity": 15,
+    "raw_constitution": 12,
+    "raw_intelligence": 10,
+    "raw_wisdom": 14,
+    "raw_charisma": 13
+  },
+  "lw_oriel": {
+    "height_cm": 199,
+    "frame": "Slender",
+    "motion": "Drifts",
+    "cadence": "Measured",
+    "audience": "Council",
+    "method": "Experiment",
+    "work_hours": "Night",
+    "household": "Shop",
+    "district": "Heights",
+    "languages": "Ward Cant, Elvish, Celestial",
+    "rank_pref": "Rear",
+    "hp": 85,
+    "mp": 51,
+    "speed": 6,
+    "physical": 5,
+    "magick": 17,
+    "gain_hp": 2,
+    "gain_mp": 3,
+    "gain_speed": 1,
+    "gain_magick": 2,
+    "analogue": "Wizard",
+    "pace_ft": 30,
+    "trained_skills": "Arcana, History, Nature, Perception",
+    "trained_saves": "Intelligence, Wisdom",
+    "raw_strength": 8,
+    "raw_dexterity": 13,
+    "raw_constitution": 10,
+    "raw_intelligence": 15,
+    "raw_wisdom": 14,
+    "raw_charisma": 12
+  },
+  "lw_pia": {
+    "motion": "Strides",
+    "cadence": "Clipped",
+    "method": "Repair",
+    "fault": "Pride",
+    "under_pressure": "Take charge",
+    "rank_pref": "Middle",
+    "cost": 5,
+    "hp": 119,
+    "mp": 31,
+    "speed": 8,
+    "physical": 15,
+    "gain_speed": 1,
+    "gain_physical": 2,
+    "analogue": "Fighter",
+    "trained_skills": "Athletics, Investigation, Intimidation, Survival",
+    "trained_saves": "Strength, Constitution",
+    "raw_strength": 15,
+    "raw_intelligence": 14
+  },
+  "lw_saffron": {
+    "hue": "Red",
+    "motion": "Sways",
+    "temper": "Gregarious",
+    "fault": "Control",
+    "rank_pref": "Middle"
+  }
+}

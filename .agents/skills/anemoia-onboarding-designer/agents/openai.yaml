@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Onboarding Designer"
+  short_description: "Check whether first-use guidance transfers to play"
+  default_prompt: "Use $anemoia-onboarding-designer to test whether a first successful catch teaches the next one."

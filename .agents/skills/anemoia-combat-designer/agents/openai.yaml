@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Combat Designer"
+  short_description: "Align combat cues with legal actions and consequences"
+  default_prompt: "Use $anemoia-combat-designer to check the first and last actionable frames of a parry during an alert."

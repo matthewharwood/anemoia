@@ -86,9 +86,10 @@ pub fn proof(
     mut test: Local<Driver>,
     mut exit: MessageWriter<AppExit>,
     entities: Query<Entity>,
-    roots: Query<&CardRoot>,
+    roots: Query<(Entity, &Visibility), With<CardRoot>>,
     eyes: Query<&MainEye>,
-    sounds: Query<&AudioPlayer>,
+    sounds: Query<Entity, With<AudioPlayer>>,
+    parents: Query<&ChildOf>,
     meshes: Res<Assets<Mesh>>,
     images: Res<Assets<Image>>,
 ) {
@@ -119,9 +120,14 @@ pub fn proof(
     if !game.ready() {
         return;
     }
-    let card = &active.unwrap().card;
+    let current = active.unwrap();
+    let card = &current.card;
     let n = game.generation;
     if n != test.visit {
+        println!(
+            "CONTROL {n} · request to ready {:.3}ms",
+            game.request_elapsed().as_secs_f64() * 1000.
+        );
         test.visit = n;
         test.frame = 0;
         if n == 1 {
@@ -152,6 +158,26 @@ pub fn proof(
         );
         assert_eq!(eyes.count(), 1);
         assert!(roots.count() <= 2);
+        assert_ne!(*roots.get(current.root).unwrap().1, Visibility::Hidden);
+        for (id, visibility) in &roots {
+            if id != current.root {
+                assert_eq!(
+                    *visibility,
+                    Visibility::Hidden,
+                    "Prepared root must be hidden"
+                );
+            }
+        }
+        for emitter in &sounds {
+            let mut owner = emitter;
+            while let Ok(parent) = parents.get(owner) {
+                owner = parent.parent();
+                if owner == current.root {
+                    break;
+                }
+            }
+            assert_eq!(owner, current.root, "Emitter outside the active card");
+        }
         let base = *test.base.get_or_insert(counts);
         if n % 6 == 1 {
             assert!(

@@ -1,0 +1,429 @@
+#venture {
+  color: #efc784;
+  padding: 0.48em 0;
+  text-decoration: none;
+}
+#venture:hover {
+  color: #fff8e3;
+}
+.voyage :is(#hint, #help, #guide, #stick) {
+  display: none;
+}
+.voyage #world {
+  cursor: default;
+}
+#retry-expedition {
+  pointer-events: auto;
+  background: #efc887;
+  color: #112b27;
+  padding: 0.75em 1.5em;
+  border-radius: 3px;
+}
+#expedition {
+  --brass: #efc887;
+  --ink: #112b27;
+  --muted: #bdd1c6;
+  --hairline: #afcfbb4a;
+  --gutter: clamp(16px, 3.4vw, 70px);
+  --book: Wood, Baskerville, Georgia, serif;
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
+  pointer-events: none;
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(13px, 1vw, 17px);
+  background: linear-gradient(180deg, #051816bd, transparent 23%, transparent 58%, #051816a8 87%);
+}
+#expedition [hidden] {
+  display: none;
+}
+#expedition :is(button, a) {
+  pointer-events: auto;
+  color: inherit;
+  font-size: 0.96em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.72em;
+  text-decoration: none;
+  min-height: 42px;
+  padding: 0.7em 1.15em;
+  border: 1px solid var(--hairline);
+  border-radius: 3px;
+  white-space: nowrap;
+}
+#expedition button:disabled {
+  color: #a3b8af;
+  cursor: default;
+}
+#expedition button:not(:disabled):hover,
+#expedition a:hover {
+  background: #326055;
+  border-color: #e1cb9f;
+}
+#expedition button:focus-visible {
+  outline-offset: -3px;
+}
+#expedition button[data-action='1'] {
+  color: var(--ink);
+  background: var(--brass);
+  border-color: var(--brass);
+  font-weight: 650;
+  min-width: 10.5em;
+}
+#expedition button[data-action='1']:hover {
+  background: #ffdfac;
+}
+#expedition :is(kbd, small) {
+  font:
+    normal 0.8em/1.3 Mark,
+    Consolas,
+    monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--brass);
+  white-space: pre;
+}
+#expedition kbd {
+  color: inherit;
+  opacity: 0.74;
+}
+#expedition small {
+  display: block;
+  margin-bottom: 0.65em;
+}
+#expedition header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 1.25em;
+  align-items: start;
+  padding: max(3.5vh, env(safe-area-inset-top), 20px) var(--gutter);
+  padding-bottom: 0.7em;
+  text-shadow: 0 1px 4px #081a14;
+}
+#expedition :is(h1, h2, h3, strong, #event) {
+  font: normal clamp(25px, 2.4vw, 44px)/1.1 var(--book);
+  letter-spacing: -0.025em;
+  margin: 0;
+  text-wrap: balance;
+}
+#expedition strong,
+#expedition h3 {
+  font-size: 1.5em;
+}
+#expedition nav {
+  display: flex;
+  justify-self: end;
+  background: #102a26eb;
+}
+#expedition nav button {
+  padding: 0.5em 0.9em;
+}
+#expedition .foe {
+  min-width: min(24vw, 330px);
+  text-align: center;
+}
+#expedition progress {
+  display: block;
+  width: 100%;
+  height: 4px;
+  appearance: none;
+  border: 0;
+  background: #5e7669;
+  color: #afe4d0;
+}
+#expedition progress::-webkit-progress-bar {
+  background: #5e7669;
+}
+#expedition progress::-webkit-progress-value {
+  background: currentColor;
+  transition: width 0.2s ease;
+}
+#expedition #enemy {
+  margin-top: 0.8em;
+  color: var(--brass);
+  box-shadow: 0 1px 4px #07181685;
+}
+#expedition #family {
+  margin-top: 0.56em;
+  min-height: 30px;
+  font-size: 0.9em;
+  color: var(--brass);
+  padding: 0.35em 0.85em;
+  background: #102a26db;
+}
+#expedition .lower {
+  grid-row: 3;
+  width: 100%;
+  background: linear-gradient(0deg, #112b27 5%, #112b27ef 55%, #112b27d4);
+  border-top: 1px solid var(--hairline);
+  display: grid;
+  grid-template-columns: 1fr 1.82fr 1fr;
+  align-items: center;
+  padding: 0.96em var(--gutter) max(0.98em, env(safe-area-inset-bottom));
+  gap: 0.85em 2em;
+}
+#expedition .party {
+  max-width: 25em;
+}
+#expedition .party div {
+  display: grid;
+  grid-template-columns: 5.3em 1fr 2.2em 3.5em;
+  gap: 0.5em;
+  align-items: center;
+  margin-top: 0.35em;
+}
+#expedition .party span:nth-child(n + 3) {
+  text-align: right;
+}
+#expedition :is(.party span:last-child, #wheel, #bag) {
+  color: var(--muted);
+  font-size: 0.91em;
+}
+#expedition .purse {
+  text-align: right;
+}
+#expedition #earn,
+#expedition #bag {
+  display: block;
+}
+#expedition #earn {
+  font: 1.65em var(--book);
+  margin-bottom: 0.25em;
+}
+#expedition .story {
+  text-align: center;
+}
+#expedition #state {
+  margin-bottom: 0.4em;
+}
+#expedition #event {
+  font-size: clamp(18px, 1.55vw, 29px);
+  min-height: 1.18em;
+}
+#expedition #recent,
+#expedition #older {
+  font-size: 0.92em;
+  line-height: 1.37;
+  color: #d7e5dd;
+}
+#expedition #older {
+  color: var(--muted);
+}
+#expedition .ripples {
+  display: flex;
+  gap: 4px;
+  margin: 0.5em auto 0.34em;
+  max-width: 17em;
+}
+#expedition .ripples i {
+  flex: 1;
+  height: 3px;
+  background: linear-gradient(to right, var(--brass) var(--fill), #55756d var(--fill));
+}
+#expedition .commands {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5em;
+  padding-top: 0.8em;
+  border-top: 1px solid var(--hairline);
+}
+#expedition #journal {
+  grid-row: 2;
+  justify-self: end;
+  align-self: start;
+  margin-right: var(--gutter);
+  z-index: 2;
+  width: min(380px, calc(100% - 2 * var(--gutter)));
+  padding: 1.7em;
+  max-height: calc(100% - 0.85em);
+  overflow: auto;
+  pointer-events: auto;
+  background: #102925fa;
+  border: 1px solid var(--hairline);
+  box-shadow: 0 18px 44px #04141330;
+}
+#expedition #journal hr {
+  border: 0;
+  border-top: 1px solid var(--hairline);
+  margin: 1.3em 0;
+}
+#expedition #journal p {
+  color: #e1ece1;
+}
+#expedition #journal #memory {
+  color: var(--brass);
+  font: italic 1.25em var(--book);
+}
+#expedition #milestones {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.65em 0.8em;
+  align-items: baseline;
+}
+#expedition #milestones dt {
+  text-align: center;
+  width: 1.65em;
+  border: 1px solid var(--hairline);
+  border-radius: 50%;
+}
+#expedition #milestones dt.known {
+  border-color: var(--brass);
+  color: var(--ink);
+  background: var(--brass);
+}
+#expedition #milestones dd {
+  margin: 0;
+  color: var(--muted);
+}
+#expedition #milestones .known + dd {
+  color: #fff8e3;
+}
+#expedition #origin {
+  font: 1.25em var(--book);
+}
+#expedition #tally {
+  margin-top: 0.45em;
+  color: var(--muted);
+  font-size: 0.92em;
+}
+#expedition #journal footer {
+  display: flex;
+  gap: 0.7em;
+}
+#expedition #warning:empty {
+  display: none;
+}
+#expedition #warning:not(:empty) {
+  position: absolute;
+  left: var(--gutter);
+  top: 18%;
+  background: var(--ink);
+  padding: 0.6em;
+}
+@media (pointer: coarse), (max-width: 930px) {
+  #expedition kbd {
+    display: none;
+  }
+}
+@media (max-width: 800px) {
+  #expedition {
+    --gutter: 14px;
+    font-size: 12px;
+  }
+  #expedition .lower {
+    gap: 0.8em 1.3em;
+    grid-template-columns: 1fr 1.2fr 0.65fr;
+  }
+  #expedition :is(button, a) {
+    padding: 0.5em 0.8em;
+  }
+  #expedition button[data-action='1'] {
+    min-width: 7em;
+  }
+  #expedition header {
+    gap: 0.85em;
+  }
+}
+@media (max-width: 640px) and (orientation: portrait) {
+  #expedition header {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+  #expedition h1 {
+    font-size: clamp(18px, 5vw, 23px);
+  }
+  #expedition :is(small, kbd) {
+    font-size: 0.79em;
+    letter-spacing: 0.06em;
+  }
+  #expedition nav {
+    grid-area: 1 / 2;
+  }
+  #expedition nav button {
+    padding: 0.45em 0.65em;
+  }
+  #expedition .foe {
+    grid-column: 1 / -1;
+    width: 58%;
+    justify-self: center;
+  }
+  #expedition .lower {
+    grid-template-columns: 1fr auto;
+    padding-top: 0.73em;
+    gap: 0.7em;
+  }
+  #expedition .story {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+  #expedition #event {
+    font-size: 17px;
+  }
+  #expedition .party div {
+    grid-template-columns: 5em 1fr 2em 3em;
+    gap: 0.32em;
+    margin-top: 0.16em;
+  }
+  #expedition #earn {
+    font-size: 1.4em;
+  }
+  #expedition .commands {
+    padding-top: 0.8em;
+  }
+  #expedition .commands button {
+    padding: 0.4em 0.24em;
+    flex: 1 0 30%;
+  }
+  #expedition .commands.travelling button {
+    flex-basis: 45%;
+  }
+}
+@media (max-height: 550px) {
+  #expedition header {
+    padding-block: 0.8em;
+  }
+  #expedition .lower {
+    padding-block: 0.5em;
+    gap: 0.44em 1em;
+  }
+  #expedition .commands {
+    padding-top: 0.4em;
+  }
+  #expedition #event {
+    font-size: 15px;
+  }
+  #expedition #family {
+    min-height: 26px;
+    margin-top: 0.35em;
+  }
+  #expedition #recent,
+  #expedition #older {
+    line-height: 1.15;
+  }
+  #expedition #journal {
+    position: absolute;
+    grid-row: auto;
+    top: 56px;
+    right: 0;
+    width: min(30%, 320px);
+    max-height: calc(100% - 118px);
+    padding: 1em;
+  }
+  #expedition #journal footer {
+    flex-wrap: wrap;
+  }
+  #expedition :is(h1, strong) {
+    font-size: 17px;
+  }
+  #expedition small {
+    margin-bottom: 0.15em;
+  }
+  #expedition .party div {
+    margin-top: 0;
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Input Programmer"
+  short_description: "Follow physical presses through bindings and view changes"
+  default_prompt: "Use $anemoia-input-programmer to trace an action that commits again after the window regains focus."

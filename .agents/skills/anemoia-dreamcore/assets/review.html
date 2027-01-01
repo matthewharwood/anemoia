@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anemoia · Dreamcore comparison</title>
+<style>
+*{box-sizing:border-box}
+body{background:#101a18;color:#f3efde;margin:0;font:15px/1.45 system-ui,sans-serif}
+main{width:min(1100px,94vw);margin:0 auto;padding:clamp(12px,3vh,36px) 0}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #405049;padding-bottom:12px}
+h1{font:normal clamp(20px,4vw,33px)/1.15 Georgia,serif;margin:0}
+small,label,footer{color:#bfd1c2;font-size:13px}
+nav{justify-content:center;margin:16px auto}
+select,button{font:inherit;color:inherit;background:#20332e;border:1px solid #5d7368;border-radius:6px;padding:8px}
+button{cursor:pointer}button:hover{background:#32594b}select{margin-left:4px;max-width:42vw}
+#image{position:relative;margin:auto;overflow:hidden;user-select:none;background:#21342d;
+  aspect-ratio:var(--aspect);width:min(100%,calc(65vh * var(--aspect)));--at:50%}
+#image img{position:absolute;top:0;height:100%;max-width:none;pointer-events:none}
+#front{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--at)) 0 0)}
+#rule{position:absolute;left:var(--at);inset-block:0;width:2px;background:#fffbe9;transform:translateX(-1px);box-shadow:0 0 4px #0007;pointer-events:none}
+#slide{display:block;width:min(100%,calc(65vh * var(--aspect)));margin:12px auto;accent-color:#c9dbac}
+footer{border-top:1px solid #405049;padding:12px 0}
+a{color:#e9d29b}#image{touch-action:pan-y;cursor:ew-resize}
+@media(max-width:560px){nav{gap:6px}select,button{padding:6px;font-size:12px}label{display:grid}button{align-self:end}}
+</style>
+<main>
+<header><h1>Anemoia <span style="color:#adcbb8">/</span> Dreamcore</h1><small id="details"></small></header>
+<nav aria-label="Comparison inputs">
+<label>Left <select id="left"></select></label>
+<button type="button" id="swap" aria-label="Swap left and right">Swap</button>
+<label>Right <select id="right"></select></label>
+</nav>
+<div id="image">
+  <img id="rightImage" src="comparison.png" alt="">
+  <div id="front"><img id="leftImage" src="comparison.png" alt=""></div>
+  <div id="rule"></div>
+</div>
+<input type="range" min="0" max="100" value="50" id="slide" aria-label="Left image coverage">
+<footer><span>Drag the divider or use the slider’s arrow keys.</span>
+<span><a href="comparison.png">Full strip</a> · <a href="review.json">Review data</a></span></footer>
+</main>
+<script>
+const {columns,size,amount}=__REVIEW_DATA__;
+const get=id=>document.getElementById(id);
+const names={'current':'Game grade','reference':'Reference','neutral':'Neutral','hue-0':'Hue 0°','hue-minus-39_5':'Hue −39.5°'};
+const image=get('image'),slider=get('slide'),left=get('left'),right=get('right');
+document.documentElement.style.setProperty('--aspect',size[0]/size[1]);
+get('details').textContent=size.join(' × ')+' px   ·   Reference mix '+Math.round(amount*100)+'%';
+for(const box of [left,right]){
+  for(const key of columns)box.add(new Option(names[key],key));
+  box.addEventListener('change',refresh);
+}
+left.value=columns.includes('reference')?'reference':columns.includes('current')?'current':'hue-0';
+right.value='hue-minus-39_5';
+function refresh(){
+  for(const [box,node] of [[left,get('leftImage')],[right,get('rightImage')]]){
+    node.style.width=columns.length*100+'%';
+    node.style.left=-100*columns.indexOf(box.value)+'%';
+    node.alt=names[box.value];
+  }
+  image.style.setProperty('--at',slider.value+'%');
+}
+get('swap').onclick=()=>{[left.value,right.value]=[right.value,left.value];refresh()};
+function drag(e){
+  const bounds=image.getBoundingClientRect();
+  slider.value=100*(e.clientX-bounds.left)/bounds.width;
+  refresh();
+}
+image.onpointerdown=e=>{image.setPointerCapture(e.pointerId);drag(e)};
+image.onpointermove=e=>{if(image.hasPointerCapture(e.pointerId))drag(e)};
+slider.oninput=refresh;
+refresh();
+</script>
+</html>

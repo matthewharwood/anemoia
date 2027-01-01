@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Product Designer"
+  short_description: "Find avoidable work across an entire player journey"
+  default_prompt: "Use $anemoia-product-designer to compare the work of changing a party loadout once and on repeated trips."

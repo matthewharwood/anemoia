@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia 3D Workflow"
+  short_description: "Take a shot from the atlas through Tripo and Blender to Bevy"
+  default_prompt: "Use $anemoia-3d-workflow to take this Anemoia shot from its approved references to a playable, verified scene."

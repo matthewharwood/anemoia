@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Games User Researcher"
+  short_description: "Separate observed play from inferred understanding"
+  default_prompt: "Use $anemoia-games-user-researcher to investigate why players reopen the report after an expedition."

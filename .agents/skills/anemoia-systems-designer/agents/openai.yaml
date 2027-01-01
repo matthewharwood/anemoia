@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Game Designer (Calvin)"
+  short_description: "Review Anemoia’s player choices with Calvin"
+  default_prompt: "Use $anemoia-systems-designer with $calvin-game-designer to play through a Window Roads choice and check what the interface promises against the actual outcome."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Localization QA Tester"
+  short_description: "Expose text, script and grammatical edge cases"
+  default_prompt: "Use $anemoia-localization-qa-tester to stress a reward receipt with long names, plural forms and mixed-direction values."

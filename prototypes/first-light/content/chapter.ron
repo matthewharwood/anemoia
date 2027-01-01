@@ -1,0 +1,106 @@
+// Chapter numbers are playtest values, independent of the campaign and Expedition.
+(
+  id: "lantern-ward-v1", seats: 6,
+  threshold: 2, maximum: 6, conversation: 6,
+  study_beats: 3, beat_seconds: 6, xp_per_level: 6, level_cap: 60,
+  // Extra hundredths of a point of growth per level, one tier per attribute.
+  growth_bonus: (10, 20, 35, 55, 90),
+  costs: {
+    Home: (raised:"The window is real. A call for help rises from the wood.", title: "A house for the light", detail: "Lay stone beside the pond, then frame the window with wood from the forest. Leave room by the fire for two more.", cost: {"wood":3,"rock":2}, requires: [], flag: "home", icon:"gate"),
+    Glassworks: (raised:"The glassworks reveals the Orrery. A spare Viewing glass rests on the bench. Copper joins the reserve.", title: "The glassworks", detail: "Give a lensmaker a wheel to grind the glass that opens the Grove’s high gate. Copper will join your reserve.", cost: {"wax":2,"brass":6}, requires: [Home], flag:"works", icon:"glass"),
+    Stall: (raised:"A house with an empty workbench. Three hammer taps answer from Lantern Wood. Win the first fight there and come home with Sela.", title: "The tinker’s house", detail: "Roof the east stall. Its tinker waits in Lantern Wood. The high gutter also needs the sun reading from the Orrery.", cost: {"brass":24,"wax":2}, requires: [Home], flag:"stall_dry", icon:"cog"),
+    Keeper: (raised:"Marl has arrived. Two free creatures can make a new entry in the book.", title: "The keeper’s house", detail: "Give Marl a workroom for living light. Pair two compatible creatures here.", cost: {"brass":20,"wax":3}, requires: [Glassworks], flag:"keeper", icon:"net"),
+    Bedroom: (raised:"Rain taps on the new roof. There is room for another name in your book.", title: "A room upstairs", detail: "Seal the last seam above the attic bed. A room of your own, ready whenever you are.", cost: {"brass":16,"wax":2}, requires: [Home], flag:"bedroom", icon:"heart"),
+    // A short path to wax and workshop income, or save for the stable.
+    Apiary: (raised:"Perrin has settled the swarm. Each trip with a win adds 2 wax to your haul before losses.", title:"Clover apiary", detail:"Settle a swarm in a hollow log. Perrin adds 2 wax to the haul on every trip with a win, before losses.", cost:{"brass":14}, requires:[Home], flag:"hives", icon:"drop"),
+    Weavery: (raised:"Ida has dressed the loom. Every party member gains 9 maximum HP on future climbs.", title:"The reed loom", detail:"Ida lines travel coats with silver reeds. Every party member starts future climbs with 9 extra HP.", cost:{"brass":22,"wax":2}, requires:[Stall], flag:"reed_loom", icon:"cloak"),
+    Orchard: (raised:"Rill’s plum cart has opened. Each trip with a win adds 6 brass to your haul before losses.", title:"Plum orchard", detail:"The bees set the first fruit. Rill adds 6 brass to the haul on every trip with a win, before losses.", cost:{"brass":34,"wax":3}, requires:[Apiary], flag:"plums", icon:"coin"),
+    Stable: (raised:"Tarn has bridled the cloud mares. Everyone gains 2 speed on future climbs.", title:"Cloud stable", detail:"Give Tarn time to train the cloud mares. All party members gain 2 speed on future climbs.", cost:{"brass":58,"wax":5}, requires:[Glassworks,Stall], flag:"cloud_mares", icon:"boot"),
+    Herbary: (raised:"Ysra’s night garden is in bloom. Every party member gains 10 MP on future climbs.", title:"The moon herbary", detail:"Ysra coaxes the night herbs into flower under glass. Every party member starts future climbs with 10 extra MP.", cost:{"brass":46,"wax":4}, requires:[Glassworks,Apiary], flag:"night_herbs", icon:"mint"),
+  },
+  // One matched pair in section two after raising the house. The order
+  // cycles across visits and floors without consuming the battle stream.
+  trail_gear: ["hood","stride","brook","basalt","bellcap","greaves","ember"],
+  items: {
+    "hood": (kind:Equipment, name:"Moss hood", plural:"Moss hoods", use_text:"A waxed cap for the front row. +14 health and +1 defense.",slot:Some(Head),life:14,armor:1,icon:"hood"),
+    "bellcap": (kind:Equipment, name:"Bell circlet", plural:"Bell circlets", use_text:"Chimes at the first light. +5 mana and +3 magic.",slot:Some(Head),mana:5,magic:3,icon:"circlet"),
+    "stride": (kind:Equipment,name:"Wind shoes",plural:"Wind shoes",use_text:"Soft soles follow the beat. +3 speed. Strikes cannot be faster than one per 0.8 s.",slot:Some(Boots),speed:3,icon:"boot"),
+    "greaves": (kind:Equipment,name:"Lock boots",plural:"Lock boots",use_text:"Braced steel. +2 defense and +6 guard at the start of each fight.",slot:Some(Boots),armor:2,guard:6,icon:"boot"),
+    "brook": (kind:Equipment,name:"Brook ring",plural:"Brook rings",use_text:"Blue glass catches the dawn. +4 mana and +2 magic.",slot:Some(Ring),mana:4,magic:2,icon:"signet"),
+    "basalt": (kind:Equipment,name:"Root ring",plural:"Root rings",use_text:"Smooth black stone. +10 health and +5 guard at the start of each fight.",slot:Some(Ring),life:10,guard:5,icon:"signet"),
+    "ember": (kind:Equipment,name:"Cinder ring",plural:"Cinder rings",use_text:"An ember in amber. +3 attack and +1 speed.",slot:Some(Ring),power:3,speed:1,icon:"signet"),
+    "coil": (kind:Equipment,name:"Drake edge",plural:"Drake edges",use_text:"Echo cut for the party this trip, then for the wearer. Each traveller’s third weapon hit and every third hit after it deal up to 8 extra damage. Counts reset each fight.",slot:Some(Tool),power:10,icon:"cleave"),
+    "twilight": (kind:Equipment,name:"Vesper mantle",plural:"Vesper mantles",use_text:"+15 Defense, +5 Magic. Pierce bypasses up to 2 Defense. Defense leaves at least 1 damage before Guard.",slot:Some(Coat),armor:15,magic:5,icon:"cloak"),
+    "wood": (kind:Building,name:"Wood",use_text:"From the fallen branches of Lantern Wood. Frame the house with three.",icon:"gate"),
+    "rock": (kind:Building,name:"Stone",use_text:"From the edge of the forest. Two stones make a firm foundation.",icon:"cog"),
+    "chip": (kind:Junk,name:"Chime chip",plural:"Chime chips",use_text:"Part of a cracked trail bell. Offer it at the wishing pond.",icon:"bell"),
+    "oldkey": (kind:Junk,name:"Bent key",plural:"Bent keys",use_text:"It no longer fits a lock. Offer it at the wishing pond.",icon:"oldkey"),
+    "pebble": (kind:Junk,name:"Window pebble",plural:"Window pebbles",use_text:"There’s a square of light inside. Offer it at the wishing pond.",icon:"drop"),
+    "herb": (kind:Material,name:"Lantern mint",plural:"Lantern mint",use_text:"At the glassworks, press four sprigs into Fern polish for a Rain blade.",icon:"feather"),
+    "ore": (kind:Ore,name:"Iron ore",use_text:"At the workbench, forge a Rain blade or a Keeper’s cuff. The glassworks also uses iron to cut a second rim.",icon:"crest"),
+    "wrap": (kind:Equipment,name:"Reed wrap",plural:"Reed wraps",use_text:"+3 Defense. Pierce bypasses up to 2 Defense. Defense leaves at least 1 damage before Guard.",slot:Some(Coat),armor:3,icon:"cloak"),
+    "brass": (kind:Money,name:"Brass",use_text:"Saved in the city. Pay builders and makers.",icon:"coin"),
+    "wax": (kind:Material,name:"Seam of wax",plural:"Seams of wax",use_text:"Seal a roof, or cast a mark.",icon:"drop"),
+    "tin": (kind:Gift,name:"Singing tin",plural:"Singing tins",use_text:"A small tin that trills when it rains. Nella knows that tune.",icon:"bell"),
+    "glass": (kind:Gift,name:"Green glass",use_text:"Sela listens to the way it rings.",icon:"glass"),
+    "tracing": (kind:Gift,name:"Street tracing",plural:"Street tracings",use_text:"An impression of the old streets in wax. A keepsake for Venn.",icon:"map"),
+    "lens": (kind:Equipment,name:"Viewing glass",plural:"Viewing glasses",use_text:"+6 Magic for the wearer. The glassworks opens the Orrery.",slot:Some(Tool),magic:6,icon:"glass"),
+    "mantle": (kind:Equipment,name:"Oilskin mantle",plural:"Oilskin mantles",use_text:"+12 Defense. Pierce bypasses up to 2 Defense. Defense leaves at least 1 damage before Guard.",slot:Some(Coat),armor:12,icon:"cloak"),
+    "pike": (kind:Equipment,name:"Gutter pike",plural:"Gutter pikes",use_text:"Reach the far side of the shell. +9 attack.",slot:Some(Tool),power:9,icon:"spear"),
+    "polish": (kind:Material,name:"Fern polish",use_text:"Use it with iron ore at the stall to forge a Rain blade.",icon:"potion"),
+    "blade": (kind:Equipment,name:"Rain blade",plural:"Rain blades",use_text:"Fold the blade in fern polish. +15 attack, +2 speed.",slot:Some(Tool),power:15,speed:2,icon:"sword"),
+    "cuff": (kind:Equipment,name:"Keeper’s cuff",plural:"Keeper’s cuffs",use_text:"+22 Defense. Pierce bypasses up to 2 Defense. Defense leaves at least 1 damage before Guard.",slot:Some(Coat),armor:22,icon:"shield"),
+  },
+  recipes: {
+    "tracing": (cost:{"wax":1},workshop:Home,count:1),
+    "polish": (cost:{"herb":4},workshop:Glassworks,count:1,show_after_build:true),
+    "lens": (cost:{"wax":1,"brass":4},workshop:Glassworks,count:1),
+    "tin": (cost:{"brass":6,"wax":2},workshop:Glassworks,count:1),
+    "blade": (cost:{"brass":16,"polish":1,"ore":2},workshop:Stall,count:1),
+    "cuff": (cost:{"brass":24,"glass":1,"ore":2},workshop:Stall,count:1),
+  },
+  rim: {"brass":12,"ore":1},
+  // The pond only shows junk. Old values for other materials are retained
+  // so that historical single-item commands and receipts still load.
+  pond: (
+    values: {"pebble":3,"chip":2,"oldkey":4,"herb":2,"wrap":3,"wood":1,"rock":1,"wax":2,"polish":5,"tracing":2,"tin":4,"glass":4,"pike":7,"mantle":7,"lens":4,"blade":12,"cuff":14},
+    silver_percent:30, gold_percent:10, gold_by:5, tip:3,
+    jokes:{
+      Kiva:"A gift? I was going to charge you for firewood.",
+      Nella:"“For the firewood, of course.” She slips the coins into a little box marked Cake.",
+      Venn:"“I was going to say you can’t buy my loyalty.” She counts twice. “You can buy lunch.”",
+      Sela:"“A personal gift? That’s lovely. I’ll put it in the till.”",
+    },
+  ),
+  // HP, MP, Speed, Physical attack, Magick attack.
+  // Stat order follows the two combat stat rows in the interface.
+  stat_icons: ("heart","drop","sword","ray","helm","shield","feather","tempo"),
+  // Class icon and weapon, attack and special glyphs can all be changed here.
+  classes: {
+    Warden: (title:"Warrior",symbols:("sword","cleave","warding"),weapon:"Wayfarer sword",attack:"Slash",special:"Stand firm",base:(108,22,9,11,4),per_level:(3,1,1,1,1),style:"Start with 12 guard. Spend 2 MP for 4 guard every two swings.",icon:"shield",opponent:"Reed buckler",lesson:"Catch the reed before it bends."),
+    Guard: (title:"Knight",symbols:("spear","thrust","brace"),weapon:"Gate spear",attack:"Thrust",special:"Brace",base:(126,16,7,9,3),per_level:(4,1,1,1,1),style:"Spend 2 MP to give the front ally 7 guard. Limit 60.",icon:"helm",opponent:"Eaves guard",lesson:"Brace against the rain."),
+    Lensmaker: (title:"Cleric",symbols:("sun-staff","ray","mend"),weapon:"Sun staff",attack:"Dawn ray",special:"Mend",base:(92,38,10,5,11),per_level:(2,2,1,1,1),style:"Spend 3 MP to heal the ally missing the most HP.",icon:"sun-staff",opponent:"Mirror moth",lesson:"Catch the ghost in the glass."),
+    Bellweaver: (title:"Bard",symbols:("lyre","note","mend"),weapon:"Bell harp",attack:"Overtone",special:"Echo & mend",base:(94,42,12,7,15),per_level:(2,3,1,1,2),style:"Spend 3 MP to heal and add half your magic to a hit.",icon:"bell",opponent:"Bell moth",lesson:"Strike on the second note."),
+    Chimeguard: (title:"Paladin",symbols:("mace","cleave","warding"),weapon:"Chime mace",attack:"Bell strike",special:"Sanctuary",base:(128,30,10,14,9),per_level:(4,2,1,2,1),style:"Shield every living ally for 6 guard. Limit 60.",icon:"crest",opponent:"Eaves guard",lesson:"Turn the ring aside on the last beat."),
+    Ranger: (title:"Ranger",symbols:("bow","thrust","cross"),weapon:"Yew bow",attack:"Loose arrow",special:"First shot",base:(96,24,13,12,4),per_level:(3,1,1,1,1),style:"The first arrow hits for 10 extra damage.",icon:"feather",opponent:"Wind moth",lesson:"Loose as the wings spread."),
+    Rogue: (title:"Rogue",symbols:("knives","cleave","finish"),weapon:"Twin knives",attack:"Crosscut",special:"Finish",base:(88,19,16,11,4),per_level:(3,1,1,1,1),style:"A charged Auto hit adds 8 below half combined enemy HP.",icon:"knives",opponent:"Night moth",lesson:"Slip past the closing wings."),
+    Mage: (title:"Mage",symbols:("wand","ray","fire"),weapon:"Ember wand",attack:"Spark",special:"Flare",base:(80,46,8,4,18),per_level:(2,3,1,1,2),style:"Spend 4 MP to add half your magic to a hit.",icon:"flash",opponent:"Sun dial",lesson:"Match the flare at the rim."),
+  },
+  // Complete unordered lookup for this cast. Reusing an outcome is intentional.
+  families: [
+    (Warden,Warden,[Warden,Guard]), (Warden,Lensmaker,[Bellweaver]),
+    (Warden,Guard,[Guard,Warden]), (Warden,Bellweaver,[Bellweaver]),
+    (Warden,Chimeguard,[Chimeguard]), (Lensmaker,Lensmaker,[Lensmaker]),
+    (Lensmaker,Guard,[Warden,Lensmaker]), (Lensmaker,Bellweaver,[Bellweaver,Lensmaker]),
+    (Lensmaker,Chimeguard,[Bellweaver,Guard]), (Guard,Guard,[Guard]),
+    (Guard,Bellweaver,[Chimeguard]), (Guard,Chimeguard,[Guard,Chimeguard]),
+    (Bellweaver,Bellweaver,[Bellweaver]), (Bellweaver,Chimeguard,[Warden,Chimeguard]),
+    (Chimeguard,Chimeguard,[Chimeguard]),
+    (Ranger,Warden,[Guard,Ranger]), (Ranger,Lensmaker,[Mage]), (Ranger,Guard,[Warden]),
+    (Ranger,Bellweaver,[Bellweaver]), (Ranger,Chimeguard,[Ranger]), (Ranger,Ranger,[Ranger]),
+    (Rogue,Warden,[Ranger]), (Rogue,Lensmaker,[Bellweaver]), (Rogue,Guard,[Rogue,Guard]),
+    (Rogue,Bellweaver,[Ranger]), (Rogue,Chimeguard,[Chimeguard]), (Rogue,Ranger,[Ranger,Rogue]), (Rogue,Rogue,[Rogue]),
+    (Mage,Warden,[Chimeguard]), (Mage,Lensmaker,[Mage,Lensmaker]), (Mage,Guard,[Bellweaver]),
+    (Mage,Bellweaver,[Mage]), (Mage,Chimeguard,[Chimeguard]), (Mage,Ranger,[Rogue]), (Mage,Rogue,[Ranger]), (Mage,Mage,[Mage]),
+  ],
+)

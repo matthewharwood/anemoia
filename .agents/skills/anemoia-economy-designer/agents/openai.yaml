@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anemoia · Economy Designer"
+  short_description: "Reconcile each displayed cost, loss and reward"
+  default_prompt: "Use $anemoia-economy-designer to audit why a returned stack differs from the number found."
