@@ -666,7 +666,7 @@ impl<'a> Pad<'a> {
             return;
         };
         let aspect = tex.aspect_ratio();
-        if matches!(id, "sela-rain" | "kiva") {
+        if matches!(id, "sela-rain" | "kiva" | "asha") {
             let (dst, uv) = cast::rain_frame(r, aspect);
             self.painter.image(tex.id(), self.area(dst), uv, Ink::WHITE);
             return;
@@ -1096,7 +1096,7 @@ impl<'a> Pad<'a> {
         let id = cast::asset(id);
         if !matches!(
             id,
-            "venn" | "nella" | "sela-rain" | "kiva" | "hero" | "copper"
+            "venn" | "nella" | "sela-rain" | "kiva" | "asha" | "hero" | "copper"
         ) {
             self.dot(x, y, n * 0.46, NIGHT);
         }

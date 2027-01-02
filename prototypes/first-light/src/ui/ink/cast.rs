@@ -223,6 +223,7 @@ pub(super) fn crop(id: &str, aspect: f32) -> (Pos2, egui::Vec2) {
     let (x, y, r) = match asset(id) {
         "sela-rain" => (0.533, 0.282, 0.325),
         "kiva" => (0.445, 0.205, 0.19),
+        "asha" => (0.535, 0.212, 0.225),
         "nella" => (0.512, 0.332, 0.312),
         "venn" => (0.394, 0.301, 0.297),
         "hero" => (0.372, 0.328, 0.326),
@@ -311,13 +312,22 @@ mod tests {
 
     #[test]
     fn cast_apertures_keep_pixels_square_and_eyes_fixed() {
-        for id in ["hero", "copper", "nella", "venn", "sela", "future"] {
-            let ratio = if id == "sela" { 864. / 1181. } else { 1. };
+        for id in ["hero", "copper", "nella", "venn", "sela", "asha", "future"] {
+            let ratio = if matches!(id, "sela" | "asha") {
+                864. / 1181.
+            } else {
+                1.
+            };
             let (focus, r) = crop(id, ratio);
             assert!((r.x * ratio - r.y).abs() < 0.0001);
             assert!(focus.x >= r.x && focus.y >= r.y && focus.x + r.x <= 1. && focus.y + r.y <= 1.);
             if id == "sela" {
                 for (x, y) in [(415., 340.), (515., 351.), (441., 502.), (545., 304.)] {
+                    assert!(((pos2(x / 864., y / 1181.) - focus) / r).length() < 1.);
+                }
+            }
+            if id == "asha" {
+                for (x, y) in [(448.5, 236.0), (512.0, 244.0), (477.0, 315.0)] {
                     assert!(((pos2(x / 864., y / 1181.) - focus) / r).length() < 1.);
                 }
             }
