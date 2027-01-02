@@ -28,3 +28,5 @@ The front-facing `art-orchard-guard.png` and Sela’s `art-sela-drake-v14.png` a
 
 
 The supplied art-kiva.png is used for Kiva's warrior portraits, profiles and dialogue. Sela retains art-sela-rain.png.
+
+`art-asha.png` is the supplied 864 × 1181 transparent Sword Saint portrait (supersampled from `asha_23.png`), set as Asha's default portrait for profiles, cards and circular faces.
